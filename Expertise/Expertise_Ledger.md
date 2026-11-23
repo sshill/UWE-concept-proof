@@ -122,6 +122,7 @@ Every entry records the physical medium, UWE Token, tested HAL contract, and arc
 | 103 | **Bayraktar Akinci (Baykar)** | [Frontier Vision](https://www.facebook.com/story.php?story_fbid=122127721191032600&id=61580978027855) | `UAV: AH-TT-AR` | `ITwinTurbopropMultiRoleFlightDirector` | Heavy twin-turboprop HALE/UCAV (6.0t MTOW, 20m span, 25+h endurance); 2x AI-450T/PT6A engines; 1,500kg standoff munition payload (SOM-A, Mark 84); integrated AESA radar; strategic airfield footprint ($C_4$). | 2026-11-23 |
 | 104 | **TAI Anka (Turkish Aerospace)** | [Frontier Vision](https://www.facebook.com/story.php?story_fbid=122127721191032600&id=61580978027855) | `UAV: AM-PD-DR` | `ITurboDieselHighAltitudeGovernor` | Theater reconnaissance/strike MALE (1.7t MTOW, 17.5m span, 30h endurance); TEI PD170 turbodiesel piston engine; SAR/ISAR payload; SATCOM BLOS; all-weather operational ceiling (30,000 ft). | 2026-11-23 |
 | 105 | **Wing Loong II & CH-5 Rainbow (AVIC & CASC)** | [Frontier Vision](https://www.facebook.com/story.php?story_fbid=122127721191032600&id=61580978027855) | `UAV: AM-TA-DR`<br>`UAV: AM-PA-DR` | `ITurbopropCombatFlightDirector` & `IHeavyFuelUltraEnduranceGovernor` | Chinese MALE strike and ultra-endurance benchmark pair; Wing Loong II (4.2t MTOW, turboprop, 480kg weapons) and CH-5 (3.3t MTOW, heavy-fuel piston, 60h loiter, 10,000 km range); low-cost mass export alternatives with standard runway vulnerability ($C_4$). | 2026-11-23 |
+| 106 | **Shenzhen Number Three (uav3.com) Folding Multirotor Suite** | [FB Reel 971635529040716](https://www.facebook.com/reel/971635529040716) | `UCV: CB-EL-DR` | `IFoldingArmKinematicsDeployer` & `IStructuralResonanceAdaptiveFilter` | Tactical folding multirotor suite with 'switchblade' arm kinematics; collapses volume by 65–75% into C1 backpack/tube footprint; enables instant canister/trench launch; trade-offs in structural hinge compliance and wiring fatigue. | 2026-11-23 |
 
 ---
 
@@ -2128,6 +2129,23 @@ When processing a new link via `/exprt <URL>`, append the findings using this fo
 * **Physical Advantages (🟢):** Low unit cost enabling mass export; Wing Loong II carries 480 kg weapons on 6 pylons; CH-5 delivers 60+ hour loiter and 10,000 km range on heavy fuel.
 * **Engineering Vulnerabilities & Attrition Limits (🔴):** Standard subsonic, high-RCS layout vulnerable to medium-tier SAM systems; total operational dependency on vulnerable $C_4$ airbase runways.
 * **Architectural Lesson for UWE:** Validates UWE Article 1 (*The Alt-Endurance Trap*): Chinese mass production of classical MALE systems demonstrates industrial capacity, but unstealthy, runway-bound MALE drones cannot survive in peer anti-access warfare.
+
+---
+
+### Case Study #106: Shenzhen Number Three (uav3.com) Folding Multirotor Suite
+* **Target Source:** [FB Reel 971635529040716](https://www.facebook.com/reel/971635529040716) / Zhang Lijuan & UAV3
+* **Date Analyzed:** 2026-11-23
+* **UWE 6-Character Token:** `UCV: CB-EL-DR`
+* **Hardware Abstraction Layer (HAL) Contract:** `IFoldingArmKinematicsDeployer` & `IStructuralResonanceAdaptiveFilter`
+* **The HAL One-Sentence Definition:** An autonomous multirotor flight director that decouples volumetric transport limits from aerodynamic disc area by collapsing the airframe into a compact C1 logistics footprint and dynamically tuning digital notch filter banks to suppress hinge vibration harmonics upon locked deployment.
+* **Physical Advantages (🟢):**
+  * **Volumetric Transport Multiplication:** Reduces stowed volume by 65–75% ($C_1$ backpack/canister tier), allowing squads to transport 4–6 drones in standard crates where only 1 rigid frame fit previously.
+  * **Zero-Setup Rapid Deployment (Canister Launch):** Enables instantaneous deployment from transport tubes or cover without 3–5 minutes of exposed field assembly.
+* **Engineering Vulnerabilities & Trade-offs (🔴):**
+  * **Hinge Compliance & Gyro Resonances:** Folding arm joints introduce structural compliance; micro-play excites harmonic resonance ($\omega_n$) saturating flight controller gyros.
+  * **Wiring Fatigue:** Repeated folding cycles high-current ESC/motor copper cables across the hinge axis, creating fatigue fracture risks.
+  * **Parasitic Mass:** Mechanical locks and pivots add 7–12% to empty frame weight, reducing hover efficiency.
+* **Architectural Lesson for UWE:** Validates UWE Law 2 (Hierarchical Containerization) and Law 1 (Kinematic Primacy) in the UCV domain: in trench warfare attrition logistics, volumetric density ($C_1$) and sealed canister readiness outweigh marginal hover efficiency, proving that collapsible "switchblade" airframe kinematics provide the decisive logistical advantage for mass tactical dispersion.
 
 
 
