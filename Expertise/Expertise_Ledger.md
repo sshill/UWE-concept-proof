@@ -124,6 +124,7 @@ Every entry records the physical medium, UWE Token, tested HAL contract, and arc
 | 105 | **Wing Loong II & CH-5 Rainbow (AVIC & CASC)** | [Frontier Vision](https://www.facebook.com/story.php?story_fbid=122127721191032600&id=61580978027855) | `UAV: AM-TA-DR`<br>`UAV: AM-PA-DR` | `ITurbopropCombatFlightDirector` & `IHeavyFuelUltraEnduranceGovernor` | Chinese MALE strike and ultra-endurance benchmark pair; Wing Loong II (4.2t MTOW, turboprop, 480kg weapons) and CH-5 (3.3t MTOW, heavy-fuel piston, 60h loiter, 10,000 km range); low-cost mass export alternatives with standard runway vulnerability ($C_4$). | 2026-11-23 |
 | 106 | **Shenzhen Number Three (uav3.com) Folding Multirotor Suite** | [FB Reel 971635529040716](https://www.facebook.com/reel/971635529040716) | `UCV: CB-EL-DR` | `IFoldingArmKinematicsDeployer` & `IStructuralResonanceAdaptiveFilter` | Tactical folding multirotor suite with 'switchblade' arm kinematics; collapses volume by 65–75% into C1 backpack/tube footprint; enables instant canister/trench launch; trade-offs in structural hinge compliance and wiring fatigue. | 2026-11-23 |
 | 107 | **Aquadrone Cargo Whale 700 (Amphibious Riverine Carrier USV)** | [FB Reel 1130129246083534](https://www.facebook.com/reel/1130129246083534) | `USV: PT-PC-RS` | `IAmphibiousBeachingController` & `ICarrierRampDeploymentGateway` | Autonomous shallow-draft (38 cm) landing craft carrier USV; carries 1,500 kg payload (UGV ground robots, CASEVAC litters, ammunition); 115 hp engine reaching 46 km/h; enables direct beaching onto unpaved riverbanks without fixed dock infrastructure. | 2026-11-23 |
+| 108 | **Saildrone Surveyor SD-3001 Armed USV (Lockheed Martin JAGM)** | [FB Reel 2136237396992265](https://www.facebook.com/reel/2136237396992265) | `USV: WV-HK-PS` | `IAresRemoteMissileFireDirector` & `IWingsailBlastDeconflictionGovernor` | 20m autonomous wave-piercing wingsail USV armed with dual-cell AGM-179 JAGM launcher; 270-day wind/solar loiter; validated in RIMPAC live fire via U.S. Navy ARES off-board targeting; decouples kinetic strike cells from $2B+ destroyers. | 2026-11-23 |
 
 ---
 
@@ -2164,6 +2165,23 @@ When processing a new link via `/exprt <URL>`, append the findings using this fo
   * **Center-of-Gravity Discontinuity:** Rapid rollout of a 1.5t UGV creates sudden trim changes and stern snap, risking deck immersion in river chop.
   * **Radar Silhouette:** Open flat cargo deck loaded with metallic UGV/ammo containers exhibits high RCS without aerosol/smoke masking.
 * **Architectural Lesson for UWE:** Validates UWE Law 2 (Hierarchical Containerization) and Law 3 (Hardware Abstraction & Decoupled Lethality) in the USV domain: riverine barrier crossing fails when forced onto single universal platforms; pairing an amphibious USV carrier (`USV: PT-PC-RS`) with edge tactical UGVs (`UGV: GL-EC-DR`) decouples water transit survivability from dry-land combat assault.
+
+---
+
+### Case Study #108: Saildrone Surveyor SD-3001 Armed USV (Lockheed Martin JAGM)
+* **Target Source:** [FB Reel 2136237396992265](https://www.facebook.com/reel/2136237396992265) / Fossbytes & RIMPAC
+* **Date Analyzed:** 2026-11-23
+* **UWE 6-Character Token:** `USV: WV-HK-PS`
+* **Hardware Abstraction Layer (HAL) Contract:** `IAresRemoteMissileFireDirector` & `IWingsailBlastDeconflictionGovernor`
+* **The HAL One-Sentence Definition:** An autonomous oceanic wingsail fire director governing persistent wind-powered station-keeping, third-party off-board targeting handoff via ARES, and real-time wingsail feathering during AGM-179 JAGM rocket motor ignition to maintain roll stability under Sea State 5.
+* **Physical Advantages (🟢):**
+  * **Persistent Loiter (200–270 Days):** Wingsail and solar deck provide near-perpetual oceanic station-keeping without acoustic signature.
+  * **Decoupled Kinetic Lethality (ARES):** Distributed missile cell cued off-board by carrier strike groups without active radar emission.
+* **Engineering Vulnerabilities & Trade-offs (🔴):**
+  * **Low Speed of Advance:** 3–6 knots sailing speed precludes chasing targets; acts strictly as a persistent pre-positioned picket across maritime approaches.
+  * **Wingsail Thermal & Shock Load:** Rocket exhaust from JAGM launch imposes severe blast loads on the composite wingsail, requiring millisecond wing-lock synchronization.
+  * **Saline Corrosion in Open Ocean:** Months of exposure in Sea State 5/6 salt spray demands hermetic launcher canister protection.
+* **Architectural Lesson for UWE:** Validates UWE Law 3 (Hardware Abstraction & Decoupled Lethality) and Law 1 (Kinematic Primacy) in the USV domain: surface warfare supremacy transitions from multi-billion-dollar concentrated targets to distributed, uncrewed floating missile magazines where endurance is governed by natural physical gradients (wind/solar) rather than fuel burn.
 
 
 
