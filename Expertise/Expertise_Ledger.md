@@ -115,6 +115,7 @@ Every entry records the physical medium, UWE Token, tested HAL contract, and arc
 | 96 | **A Tale of Two Markets (FitzGerald / Boyle)** | [LinkedIn](https://lnkd.in/p/dvdsTXja) & [War on the Rocks](https://warontherocks.com/cogs-of-war/a-tale-of-two-markets-a-dickensian-take-on-the-coming-years-in-defense-tech/) | `C2: MB-HR-GW`<br>`HAL: IP-DL-CR` | `IHardwareAbstractionLayerGovernor` & `ITotalAttritionEconomicsEngine` | Doctrinal critique of defense acquisition; exposes 'product contracts' winner-take-all trap, Valley of Death, lobbying vs engineering; solved via UWE HAL & Decoupled Lethality, C0-C4 containerization, frontline attrition physics, in-flight dynamic retargeting, and 6-char algorithmic audit. | 2026-11-22 |
 | 97 | **Experimental Single-Wheel Gyro UGV** | [FB Reel](https://www.facebook.com/reel/1396489555451389) / Syber Monday | `UGV: WM-1E-PR` | `ISingleWheelDynamicBalancingGovernor` & `IKinematicTractionMarginController` | Single-wheel self-balancing tactical UGV (<100kg, Class 1); proves continuous wheeled rolling eliminates quadruped reciprocating inertia tax (CoT << 0.2 vs 0.8-1.5); 3-5x payload fraction and zero-radius turn; alpine scree slope (>35°-45°, tanθ > μ) identified as sole legitimate legged niche. | 2026-11-22 |
 | 98 | **Darkhive Obelisk MK1 (Autonomous Tactical Drone)** | [FB Reel](https://www.facebook.com/reel/1439060601061075) / Defense Advancement | `UCV: LQ-HE-PM` | `IAutonomousWaypointMissionGovernor` & `IVoiceTacticalIntentTranslator` | Autonomous backpack sUAS (1.8kg, 45-min loiter); 4 folding arms in 15x4x4" stowed tube unfold to 1.14m span (T/A <= 1.8 kg/m², FM >= 0.70); eliminates operator screen fixation via REDQUEEN edge-voice ATAK C2; VIO computer vision dead-reckoning sustains mission upon RF loss and GNSS denial; folding hinges identified as mechanical fatigue concentrators. | 2026-11-23 |
+| 99 | **Skyways Cargo UAV V3 / Skyreach (Heavy-Fuel Hybrid VTOL)** | [FB Reel](https://www.facebook.com/reel/3396055770603256) / UST & Skyways | `UAV: AL-HP-WR` | `IVtolTransitionDrive` & `IHybridPowerBusManager` & `IShipUnderwayLandingController` | Heavy-fuel (JP-5/JP-8/Jet A) Lift+Cruise cargo VTOL (163kg MTOW, 6.7m span, 18-20h endurance); octo-quad electric VTOL paired with 2-stroke ICE generator and pusher prop; breaks battery energy bottleneck (11.9 kWh/kg fuel vs 250 Wh/kg battery) delivering 100 lb useful load over 1,000-1,300 nmi; beaconless autonomous deck recovery demonstrated with US Navy NAWCAD UX-24; lift-boom drag tax (Delta CD0 +25-35%) and payload-fuel trade-off identified. | 2026-11-23 |
 
 ---
 
@@ -2024,6 +2025,24 @@ When processing a new link via `/exprt <URL>`, append the findings using this fo
   * **Folding Arm Hinge Fatigue:** Multi-axis folding hinges act as structural stress risers, vulnerable to vibration loosening and sand/grit ingress.
   * **Visual Odometry Degeneracy:** Passive VIO degrades in thick smoke, blizzard whiteouts, or over featureless mud, inducing quadratic inertial drift accumulation.
 * **Architectural Lesson for UWE:** Validates UWE Law 1 (Kinematic Primacy) and Law 4 (Dual-Read Cognitive Synchronization) in the UCV domain: tactical squad superiority stems not from heavier batteries, but from aerodynamic disc loading optimization ($T/A$) paired with hands-free edge voice abstraction (REDQUEEN), turning the dismounted soldier from a micro-piloting technician into a high-cadence tactical commander.
+
+---
+
+### Case Study #99: Skyways Cargo UAV V3 / Skyreach (Heavy-Fuel Hybrid VTOL & Blue Water Logistics)
+* **Target Source:** [FB Reel 3396055770603256](https://www.facebook.com/reel/3396055770603256) / Unmanned Systems Technology & Skyways
+* **Date Analyzed:** 2026-11-23
+* **UWE 6-Character Token:** `UAV: AL-HP-WR`
+* **Hardware Abstraction Layer (HAL) Contracts:**
+  * **Core Interfaces:** `IVtolTransitionDrive`, `IHybridPowerBusManager`, `IShipUnderwayLandingController`
+  * **The HAL One-Sentence Definition:** *"Long-range hybrid cargo UAVs operating under IVtolTransitionDrive, IHybridPowerBusManager, and IShipUnderwayLandingController decouple naval blue-water logistics from multi-million-dollar tiltrotor flight hours by pairing high-energy-density heavy fuel cruise (JP-5, 11.9 kWh/kg) with runway-independent electric octo-quad VTOL and beaconless deck recovery, sustaining a 1,000+ nautical mile transit with up to 100 lbs of critical payload."*
+* **Physical Advantages (🟢):**
+  * **Heavy Fuel Specific Energy Arbitrage:** Decouples hover from cruise. 2-stroke heavy-fuel ICE running on standard naval JP-5/JP-8 delivers $11\,900\text{ Wh/kg}$ specific energy (48× higher than Li-ion batteries at $250\text{ Wh/kg}$), enabling 18–20 hour endurance and $>1,000\text{--}1,300\text{ nmi}$ trans-oceanic radius on a 163 kg ($C_2$) airframe.
+  * **In-Flight Bus Buffer Regeneration:** In forward wing-borne cruise, the ICE powers the pusher prop and simultaneously drives an onboard generator/alternator to recharge the electric VTOL buffer batteries to 100% SOC before arrival at distant vessels.
+  * **Beaconless Underway Naval Recovery:** Developed with US Navy NAWCAD UX-24, edge visual-inertial odometry tracks pitching flight decks and executes touchdown on moving warships without requiring specialized shipboard beacons or hardware modifications.
+* **Engineering Vulnerabilities / Trade-offs (🔴):**
+  * **Lift-Boom Parasitic Drag Tax:** Twin longitudinal booms and 8 stopped coaxial VTOL rotors impose a parasitic zero-lift drag penalty ($\Delta C_{D0} +25\dots35\%$), degrading clean fixed-wing $L/D$ from $\sim 17$ down to $11\dots12$.
+  * **Useful Load Exchange Rate:** Fuel mass ($m_{\text{fuel}}$) and cargo mass ($m_{\text{cargo}}$) share a strict 100 lb ceiling; carrying 80 lbs of payload contracts operating range down to $\sim 280\text{ miles}$, while maximum range requires throttling cargo to 10 lbs.
+* **Architectural Lesson for UWE:** Validates UWE Law 1 (Kinematic Primacy) and Law 3 (Hardware Abstraction & Decoupled Lethality) in expeditionary naval logistics: solving contested blue-water replenishment (UNREP) does not require multi-million-dollar V-22 tiltrotors or risking piloted helicopters; pairing an invariant, hybrid Lift+Cruise heavy-fuel airframe (`UAV: AL-HP-WR`) with autonomous beaconless deck recovery delivers an attritable, runway-independent maritime logistics pipeline across anti-access island chains.
 
 
 
