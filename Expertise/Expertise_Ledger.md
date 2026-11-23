@@ -116,6 +116,12 @@ Every entry records the physical medium, UWE Token, tested HAL contract, and arc
 | 97 | **Experimental Single-Wheel Gyro UGV** | [FB Reel](https://www.facebook.com/reel/1396489555451389) / Syber Monday | `UGV: WM-1E-PR` | `ISingleWheelDynamicBalancingGovernor` & `IKinematicTractionMarginController` | Single-wheel self-balancing tactical UGV (<100kg, Class 1); proves continuous wheeled rolling eliminates quadruped reciprocating inertia tax (CoT << 0.2 vs 0.8-1.5); 3-5x payload fraction and zero-radius turn; alpine scree slope (>35°-45°, tanθ > μ) identified as sole legitimate legged niche. | 2026-11-22 |
 | 98 | **Darkhive Obelisk MK1 (Autonomous Tactical Drone)** | [FB Reel](https://www.facebook.com/reel/1439060601061075) / Defense Advancement | `UCV: LQ-HE-PM` | `IAutonomousWaypointMissionGovernor` & `IVoiceTacticalIntentTranslator` | Autonomous backpack sUAS (1.8kg, 45-min loiter); 4 folding arms in 15x4x4" stowed tube unfold to 1.14m span (T/A <= 1.8 kg/m², FM >= 0.70); eliminates operator screen fixation via REDQUEEN edge-voice ATAK C2; VIO computer vision dead-reckoning sustains mission upon RF loss and GNSS denial; folding hinges identified as mechanical fatigue concentrators. | 2026-11-23 |
 | 99 | **Skyways Cargo UAV V3 / Skyreach (Heavy-Fuel Hybrid VTOL)** | [FB Reel](https://www.facebook.com/reel/3396055770603256) / UST & Skyways | `UAV: AL-HP-WR` | `IVtolTransitionDrive` & `IHybridPowerBusManager` & `IShipUnderwayLandingController` | Heavy-fuel (JP-5/JP-8/Jet A) Lift+Cruise cargo VTOL (163kg MTOW, 6.7m span, 18-20h endurance); octo-quad electric VTOL paired with 2-stroke ICE generator and pusher prop; breaks battery energy bottleneck (11.9 kWh/kg fuel vs 250 Wh/kg battery) delivering 100 lb useful load over 1,000-1,300 nmi; beaconless autonomous deck recovery demonstrated with US Navy NAWCAD UX-24; lift-boom drag tax (Delta CD0 +25-35%) and payload-fuel trade-off identified. | 2026-11-23 |
+| 100 | **MQ-9A Reaper (General Atomics)** | [Frontier Vision](https://www.facebook.com/story.php?story_fbid=122127721191032600&id=61580978027855) | `UAV: AM-TA-DR` | `ITurbopropManeuverFlightDirector` | Tactical strike MALE (4.76t MTOW, 20m span, 27h endurance); Honeywell TPE331 turboprop; 1,700kg payload (Hellfire/GBU-12); high RCS in contested A2/AD airspace and paved runway dependence ($C_4$). | 2026-11-23 |
+| 101 | **RQ-4 Global Hawk (Northrop Grumman)** | [Frontier Vision](https://www.facebook.com/story.php?story_fbid=122127721191032600&id=61580978027855) | `UAV: AH-TR-SS` | `IHighAltitudeTurbofanFlightDirector` | Strategic HALE ISR (14.6t MTOW, 39.9m span, 34+h endurance); Rolls-Royce AE 3007H turbofan; HISAR SAR/EO/IR sensor suite; 60,000 ft ceiling; extreme procurement/loss cost ($130M+) and high-altitude SAM vulnerability. | 2026-11-23 |
+| 102 | **Bayraktar TB2 (Baykar)** | [Frontier Vision](https://www.facebook.com/story.php?story_fbid=122127721191032600&id=61580978027855) | `UAV: AL-PA-HR` | `ILightTacticalPistonFlightDirector` | Light tactical armed MALE (700kg MTOW, 12m span, 24+h endurance); Rotax 912 piston engine; 150kg payload (4x MAM-L/C); lower acquisition cost and short austere runway capability; vulnerable to modern layered SHORAD/EW. | 2026-11-23 |
+| 103 | **Bayraktar Akinci (Baykar)** | [Frontier Vision](https://www.facebook.com/story.php?story_fbid=122127721191032600&id=61580978027855) | `UAV: AH-TT-AR` | `ITwinTurbopropMultiRoleFlightDirector` | Heavy twin-turboprop HALE/UCAV (6.0t MTOW, 20m span, 25+h endurance); 2x AI-450T/PT6A engines; 1,500kg standoff munition payload (SOM-A, Mark 84); integrated AESA radar; strategic airfield footprint ($C_4$). | 2026-11-23 |
+| 104 | **TAI Anka (Turkish Aerospace)** | [Frontier Vision](https://www.facebook.com/story.php?story_fbid=122127721191032600&id=61580978027855) | `UAV: AM-PD-DR` | `ITurboDieselHighAltitudeGovernor` | Theater reconnaissance/strike MALE (1.7t MTOW, 17.5m span, 30h endurance); TEI PD170 turbodiesel piston engine; SAR/ISAR payload; SATCOM BLOS; all-weather operational ceiling (30,000 ft). | 2026-11-23 |
+| 105 | **Wing Loong II & CH-5 Rainbow (AVIC & CASC)** | [Frontier Vision](https://www.facebook.com/story.php?story_fbid=122127721191032600&id=61580978027855) | `UAV: AM-TA-DR`<br>`UAV: AM-PA-DR` | `ITurbopropCombatFlightDirector` & `IHeavyFuelUltraEnduranceGovernor` | Chinese MALE strike and ultra-endurance benchmark pair; Wing Loong II (4.2t MTOW, turboprop, 480kg weapons) and CH-5 (3.3t MTOW, heavy-fuel piston, 60h loiter, 10,000 km range); low-cost mass export alternatives with standard runway vulnerability ($C_4$). | 2026-11-23 |
 
 ---
 
@@ -2044,23 +2050,84 @@ When processing a new link via `/exprt <URL>`, append the findings using this fo
   * **Useful Load Exchange Rate:** Fuel mass ($m_{\text{fuel}}$) and cargo mass ($m_{\text{cargo}}$) share a strict 100 lb ceiling; carrying 80 lbs of payload contracts operating range down to $\sim 280\text{ miles}$, while maximum range requires throttling cargo to 10 lbs.
 * **Architectural Lesson for UWE:** Validates UWE Law 1 (Kinematic Primacy) and Law 3 (Hardware Abstraction & Decoupled Lethality) in expeditionary naval logistics: solving contested blue-water replenishment (UNREP) does not require multi-million-dollar V-22 tiltrotors or risking piloted helicopters; pairing an invariant, hybrid Lift+Cruise heavy-fuel airframe (`UAV: AL-HP-WR`) with autonomous beaconless deck recovery delivers an attritable, runway-independent maritime logistics pipeline across anti-access island chains.
 
+---
+
+### Case Study #100: General Atomics MQ-9A Reaper (Armed Tactical MALE Strike Benchmark)
+* **Target Source:** [Frontier Vision Top 10 Infographic](https://www.facebook.com/story.php?story_fbid=122127721191032600&id=61580978027855)
+* **Date Analyzed:** 2026-11-23
+* **UWE 6-Character Token:** `UAV: AM-TA-DR`
+* **Hardware Abstraction Layer (HAL) Contract:** `ITurbopropManeuverFlightDirector` & `IPrecisionGuidedMunitionsReleaseGovernor`
+* **The HAL One-Sentence Definition:** An autonomous turboprop tactical flight director orchestrating 50,000-ft loiter profiles, Hellfire/GBU-12 weapon release envelopes, and Ku/Ka SATCOM BLOS targeting loops.
+* **Physical Advantages (🟢):** 1,700 kg payload capacity and 27-hour clean endurance on heavy fuel (Honeywell TPE331, 900 shp); 50,000 ft ceiling.
+* **Engineering Vulnerabilities & Attrition Limits (🔴):** High radar cross-section ($\sigma > 1.5\text{ m}^2$) makes it vulnerable to SAMs (S-300/400, Buk) in A2/AD airspace; strict dependency on 1,500m+ paved runways ($C_4$).
+* **Architectural Lesson for UWE:** Validates UWE Article 1 (*The Alt-Endurance Trap*): classical MALE platforms designed for counter-insurgency fail in peer attrition warfare; high loiter hours cannot compensate for lack of kinetic survivability or runway dependence.
+
+
+---
+
+### Case Study #101: Northrop Grumman RQ-4 Global Hawk (Strategic HALE High-Altitude Reconnaissance)
+* **Target Source:** [Frontier Vision Top 10 Infographic](https://www.facebook.com/story.php?story_fbid=122127721191032600&id=61580978027855)
+* **Date Analyzed:** 2026-11-23
+* **UWE 6-Character Token:** `UAV: AH-TR-SS`
+* **Hardware Abstraction Layer (HAL) Contract:** `IHighAltitudeTurbofanFlightDirector` & `IStrategicWideAreaSarScheduler`
+* **The HAL One-Sentence Definition:** An autonomous high-altitude turbofan flight director managing continuous 60,000-ft laminar cruise regimes, dynamic HISAR SAR/MTI radar scheduling, and wideband strategic SATCOM uplinks.
+* **Physical Advantages (🟢):** Unmatched 34+ hour high-altitude endurance and 22,780 km range on a single sortie (Rolls-Royce AE 3007H turbofan); 60,000 ft service ceiling.
+* **Engineering Vulnerabilities & Attrition Limits (🔴):** Extremely high unit acquisition cost ($130M+) and large physical wingspan (39.9m); completely vulnerable to long-range high-altitude SAMs (S-400, Patriot, Iranian Khordad-15 historical shootdown in 2019); rigid dependence on massive airbases ($C_4$).
+* **Architectural Lesson for UWE:** Validates UWE Law 1 (Kinematic Primacy) in strategic ISR: exquisite, super-expensive HALE giants are non-attritable liabilities over near-peer battlefields; true strategic resilience requires disaggregated LEO orbital constellations (`UOV`) paired with attritable high-speed aerodynamic penetrators.
 
 
 
+---
+
+### Case Study #102: Baykar Bayraktar TB2 (Tactical Light MALE Armed Strike)
+* **Target Source:** [Frontier Vision Top 10 Infographic](https://www.facebook.com/story.php?story_fbid=122127721191032600&id=61580978027855)
+* **Date Analyzed:** 2026-11-23
+* **UWE 6-Character Token:** `UAV: AL-PA-HR`
+* **Hardware Abstraction Layer (HAL) Contract:** `ILightTacticalPistonFlightDirector` & `IMicroPrecisionStrikeGovernor`
+* **The HAL One-Sentence Definition:** An autonomous piston tactical flight director managing austere runway operations, line-of-sight C-band tracking, and micro-munition (MAM-L/C) gravity release profiles.
+* **Physical Advantages (🟢):** Low unit cost (\$2M–\$5M), lightweight airframe (700 kg MTOW, 12m span), and 24+ hour endurance on Rotax 912 fuel; operable from short austere roadways.
+* **Engineering Vulnerabilities & Attrition Limits (🔴):** Limited 150 kg payload; slow cruise (130 km/h) and moderate ceiling (25,000 ft) make it an easy intercept for layered SHORAD (Tor-M2, Pantsir) and C-band jamming.
+* **Architectural Lesson for UWE:** Validates UWE Law 2 (Hierarchical Containerization) and Law 3 (Hardware Abstraction): light tactical MALE represents the transitional bridge from exquisite $C_4$ airbases toward tactical $C_2$ mobility.
 
 
+---
+
+### Case Study #103: Baykar Bayraktar Akinci (Heavy High-Altitude Twin-Turboprop UCAV)
+* **Target Source:** [Frontier Vision Top 10 Infographic](https://www.facebook.com/story.php?story_fbid=122127721191032600&id=61580978027855)
+* **Date Analyzed:** 2026-11-23
+* **UWE 6-Character Token:** `UAV: AH-TT-AR`
+* **Hardware Abstraction Layer (HAL) Contract:** `ITwinTurbopropMultiRoleFlightDirector` & `IHeavyStandoffMunitionsGovernor`
+* **The HAL One-Sentence Definition:** An autonomous twin-turboprop flight director managing asymmetric engine-out thrust trim, nose-mounted AESA radar air-to-air/air-to-ground mode interleaving, and heavy standoff cruise missile (SOM-A) deployment envelopes.
+* **Physical Advantages (🟢):** Heavy 1,500 kg payload capacity on 6,000 kg MTOW; twin turboprop power (2x AI-450T or PT6A); high ceiling (45,000 ft) and 25+ hour endurance.
+* **Engineering Vulnerabilities & Attrition Limits (🔴):** Large physical radar cross-section ($\sigma > 2\text{ m}^2$) and total reliance on major military airfields with long paved runways ($C_4$).
+* **Architectural Lesson for UWE:** Validates the heavy multi-role UCAV archetype; demonstrates that carrier-class payloads (SOM cruise missiles) require standoff deployment outside adversary integrated SAM rings.
 
 
+---
+
+### Case Study #104: Turkish Aerospace TAI Anka (MALE Theater Reconnaissance & Strike UAS)
+* **Target Source:** [Frontier Vision Top 10 Infographic](https://www.facebook.com/story.php?story_fbid=122127721191032600&id=61580978027855)
+* **Date Analyzed:** 2026-11-23
+* **UWE 6-Character Token:** `UAV: AM-PD-DR`
+* **Hardware Abstraction Layer (HAL) Contract:** `ITurboDieselHighAltitudeGovernor` & `ISarTargetTrackingCoordinator`
+* **The HAL One-Sentence Definition:** An autonomous turbodiesel engine and flight director managing high-altitude fuel-air mixture, onboard SAR/ISAR moving target indication, and secure SATCOM BLOS targeting.
+* **Physical Advantages (🟢):** TEI PD170 indigenous turbodiesel piston engine delivering high fuel efficiency and 30-hour persistence; 30,000 ft operational ceiling; dual-redundant SATCOM.
+* **Engineering Vulnerabilities & Attrition Limits (🔴):** 1.7t MTOW platform with 17.5m wingspan remains an unstealthy radar target; dependent on protected airbases with prepared runways ($C_4$).
+* **Architectural Lesson for UWE:** Validates national supply-chain sovereignty (indigenous PD170 turbodiesel); demonstrates that theater MALE platforms must transition from vulnerable frontline strike to deep-rear C4ISR standoff ISR anchors.
 
 
+---
 
-
-
-
-
-
-
-
+### Case Study #105: AVIC Wing Loong II & CASC CH-5 Rainbow (Chinese MALE Strike Suite)
+* **Target Source:** [Frontier Vision Top 10 Infographic](https://www.facebook.com/story.php?story_fbid=122127721191032600&id=61580978027855)
+* **Date Analyzed:** 2026-11-23
+* **UWE 6-Character Tokens:** `UAV: AM-TA-DR` (Wing Loong II) & `UAV: AM-PA-DR` (CH-5 Rainbow)
+* **Pre-Codified Benchmarks:** Cross-references Case #63 (MQ-9B), Case #67 (Heron TP), Case #69 (MQ-4C).
+* **Hardware Abstraction Layer (HAL) Contract:** `ITurbopropCombatFlightDirector` & `IHeavyFuelUltraEnduranceGovernor`
+* **The HAL One-Sentence Definition:** An integrated export flight director governing turboprop (WJ-9A) and heavy-fuel piston architectures, multi-hardpoint missile release, and 60-hour ultra-endurance loiter routes.
+* **Physical Advantages (🟢):** Low unit cost enabling mass export; Wing Loong II carries 480 kg weapons on 6 pylons; CH-5 delivers 60+ hour loiter and 10,000 km range on heavy fuel.
+* **Engineering Vulnerabilities & Attrition Limits (🔴):** Standard subsonic, high-RCS layout vulnerable to medium-tier SAM systems; total operational dependency on vulnerable $C_4$ airbase runways.
+* **Architectural Lesson for UWE:** Validates UWE Article 1 (*The Alt-Endurance Trap*): Chinese mass production of classical MALE systems demonstrates industrial capacity, but unstealthy, runway-bound MALE drones cannot survive in peer anti-access warfare.
 
 
 
