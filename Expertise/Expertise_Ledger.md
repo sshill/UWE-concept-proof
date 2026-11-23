@@ -114,6 +114,7 @@ Every entry records the physical medium, UWE Token, tested HAL contract, and arc
 | 95 | **NATO / EDA / New Space Economy (Drone Warfare Landscape)** | [LinkedIn](https://lnkd.in/p/dH9HVkep) | `C2: MB-HR-GW`<br>`UAV: AI-TF-DR`<br>`UCV: CQ-HE-AR` | `ICrossDomainKillWebRouter` & `IDecoupledLethalityGovernor` | Doctrinal audit of Western tactical drone landscape; 4 points of convergence (FPV as view format, autonomy != immunity, TCO, multi-bearer comms); 5 critical gaps (rejection of C-UAS as obsolete silo, flat taxonomy trap vs HAL, peacetime complement myth, lack of C0-C4 containerization). | 2026-11-22 |
 | 96 | **A Tale of Two Markets (FitzGerald / Boyle)** | [LinkedIn](https://lnkd.in/p/dvdsTXja) & [War on the Rocks](https://warontherocks.com/cogs-of-war/a-tale-of-two-markets-a-dickensian-take-on-the-coming-years-in-defense-tech/) | `C2: MB-HR-GW`<br>`HAL: IP-DL-CR` | `IHardwareAbstractionLayerGovernor` & `ITotalAttritionEconomicsEngine` | Doctrinal critique of defense acquisition; exposes 'product contracts' winner-take-all trap, Valley of Death, lobbying vs engineering; solved via UWE HAL & Decoupled Lethality, C0-C4 containerization, frontline attrition physics, in-flight dynamic retargeting, and 6-char algorithmic audit. | 2026-11-22 |
 | 97 | **Experimental Single-Wheel Gyro UGV** | [FB Reel](https://www.facebook.com/reel/1396489555451389) / Syber Monday | `UGV: WM-1E-PR` | `ISingleWheelDynamicBalancingGovernor` & `IKinematicTractionMarginController` | Single-wheel self-balancing tactical UGV (<100kg, Class 1); proves continuous wheeled rolling eliminates quadruped reciprocating inertia tax (CoT << 0.2 vs 0.8-1.5); 3-5x payload fraction and zero-radius turn; alpine scree slope (>35°-45°, tanθ > μ) identified as sole legitimate legged niche. | 2026-11-22 |
+| 98 | **Darkhive Obelisk MK1 (Autonomous Tactical Drone)** | [FB Reel](https://www.facebook.com/reel/1439060601061075) / Defense Advancement | `UCV: LQ-HE-PM` | `IAutonomousWaypointMissionGovernor` & `IVoiceTacticalIntentTranslator` | Autonomous backpack sUAS (1.8kg, 45-min loiter); 4 folding arms in 15x4x4" stowed tube unfold to 1.14m span (T/A <= 1.8 kg/m², FM >= 0.70); eliminates operator screen fixation via REDQUEEN edge-voice ATAK C2; VIO computer vision dead-reckoning sustains mission upon RF loss and GNSS denial; folding hinges identified as mechanical fatigue concentrators. | 2026-11-23 |
 
 ---
 
@@ -2005,6 +2006,24 @@ When processing a new link via `/exprt <URL>`, append the findings using this fo
   * **Inverted Pendulum Falloff Risk:** Relies on active motor torque to sustain upright equilibrium; power loss results in instantaneous airframe collapse.
   * **The Alpine Traction Ceiling:** When terrain slope exceeds tire traction ($\tan\theta > \mu$), rolling fails into wheel-spin; multi-point legged crawlers (`L`) remain the sole viable architecture for extreme rocky cliffs and loose scree.
 * **Architectural Lesson for UWE:** Validates UWE Law 1 (Kinematic Primacy) in the UGV domain under the canonical `[WP]-[DE]-[TC]` matrix. Demolishes commercial marketing claims of legged "robot dogs" as universal combat platforms. Continuous wheeled rolling (`W`) is physically superior in 95% of operational scenarios, restricting legged kinematics (`L`) strictly to extreme alpine incline niches.
+
+---
+
+### Case Study #98: Darkhive Obelisk MK1 (Autonomous Tactical Copter & Edge-Voice C2)
+* **Target Source:** [FB Reel 1439060601061075](https://www.facebook.com/reel/1439060601061075) / Defense Advancement
+* **Date Analyzed:** 2026-11-23
+* **UWE 6-Character Token:** `UCV: LQ-HE-PM`
+* **Hardware Abstraction Layer (HAL) Contracts:**
+  * **Core Interfaces:** `IAutonomousWaypointMissionGovernor`, `IVoiceTacticalIntentTranslator`, `IMeshRiderBandAdaptiveController`
+  * **The HAL One-Sentence Definition:** *"Backpack autonomous tactical multirotors operating under IAutonomousWaypointMissionGovernor and IVoiceTacticalIntentTranslator decouple soldier intent from screen-staring latency via edge-voice ATAK C2 and complete GNSS-denied waypoint patrols on visual-inertial odometry with disc loading \(T/A \le 1.8\text{ kg/m}^2\), sustaining a 45-minute mission loiter beyond radio line-of-sight."*
+* **Physical Advantages (🟢):**
+  * **Low Disc Loading & High Loiter Ratio:** 4 folding arms stow into 15x4x4" tube but expand to 1.14m diameter, cutting disc loading ($T/A \le 1.8\text{ kg/m}^2$) and raising Figure of Merit ($\text{FM} \ge 0.70$) to achieve 45 minutes on 1.8 kg AUW.
+  * **Operator Cognitive Decoupling (REDQUEEN):** Voice-activated Cursor-on-Target (CoT) over tactical PTT radios removes the lethality bottleneck of looking down at ground control screens in contested trenches.
+  * **Radio-Silent VIO Autonomous Continuation:** Losing radio link or encountering hostile GNSS denial triggers automatic visual dead-reckoning continuation rather than hovering as a static RF/optical target.
+* **Engineering Vulnerabilities / Trade-offs (🔴):**
+  * **Folding Arm Hinge Fatigue:** Multi-axis folding hinges act as structural stress risers, vulnerable to vibration loosening and sand/grit ingress.
+  * **Visual Odometry Degeneracy:** Passive VIO degrades in thick smoke, blizzard whiteouts, or over featureless mud, inducing quadratic inertial drift accumulation.
+* **Architectural Lesson for UWE:** Validates UWE Law 1 (Kinematic Primacy) and Law 4 (Dual-Read Cognitive Synchronization) in the UCV domain: tactical squad superiority stems not from heavier batteries, but from aerodynamic disc loading optimization ($T/A$) paired with hands-free edge voice abstraction (REDQUEEN), turning the dismounted soldier from a micro-piloting technician into a high-cadence tactical commander.
 
 
 
