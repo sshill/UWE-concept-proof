@@ -123,6 +123,7 @@ Every entry records the physical medium, UWE Token, tested HAL contract, and arc
 | 104 | **TAI Anka (Turkish Aerospace)** | [Frontier Vision](https://www.facebook.com/story.php?story_fbid=122127721191032600&id=61580978027855) | `UAV: AM-PD-DR` | `ITurboDieselHighAltitudeGovernor` | Theater reconnaissance/strike MALE (1.7t MTOW, 17.5m span, 30h endurance); TEI PD170 turbodiesel piston engine; SAR/ISAR payload; SATCOM BLOS; all-weather operational ceiling (30,000 ft). | 2026-11-23 |
 | 105 | **Wing Loong II & CH-5 Rainbow (AVIC & CASC)** | [Frontier Vision](https://www.facebook.com/story.php?story_fbid=122127721191032600&id=61580978027855) | `UAV: AM-TA-DR`<br>`UAV: AM-PA-DR` | `ITurbopropCombatFlightDirector` & `IHeavyFuelUltraEnduranceGovernor` | Chinese MALE strike and ultra-endurance benchmark pair; Wing Loong II (4.2t MTOW, turboprop, 480kg weapons) and CH-5 (3.3t MTOW, heavy-fuel piston, 60h loiter, 10,000 km range); low-cost mass export alternatives with standard runway vulnerability ($C_4$). | 2026-11-23 |
 | 106 | **Shenzhen Number Three (uav3.com) Folding Multirotor Suite** | [FB Reel 971635529040716](https://www.facebook.com/reel/971635529040716) | `UCV: CB-EL-DR` | `IFoldingArmKinematicsDeployer` & `IStructuralResonanceAdaptiveFilter` | Tactical folding multirotor suite with 'switchblade' arm kinematics; collapses volume by 65–75% into C1 backpack/tube footprint; enables instant canister/trench launch; trade-offs in structural hinge compliance and wiring fatigue. | 2026-11-23 |
+| 107 | **Aquadrone Cargo Whale 700 (Amphibious Riverine Carrier USV)** | [FB Reel 1130129246083534](https://www.facebook.com/reel/1130129246083534) | `USV: PT-PC-RS` | `IAmphibiousBeachingController` & `ICarrierRampDeploymentGateway` | Autonomous shallow-draft (38 cm) landing craft carrier USV; carries 1,500 kg payload (UGV ground robots, CASEVAC litters, ammunition); 115 hp engine reaching 46 km/h; enables direct beaching onto unpaved riverbanks without fixed dock infrastructure. | 2026-11-23 |
 
 ---
 
@@ -2146,6 +2147,23 @@ When processing a new link via `/exprt <URL>`, append the findings using this fo
   * **Wiring Fatigue:** Repeated folding cycles high-current ESC/motor copper cables across the hinge axis, creating fatigue fracture risks.
   * **Parasitic Mass:** Mechanical locks and pivots add 7–12% to empty frame weight, reducing hover efficiency.
 * **Architectural Lesson for UWE:** Validates UWE Law 2 (Hierarchical Containerization) and Law 1 (Kinematic Primacy) in the UCV domain: in trench warfare attrition logistics, volumetric density ($C_1$) and sealed canister readiness outweigh marginal hover efficiency, proving that collapsible "switchblade" airframe kinematics provide the decisive logistical advantage for mass tactical dispersion.
+
+---
+
+### Case Study #107: Aquadrone Cargo Whale 700 (Amphibious Riverine Carrier USV)
+* **Target Source:** [FB Reel 1130129246083534](https://www.facebook.com/reel/1130129246083534) / Aquadrone B.V. & Shock Facts Techno
+* **Date Analyzed:** 2026-11-23
+* **UWE 6-Character Token:** `USV: PT-PC-RS`
+* **Hardware Abstraction Layer (HAL) Contract:** `IAmphibiousBeachingController` & `ICarrierRampDeploymentGateway`
+* **The HAL One-Sentence Definition:** An autonomous landing craft flight director governing shallow-draft (38 cm) beaching approaches, maintaining thrust lock against broaching, and compensating center-of-gravity shifts during deployment of 1,500 kg UGV parasites or casualty litters.
+* **Physical Advantages (🟢):**
+  * **Ultra-Shallow Draft (38 cm):** Direct beaching onto sand/mud shoals without dock facilities.
+  * **Amphibious Carrier Symbiosis:** Transports 1,500 kg payload (115 hp petrol engine, 46 km/h sprint); deploys non-amphibious Ground Robots (UGVs) onto contested beachheads.
+* **Engineering Vulnerabilities & Trade-offs (🔴):**
+  * **Current-Induced Broaching Hazard:** Grounding on river shoals exposes the 7m hull to cross-flow lateral moments; requires continuous forward thrust until cargo egress completes to prevent beam-to-wave swamping.
+  * **Center-of-Gravity Discontinuity:** Rapid rollout of a 1.5t UGV creates sudden trim changes and stern snap, risking deck immersion in river chop.
+  * **Radar Silhouette:** Open flat cargo deck loaded with metallic UGV/ammo containers exhibits high RCS without aerosol/smoke masking.
+* **Architectural Lesson for UWE:** Validates UWE Law 2 (Hierarchical Containerization) and Law 3 (Hardware Abstraction & Decoupled Lethality) in the USV domain: riverine barrier crossing fails when forced onto single universal platforms; pairing an amphibious USV carrier (`USV: PT-PC-RS`) with edge tactical UGVs (`UGV: GL-EC-DR`) decouples water transit survivability from dry-land combat assault.
 
 
 
