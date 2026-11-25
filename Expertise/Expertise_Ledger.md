@@ -126,6 +126,7 @@ Every entry records the physical medium, UWE Token, tested HAL contract, and arc
 | 107 | **Aquadrone Cargo Whale 700 (Amphibious Riverine Carrier USV)** | [FB Reel 1130129246083534](https://www.facebook.com/reel/1130129246083534) | `USV: PT-PC-RS` | `IAmphibiousBeachingController` & `ICarrierRampDeploymentGateway` | Autonomous shallow-draft (38 cm) landing craft carrier USV; carries 1,500 kg payload (UGV ground robots, CASEVAC litters, ammunition); 115 hp engine reaching 46 km/h; enables direct beaching onto unpaved riverbanks without fixed dock infrastructure. | 2026-11-23 |
 | 108 | **Saildrone Surveyor SD-3001 Armed USV (Lockheed Martin JAGM)** | [FB Reel 2136237396992265](https://www.facebook.com/reel/2136237396992265) | `USV: WV-HK-PS` | `IAresRemoteMissileFireDirector` & `IWingsailBlastDeconflictionGovernor` | 20m autonomous wave-piercing wingsail USV armed with dual-cell AGM-179 JAGM launcher; 270-day wind/solar loiter; validated in RIMPAC live fire via U.S. Navy ARES off-board targeting; decouples kinetic strike cells from $2B+ destroyers. | 2026-11-23 |
 | 109 | **Rannon 40mm C-UAS Mini-Rocket** | [LinkedIn](https://lnkd.in/p/dfnn3Mry) / Belgian MoD & ARTEX 26 | `UAV: AL-TK-DR` | `ITerminalCorrectionPayload` & `IMicroRocketTerminalHomingPayload` | 40mm micro-rocket (1.2 kg, 400mm, 500g HE-FRAG proximity payload); unguided version misses at 250+ m/s closing speed ($V_{\text{rel}} \approx 400\text{--}660\text{ m/s}$); requires €70 Edge-AI retrofit (CMOS + RV1106 + 2 micro-canards) generating 2.0-2.5G lateral acceleration to ensure 3m lethal burst sphere; integrated with UWE jet interceptor (TVC + nose RCS bleed thrusters) for 0.25s sub-degree pre-alignment; axial revolver drum enables 8-round salvo in 10-12s, destroying Shahed swarms at 1:70 cost ratio. | 2026-11-25 |
+| 110 | **STARK OWE-V VIRTUS & Helsing HX-2 Loitering Munitions** | [LinkedIn](https://lnkd.in/p/dw9HHjCM) / [Defence Industry Europe](https://defence-industry.eu/germany-says-virtus-and-hx-2-loitering-munitions-pass-live-fire-trials-with-first-deliveries-due-by-end-of-2026/) | `UAV: AL-EK-DO` (VIRTUS)<br>`UAV: AL-EK-DO` (HX-2) | `IVtolLoiteringTransitionDirector` & `ICruciformXWingFlightDirector` & `ITerminalOpticalTrackingGateway` | Comparative kinematics in Bundeswehr live-fire trials (WTD 91 Meppen) for Brigade 45 in Lithuania; VIRTUS trades 15% hover payload penalty for 100% runway/rail independence in forested terrain; HX-2 tandem cruciform X-wing delivers high-G terminal dive agility (220+ km/h) without roll lag; Altra AI edge visual seeker maintains target lock under total EW jamming; validates UWE Law 1 (Kinematic Primacy) and Law 3 (Hardware Abstraction & Decoupled Lethality) in the C1 loitering munition tier. | 2026-11-25 |
 
 ---
 
@@ -2201,9 +2202,27 @@ When processing a new link via `/exprt <URL>`, append the findings using this fo
   * **Carrier Pre-Pointing Dependency:** Narrow seeker FOV ($\pm 8^\circ$) demands carrier pre-alignment with TVC and nose RCS bleed thrusters within 0.25s.
 * **Architectural Lesson for UWE:** Validates UWE Law 3 (Hardware Abstraction & Decoupled Lethality) and Law 1 (Kinematic Primacy) in the C-UAS domain: defeating saturation raids of 40-50 drones requires decoupling the expensive reusable supersonic jet carrier from cheap, consumable micro-effectors. Upgrading unguided 40mm rockets with €70 Edge-AI homing kits bridges the gap between unaffordable SAM missiles and ineffective unguided fire, nullifying swarm attrition economics.
 
+---
 
+### Case Study #110: STARK OWE-V VIRTUS & Helsing HX-2 Loitering Munitions (Bundeswehr Live-Fire Trials)
+* **Target Source:** [LinkedIn Post](https://lnkd.in/p/dw9HHjCM) / [Defence Industry Europe](https://defence-industry.eu/germany-says-virtus-and-hx-2-loitering-munitions-pass-live-fire-trials-with-first-deliveries-due-by-end-of-2026/)
+* **Date Analyzed:** 2026-11-25
+* **UWE 6-Character Tokens:**
+  * **STARK OWE-V VIRTUS:** `UAV: AL-EK-DO`
+  * **Helsing HX-2:** `UAV: AL-EK-DO`
+* **Hardware Abstraction Layer (HAL) Contract:** `IVtolLoiteringTransitionDirector` & `ICruciformXWingFlightDirector` & `ITerminalOpticalTrackingGateway`
+* **The HAL One-Sentence Definition:** An autonomous strike director abstracting airframe kinematics (vertical lift-to-cruise transition vs. cruciform X-wing high-G terminal tracking) while enforcing ITerminalOpticalTrackingGateway to maintain millisecond target track lock through RF-jammed dives without operator datalinks.
 
+* **Physical Advantages (🟢):**
+  * **STARK VIRTUS (VTOL Independence):** Vertical launch eliminates catapults, pneumatic rails, and cleared strip requirements; deployable from dense forest clearings or tight infantry fighting vehicle perimeters.
+  * **Helsing HX-2 (Cruciform Agility):** Symmetrical tandem X-wing control surfaces provide decoupled pitch/yaw response without roll-to-turn lag, sustaining high-G terminal corrections at 220+ km/h against moving targets.
+  * **EW-Resilient Visual Navigation:** Onboard edge AI (*Altra* and optical seeker architectures) executes scene matching and contrast tracking, ensuring terminal CEP < 1m even with severed C2 datalinks.
+* **Engineering Vulnerabilities & Trade-offs (🔴):**
+  * **VTOL Parasitic Mass Tax (VIRTUS):** Dedicated vertical lift motors impose a ~15–20% deadweight and drag penalty during horizontal cruise, slightly degrading maximum loiter efficiency relative to pure aerodynamic wings.
+  * **Launch Footprint (HX-2):** Relying on container tube/rail launch requires vehicle-mounted or pneumatic acceleration hardware, increasing tactical setup signature relative to zero-footprint VTOL platforms.
 
+  * **Battery Thermal Gradient in Cold Climates:** Deployment in Baltic operational theaters (Brigade 45 Lithuania) risks internal cell resistance spikes ($R_{\text{int}}$) and voltage sag ($V_{\text{sag}}$) at sub-zero temperatures, mandating active pre-launch battery thermal conditioning.
+* **Architectural Lesson for UWE:** Validates UWE Law 1 (Kinematic Primacy) and Law 3 (Hardware Abstraction & Decoupled Lethality) in the tactical strike domain: loitering munitions within the identical operational token class (`UAV: AL-EK-DO`) legitimately bifurcate into distinct physical kinematic branches (VTOL zero-footprint dispersion vs. cruciform high-G aerodynamic sprint). The UWE Hardware Abstraction Layer decouples mission planning and target handover from airframe dynamics, allowing army formations to deploy heterogeneous effector swarms from a unified operational command cloud.
 
 
 
