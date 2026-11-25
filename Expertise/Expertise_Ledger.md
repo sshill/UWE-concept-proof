@@ -125,6 +125,7 @@ Every entry records the physical medium, UWE Token, tested HAL contract, and arc
 | 106 | **Shenzhen Number Three (uav3.com) Folding Multirotor Suite** | [FB Reel 971635529040716](https://www.facebook.com/reel/971635529040716) | `UCV: CB-EL-DR` | `IFoldingArmKinematicsDeployer` & `IStructuralResonanceAdaptiveFilter` | Tactical folding multirotor suite with 'switchblade' arm kinematics; collapses volume by 65–75% into C1 backpack/tube footprint; enables instant canister/trench launch; trade-offs in structural hinge compliance and wiring fatigue. | 2026-11-23 |
 | 107 | **Aquadrone Cargo Whale 700 (Amphibious Riverine Carrier USV)** | [FB Reel 1130129246083534](https://www.facebook.com/reel/1130129246083534) | `USV: PT-PC-RS` | `IAmphibiousBeachingController` & `ICarrierRampDeploymentGateway` | Autonomous shallow-draft (38 cm) landing craft carrier USV; carries 1,500 kg payload (UGV ground robots, CASEVAC litters, ammunition); 115 hp engine reaching 46 km/h; enables direct beaching onto unpaved riverbanks without fixed dock infrastructure. | 2026-11-23 |
 | 108 | **Saildrone Surveyor SD-3001 Armed USV (Lockheed Martin JAGM)** | [FB Reel 2136237396992265](https://www.facebook.com/reel/2136237396992265) | `USV: WV-HK-PS` | `IAresRemoteMissileFireDirector` & `IWingsailBlastDeconflictionGovernor` | 20m autonomous wave-piercing wingsail USV armed with dual-cell AGM-179 JAGM launcher; 270-day wind/solar loiter; validated in RIMPAC live fire via U.S. Navy ARES off-board targeting; decouples kinetic strike cells from $2B+ destroyers. | 2026-11-23 |
+| 109 | **Rannon 40mm C-UAS Mini-Rocket** | [LinkedIn](https://lnkd.in/p/dfnn3Mry) / Belgian MoD & ARTEX 26 | `UAV: AL-TK-DR` | `ITerminalCorrectionPayload` & `IMicroRocketTerminalHomingPayload` | 40mm micro-rocket (1.2 kg, 400mm, 500g HE-FRAG proximity payload); unguided version misses at 250+ m/s closing speed ($V_{\text{rel}} \approx 400\text{--}660\text{ m/s}$); requires €70 Edge-AI retrofit (CMOS + RV1106 + 2 micro-canards) generating 2.0-2.5G lateral acceleration to ensure 3m lethal burst sphere; integrated with UWE jet interceptor (TVC + nose RCS bleed thrusters) for 0.25s sub-degree pre-alignment; axial revolver drum enables 8-round salvo in 10-12s, destroying Shahed swarms at 1:70 cost ratio. | 2026-11-25 |
 
 ---
 
@@ -2182,6 +2183,24 @@ When processing a new link via `/exprt <URL>`, append the findings using this fo
   * **Wingsail Thermal & Shock Load:** Rocket exhaust from JAGM launch imposes severe blast loads on the composite wingsail, requiring millisecond wing-lock synchronization.
   * **Saline Corrosion in Open Ocean:** Months of exposure in Sea State 5/6 salt spray demands hermetic launcher canister protection.
 * **Architectural Lesson for UWE:** Validates UWE Law 3 (Hardware Abstraction & Decoupled Lethality) and Law 1 (Kinematic Primacy) in the USV domain: surface warfare supremacy transitions from multi-billion-dollar concentrated targets to distributed, uncrewed floating missile magazines where endurance is governed by natural physical gradients (wind/solar) rather than fuel burn.
+
+---
+
+### Case Study #109: Rannon 40mm C-UAS Mini-Rocket (Belgian MoD ARTEX 26)
+* **Target Source:** [LinkedIn Post](https://lnkd.in/p/dfnn3Mry) / Tim De Zitter (Belgian MoD) & Rannon
+* **Date Analyzed:** 2026-11-25
+* **UWE 6-Character Token:** `UAV: AL-TK-DR`
+* **Hardware Abstraction Layer (HAL) Contract:** `ITerminalCorrectionPayload` & `IMicroRocketTerminalHomingPayload`
+* **The HAL One-Sentence Definition:** An autonomous terminal homing micro-rocket effector contract executing edge-AI visual target tracking (Proportional Navigation) via dual-axis micro-canards within the final 1.5s of high-closing-velocity intercept, compensating carrier launch dispersion and guaranteeing penetration of the 3m proximity burst sphere.
+* **Physical Advantages (🟢):**
+  * **Ultra-Low Cost:** 40mm, 1.2 kg, 500g HE-FRAG payload; €70 Edge-AI retrofit (CMOS + RV1106 + 2 micro-canards) yields ~$420 total unit cost vs $30k target (1:70 cost-exchange ratio).
+  * **High-Speed Terminal Maneuver:** Dynamic pressure $q \approx 78\text{ kPa}$ at 5000m provides $2.0\text{--}2.5G$ lateral acceleration, correcting $\Delta y \approx 22.5\text{ m}$ of trajectory error within 1.5s.
+  * **High-Capacity Salvo:** 8-round axial revolver drum fired in 10-12s, destroying drone swarms at standoff ranges (2–4 km).
+* **Engineering Vulnerabilities & Trade-offs (🔴):**
+  * **Unguided Dispersion Failure:** Base unguided version exhibits $\ge 0.5^\circ$ error ($\Delta y \ge 13.1\text{ m}$ at 1500m), completely missing the 3m lethal burst sphere.
+  * **Carrier Pre-Pointing Dependency:** Narrow seeker FOV ($\pm 8^\circ$) demands carrier pre-alignment with TVC and nose RCS bleed thrusters within 0.25s.
+* **Architectural Lesson for UWE:** Validates UWE Law 3 (Hardware Abstraction & Decoupled Lethality) and Law 1 (Kinematic Primacy) in the C-UAS domain: defeating saturation raids of 40-50 drones requires decoupling the expensive reusable supersonic jet carrier from cheap, consumable micro-effectors. Upgrading unguided 40mm rockets with €70 Edge-AI homing kits bridges the gap between unaffordable SAM missiles and ineffective unguided fire, nullifying swarm attrition economics.
+
 
 
 
