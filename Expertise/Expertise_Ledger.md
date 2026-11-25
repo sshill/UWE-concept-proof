@@ -127,6 +127,7 @@ Every entry records the physical medium, UWE Token, tested HAL contract, and arc
 | 108 | **Saildrone Surveyor SD-3001 Armed USV (Lockheed Martin JAGM)** | [FB Reel 2136237396992265](https://www.facebook.com/reel/2136237396992265) | `USV: WV-HK-PS` | `IAresRemoteMissileFireDirector` & `IWingsailBlastDeconflictionGovernor` | 20m autonomous wave-piercing wingsail USV armed with dual-cell AGM-179 JAGM launcher; 270-day wind/solar loiter; validated in RIMPAC live fire via U.S. Navy ARES off-board targeting; decouples kinetic strike cells from $2B+ destroyers. | 2026-11-23 |
 | 109 | **Rannon 40mm C-UAS Mini-Rocket** | [LinkedIn](https://lnkd.in/p/dfnn3Mry) / Belgian MoD & ARTEX 26 | `UAV: AL-TK-DR` | `ITerminalCorrectionPayload` & `IMicroRocketTerminalHomingPayload` | 40mm micro-rocket (1.2 kg, 400mm, 500g HE-FRAG proximity payload); unguided version misses at 250+ m/s closing speed ($V_{\text{rel}} \approx 400\text{--}660\text{ m/s}$); requires €70 Edge-AI retrofit (CMOS + RV1106 + 2 micro-canards) generating 2.0-2.5G lateral acceleration to ensure 3m lethal burst sphere; integrated with UWE jet interceptor (TVC + nose RCS bleed thrusters) for 0.25s sub-degree pre-alignment; axial revolver drum enables 8-round salvo in 10-12s, destroying Shahed swarms at 1:70 cost ratio. | 2026-11-25 |
 | 110 | **STARK OWE-V VIRTUS & Helsing HX-2 Loitering Munitions** | [LinkedIn](https://lnkd.in/p/dw9HHjCM) / [Defence Industry Europe](https://defence-industry.eu/germany-says-virtus-and-hx-2-loitering-munitions-pass-live-fire-trials-with-first-deliveries-due-by-end-of-2026/) | `UAV: AL-EK-DO` (VIRTUS)<br>`UAV: AL-EK-DO` (HX-2) | `IVtolLoiteringTransitionDirector` & `ICruciformXWingFlightDirector` & `ITerminalOpticalTrackingGateway` | Comparative kinematics in Bundeswehr live-fire trials (WTD 91 Meppen) for Brigade 45 in Lithuania; VIRTUS trades 15% hover payload penalty for 100% runway/rail independence in forested terrain; HX-2 tandem cruciform X-wing delivers high-G terminal dive agility (220+ km/h) without roll lag; Altra AI edge visual seeker maintains target lock under total EW jamming; validates UWE Law 1 (Kinematic Primacy) and Law 3 (Hardware Abstraction & Decoupled Lethality) in the C1 loitering munition tier. | 2026-11-25 |
+| 111 | **KAI AAP-150 High-Speed Jet UAV (MUM-T)** | [FB Reel 1119154367633218](https://www.facebook.com/reel/1119154367633218) / Defense Advancement & KAI | `UAV: AL-TC-DR` | `IMannedUnmannedTeamingFlightDirector` & `IAirborneFormationWakeGovernor` | Compact jet-powered MUM-T loyal wingman (150 kg MTOW, 790 km/h / Mach 0.65, 24 kg payload); validated in South Korea's first joint formation flight with FA-50 fighter over Goheung (20 min at 7,000 ft in 9–30m close formation); micro-turbojet speed matches fighter cruise eliminating propeller drag bottlenecks; 150 kg mass enables standard wing pylon carriage turning FA-50 into an airborne mothership; KAiLOT AI pilot executes autonomous aerodynamic trim (>50 Hz) to counter wingtip vortex turbulence from 12t leader; validates UWE Law 1 (Kinematic Primacy) and Law 3 (Hardware Abstraction & Decoupled Lethality). | 2026-11-25 |
 
 ---
 
@@ -2224,10 +2225,23 @@ When processing a new link via `/exprt <URL>`, append the findings using this fo
   * **Battery Thermal Gradient in Cold Climates:** Deployment in Baltic operational theaters (Brigade 45 Lithuania) risks internal cell resistance spikes ($R_{\text{int}}$) and voltage sag ($V_{\text{sag}}$) at sub-zero temperatures, mandating active pre-launch battery thermal conditioning.
 * **Architectural Lesson for UWE:** Validates UWE Law 1 (Kinematic Primacy) and Law 3 (Hardware Abstraction & Decoupled Lethality) in the tactical strike domain: loitering munitions within the identical operational token class (`UAV: AL-EK-DO`) legitimately bifurcate into distinct physical kinematic branches (VTOL zero-footprint dispersion vs. cruciform high-G aerodynamic sprint). The UWE Hardware Abstraction Layer decouples mission planning and target handover from airframe dynamics, allowing army formations to deploy heterogeneous effector swarms from a unified operational command cloud.
 
+---
 
+### Case Study #111: KAI AAP-150 High-Speed Jet UAV (MUM-T with FA-50)
+* **Target Source:** [Facebook Reel 1119154367633218](https://www.facebook.com/reel/1119154367633218) / Defense Advancement & Korea Aerospace Industries (KAI)
+* **Date Analyzed:** 2026-11-25
+* **UWE 6-Character Token:** `UAV: AL-TC-DR`
+* **Hardware Abstraction Layer (HAL) Contract:** `IMannedUnmannedTeamingFlightDirector` & `IAirborneFormationWakeGovernor`
+* **The HAL One-Sentence Definition:** An autonomous collaborative combat flight director managing formation holding and mission allocation from crewed fighter cockpits while executing high-cadence (>50 Hz) aerodynamic trim to suppress destructive wingtip vortex coupling during 30–100 ft close-formation flight.
+* **Physical Advantages (🟢):**
+  * **Transonic Speed Matching (790 km/h / Mach 0.65):** Micro-turbojet propulsion enables the drone to keep pace with fighter cruise corridors, eliminating the kinematic lag of turboprop loyal wingmen.
+  * **Pylon Containerization ($C_2$ Class):** 150 kg MTOW and 3.1m length enable carriage on standard underwing weapon stations (MIL-STD-1760/1553), turning crewed fighters into mothership launch platforms.
+  * **Decoupled 24 kg Modular Payload:** Interchangeable nose section supports active AESA EW jammers, passive RF decoys, EO/IR sensors, or kinetic warheads without airframe alterations.
 
-
-
+* **Engineering Vulnerabilities & Trade-offs (🔴):**
+  * **Leader Wake Induced Roll Coupling:** Maintaining 30–100 ft separation behind a 12-tonne FA-50 exposes the 150 kg airframe to asymmetric wingtip vortices ($M_{\text{roll}} \propto \Gamma_{\text{vortex}}$), risking dynamic departure without sub-20ms control surface response.
+  * **Micro-Turbojet Specific Fuel Consumption:** Small single-spool turbojets exhibit high SFC ($1.2\text{--}1.6\text{ kg/(daN}\cdot\text{h)}$), restricting unrefueled flight duration to 30–60 minutes and mandating high-altitude cruise or mother-aircraft carry.
+* **Architectural Lesson for UWE:** Validates UWE Law 1 (Kinematic Primacy) and Law 3 (Hardware Abstraction & Decoupled Lethality) in the Collaborative Combat Aircraft (CCA) domain: tactical survivability of expensive 4th/5th generation crewed fighters depends on standardizing consumable, high-speed jet proxies (`UAV: AL-TC-DR`). Pylon containerization ($C_2$) decouples the long-range transit survivability of the mothership from sacrificial sensor/effector penetration into denied IADS airspace.
 
 
 
