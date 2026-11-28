@@ -1,0 +1,654 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2400 1350" width="2400" height="1350">
+  <defs>
+    <!-- Background Gradients -->
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#020409"/>
+      <stop offset="50%" stop-color="#050a17"/>
+      <stop offset="100%" stop-color="#02050c"/>
+    </linearGradient>
+
+    <linearGradient id="rearZoneBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#141108" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#090b12" stop-opacity="0.95"/>
+    </linearGradient>
+
+    <linearGradient id="fieldZoneBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070e1f" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#040813" stop-opacity="0.95"/>
+    </linearGradient>
+
+    <linearGradient id="legendZoneBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070c1a" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#030610" stop-opacity="0.98"/>
+    </linearGradient>
+
+    <linearGradient id="cardDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d172e"/>
+      <stop offset="100%" stop-color="#060b17"/>
+    </linearGradient>
+
+    <linearGradient id="cardRear" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1f1809"/>
+      <stop offset="100%" stop-color="#0c0e14"/>
+    </linearGradient>
+
+    <linearGradient id="cardActuator" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#240c24"/>
+      <stop offset="100%" stop-color="#0e0412"/>
+    </linearGradient>
+
+    <!-- Hostile EW Dome Gradient -->
+    <radialGradient id="ewDomeGrad" cx="50%" cy="100%" r="90%">
+      <stop offset="0%" stop-color="#ef4444" stop-opacity="0.25"/>
+      <stop offset="50%" stop-color="#dc2626" stop-opacity="0.12"/>
+      <stop offset="85%" stop-color="#991b1b" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#7f1d1d" stop-opacity="0.0"/>
+    </radialGradient>
+
+    <!-- Glow Filters -->
+    <filter id="glowCyan" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    </filter>
+    <filter id="glowAmber" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    </filter>
+    <filter id="glowGreen" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    </filter>
+    <filter id="glowPurple" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    </filter>
+    <filter id="glowRed" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    </filter>
+
+    <!-- Arrow Markers -->
+    <marker id="mGold" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto">
+      <polygon points="0 1, 8 4, 0 7, 2 4" fill="#f59e0b"/>
+    </marker>
+    <marker id="mCyan" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto">
+      <polygon points="0 1, 8 4, 0 7, 2 4" fill="#00e5ff"/>
+    </marker>
+    <marker id="mGreen" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto">
+      <polygon points="0 1, 8 4, 0 7, 2 4" fill="#22c55e"/>
+    </marker>
+    <marker id="mPurple" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto">
+      <polygon points="0 1, 8 4, 0 7, 2 4" fill="#d946ef"/>
+    </marker>
+  </defs>
+
+  <style>
+    .title { font-family: 'SF Pro Display', 'Segoe UI', -apple-system, sans-serif; font-weight: 800; }
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', 'SF Mono', monospace; }
+    .label { font-family: 'SF Pro Text', 'Segoe UI', sans-serif; font-weight: 700; }
+    .body { font-family: 'SF Pro Text', 'Segoe UI', sans-serif; font-weight: 400; }
+  </style>
+
+  <!-- ========================================================================= -->
+  <!-- 1. BASE BACKGROUND & TACTICAL GRID -->
+  <!-- ========================================================================= -->
+  <rect width="2400" height="1350" fill="url(#bgGradient)"/>
+
+  <g opacity="0.05" stroke="#38bdf8" stroke-width="1">
+    <path d="M 0,150 L 2400,150 M 0,300 L 2400,300 M 0,450 L 2400,450 M 0,600 L 2400,600 M 0,750 L 2400,750 M 0,900 L 2400,900 M 0,1050 L 2400,1050 M 0,1200 L 2400,1200"/>
+    <path d="M 150,0 L 150,1350 M 350,0 L 350,1350 M 550,0 L 550,1350 M 750,0 L 750,1350 M 950,0 L 950,1350 M 1150,0 L 1150,1350 M 1350,0 L 1350,1350 M 1550,0 L 1550,1350 M 1750,0 L 1750,1350 M 1950,0 L 1950,1350 M 2150,0 L 2150,1350 M 2350,0 L 2350,1350"/>
+  </g>
+
+  <!-- ========================================================================= -->
+  <!-- 2. MASTER ARCHITECTURAL HEADER -->
+  <!-- ========================================================================= -->
+  <g id="masterHeader">
+    <rect x="35" y="25" width="2330" height="110" rx="10" fill="#060c1c" stroke="#1e293b" stroke-width="1.5"/>
+    <rect x="35" y="25" width="2330" height="5" rx="2.5" fill="#00e5ff" filter="url(#glowCyan)"/>
+
+    <!-- Operational Badge -->
+    <rect x="55" y="42" width="380" height="22" rx="4" fill="#0284c7" opacity="0.25"/>
+    <text x="65" y="57" fill="#38bdf8" class="mono" font-size="11" font-weight="700" letter-spacing="1.5">UWE C4 CYBER-PHYSICAL SPECIFICATION · 300 KM DEEP BATTLESPACE</text>
+
+    <!-- Main Title & Subtitle -->
+    <text x="55" y="93" fill="#ffffff" class="title" font-size="26" letter-spacing="0.5">DISTRIBUTED C4 TACTICAL MESH TOPOLOGY &amp; PURE HARDWARE NODE HIERARCHY</text>
+    <text x="55" y="117" fill="#94a3b8" class="body" font-size="13.5">SWaP-C Containerization (C0–C4) · Compute Tiers (Ac: A–H) · Manned Rear vs Autonomous Air/Ground Echelons · Zero-RF Kill-Chain</text>
+
+    <!-- Author & Institutional Baseline -->
+    <rect x="1870" y="38" width="235" height="84" rx="8" fill="#080e21" stroke="#334155" stroke-width="1"/>
+    <text x="1885" y="58" fill="#94a3b8" class="mono" font-size="9.5" font-weight="700">SYSTEMS ARCHITECT &amp; AUTHOR:</text>
+    <text x="1885" y="77" fill="#38bdf8" class="label" font-size="15">Serhii Khylevych</text>
+    <text x="1885" y="95" fill="#64748b" class="body" font-size="11">MilTech Strategist &amp; UWE Author</text>
+    <text x="1885" y="110" fill="#22c55e" class="mono" font-size="10">Doctrinal Standard (Kyiv Core)</text>
+
+    <rect x="2115" y="38" width="235" height="84" rx="8" fill="#080e21" stroke="#334155" stroke-width="1"/>
+    <text x="2130" y="58" fill="#94a3b8" class="mono" font-size="9.5" font-weight="700">GOVERNING HARDWARE STANDARDS:</text>
+    <text x="2130" y="75" fill="#f59e0b" class="mono" font-size="11">STANAG 4754 (NGVA)</text>
+    <text x="2130" y="92" fill="#38bdf8" class="mono" font-size="11">NIST SP 800-160 · IEEE 1451</text>
+    <text x="2130" y="110" fill="#a855f7" class="mono" font-size="11">10 U.S.C. 4401 (Modular Open Sys)</text>
+  </g>
+
+  <!-- ========================================================================= -->
+  <!-- 3. ZONE 1: MANNED OPERATIONAL REAR (0 KM · YELLOW/AMBER ZONE) -->
+  <!-- ========================================================================= -->
+  <g id="zone1Rear">
+    <!-- Zone Boundary Box -->
+    <rect x="35" y="150" width="585" height="1175" rx="10" fill="url(#rearZoneBg)" stroke="#d97706" stroke-width="1.5" stroke-dasharray="6,4" opacity="0.95"/>
+    <rect x="35" y="150" width="585" height="32" rx="10" fill="#b45309" opacity="0.3"/>
+    <text x="50" y="172" fill="#fbbf24" class="mono" font-size="12" font-weight="700" letter-spacing="1">ZONE A · OPERATIONAL REAR (0 KM) — MANNED HEAVY ASSETS</text>
+    <text x="530" y="172" fill="#f59e0b" class="mono" font-size="11" font-weight="700">SWaP: C4 / C3 / C2</text>
+
+    <!-- Node 1: Underground Bunker Facility -->
+    <g id="nodeBunker" transform="translate(55, 195)">
+      <rect width="545" height="165" rx="8" fill="url(#cardRear)" stroke="#f59e0b" stroke-width="1.2"/>
+      <rect x="12" y="12" width="70" height="24" rx="4" fill="#f59e0b" opacity="0.2"/>
+      <text x="20" y="28" fill="#fbbf24" class="mono" font-size="11" font-weight="800">C4 · Ac:H</text>
+
+      <text x="92" y="28" fill="#ffffff" class="label" font-size="15">UNDERGROUND FORTIFIED FACILITY (THEATRE CORE)</text>
+      <text x="12" y="52" fill="#cbd5e1" class="body" font-size="12">Carrier / Chassis: <tspan fill="#f59e0b" font-weight="600">Deep Underground Reinforced Hardened Bunker</tspan></text>
+      
+      <!-- Key Specs Badge Grid -->
+      <rect x="12" y="62" width="255" height="52" rx="5" fill="#060913" stroke="#334155" stroke-width="0.8"/>
+      <text x="20" y="80" fill="#94a3b8" class="mono" font-size="10.5">COMPUTE SILICON:</text>
+      <text x="20" y="100" fill="#38bdf8" class="mono" font-size="11" font-weight="700">HYDRA Exascale SuperPOD (&gt;275 PFLOPS)</text>
+
+      <rect x="277" y="62" width="255" height="52" rx="5" fill="#060913" stroke="#334155" stroke-width="0.8"/>
+      <text x="285" y="80" fill="#94a3b8" class="mono" font-size="10.5">POWER &amp; THERMAL SWaP:</text>
+      <text x="285" y="100" fill="#f59e0b" class="mono" font-size="11" font-weight="700">10–40+ MW Dedicated Substation + Dual UPS</text>
+
+      <text x="12" y="132" fill="#94a3b8" class="body" font-size="11.5">• Role: Global Theatre AI Orchestration, Multi-Domain Sensor Fusion, C2 Digital Twin</text>
+      <text x="12" y="150" fill="#38bdf8" class="mono" font-size="11">• Bearers: Dual Subsurface Multi-Gigabit Armored Fiber + LEO Phased Arrays</text>
+    </g>
+
+    <!-- Node 2: 8x8 Mobile Containerized DC (KShM) -->
+    <g id="node8x8" transform="translate(55, 375)">
+      <rect width="545" height="155" rx="8" fill="url(#cardRear)" stroke="#f59e0b" stroke-width="1.2"/>
+      <rect x="12" y="12" width="70" height="24" rx="4" fill="#f59e0b" opacity="0.2"/>
+      <text x="20" y="28" fill="#fbbf24" class="mono" font-size="11" font-weight="800">C3 · Ac:G</text>
+
+      <text x="92" y="28" fill="#ffffff" class="label" font-size="15">4-AXLE 8x8 HEAVY KShM / MOBILE CONTAINER DC</text>
+      <text x="12" y="52" fill="#cbd5e1" class="body" font-size="12">Carrier / Chassis: <tspan fill="#f59e0b" font-weight="600">Armored 4-Axle 8x8 Truck (Tatra/MAN/Oshkosh 20ft ISO)</tspan></text>
+      
+      <rect x="12" y="62" width="255" height="48" rx="5" fill="#060913" stroke="#334155" stroke-width="0.8"/>
+      <text x="20" y="79" fill="#94a3b8" class="mono" font-size="10.5">COMPUTE SILICON:</text>
+      <text x="20" y="97" fill="#38bdf8" class="mono" font-size="11" font-weight="700">GALLEON Container DC (Dual Scalable Rows)</text>
+
+      <rect x="277" y="62" width="255" height="48" rx="5" fill="#060913" stroke="#334155" stroke-width="0.8"/>
+      <text x="285" y="79" fill="#94a3b8" class="mono" font-size="10.5">POWER &amp; ONBOARD APU:</text>
+      <text x="285" y="97" fill="#f59e0b" class="mono" font-size="11" font-weight="700">1.5–2.5 MW Diesel Generator APU + Buffer</text>
+
+      <text x="12" y="127" fill="#94a3b8" class="body" font-size="11.5">• Role: Operational Theatre Forward Command, Real-time Battle-Group Orchestrator</text>
+      <text x="12" y="143" fill="#00e5ff" class="mono" font-size="11">• Bearers: High-Throughput OTH Aerial Mesh Bridge + Tactical Fiber Standoff</text>
+    </g>
+
+    <!-- Node 3: 6x6 Mobile Command Kung -->
+    <g id="node6x6" transform="translate(55, 545)">
+      <rect width="545" height="150" rx="8" fill="url(#cardRear)" stroke="#f59e0b" stroke-width="1.2"/>
+      <rect x="12" y="12" width="70" height="24" rx="4" fill="#f59e0b" opacity="0.2"/>
+      <text x="20" y="28" fill="#fbbf24" class="mono" font-size="11" font-weight="800">C3 · Ac:F</text>
+
+      <text x="92" y="28" fill="#ffffff" class="label" font-size="15">3-AXLE 6x6 ARMORED KUNG / BRIGADE TACTICAL HQ</text>
+      <text x="12" y="52" fill="#cbd5e1" class="body" font-size="12">Carrier / Chassis: <tspan fill="#f59e0b" font-weight="600">3-Axle 6x6 Heavy All-Terrain Truck (Shelter Kung)</tspan></text>
+      
+      <rect x="12" y="62" width="255" height="46" rx="5" fill="#060913" stroke="#334155" stroke-width="0.8"/>
+      <text x="20" y="78" fill="#94a3b8" class="mono" font-size="10">COMPUTE SILICON:</text>
+      <text x="20" y="95" fill="#38bdf8" class="mono" font-size="11" font-weight="700">FORTRESS Full Rack NVL72</text>
+
+      <rect x="277" y="62" width="255" height="46" rx="5" fill="#060913" stroke="#334155" stroke-width="0.8"/>
+      <text x="285" y="78" fill="#94a3b8" class="mono" font-size="10">POWER &amp; THERMAL:</text>
+      <text x="285" y="95" fill="#f59e0b" class="mono" font-size="11" font-weight="700">~185–250 kW Integrated Generator</text>
+
+      <text x="12" y="124" fill="#94a3b8" class="body" font-size="11.5">• Role: Brigade Command Post, Electronic Spectrum Deconfliction &amp; SIGINT Ingestion</text>
+      <text x="12" y="139" fill="#00e5ff" class="mono" font-size="11">• Bearers: COFDM Directional Tracking Dish + Encrypted Tactical MANET Trunk</text>
+    </g>
+
+    <!-- Node 4: 4x4 Mobile Tactical Unit -->
+    <g id="node4x4" transform="translate(55, 710)">
+      <rect width="545" height="150" rx="8" fill="url(#cardRear)" stroke="#f59e0b" stroke-width="1.2"/>
+      <rect x="12" y="12" width="70" height="24" rx="4" fill="#f59e0b" opacity="0.2"/>
+      <text x="20" y="28" fill="#fbbf24" class="mono" font-size="11" font-weight="800">C2 · Ac:E</text>
+
+      <text x="92" y="28" fill="#ffffff" class="label" font-size="15">2-AXLE 4x4 ARMORED TACTICAL BATTALION HQ</text>
+      <text x="12" y="52" fill="#cbd5e1" class="body" font-size="12">Carrier / Chassis: <tspan fill="#f59e0b" font-weight="600">2-Axle 4x4 Armored Vehicle (Kozak/Novator/JLTV)</tspan></text>
+      
+      <rect x="12" y="62" width="255" height="46" rx="5" fill="#060913" stroke="#334155" stroke-width="0.8"/>
+      <text x="20" y="78" fill="#94a3b8" class="mono" font-size="10">COMPUTE SILICON:</text>
+      <text x="20" y="95" fill="#38bdf8" class="mono" font-size="11" font-weight="700">ECLIPSE Half-Rack 5U (EL8000 Blade)</text>
+
+      <rect x="277" y="62" width="255" height="46" rx="5" fill="#060913" stroke="#334155" stroke-width="0.8"/>
+      <text x="285" y="78" fill="#94a3b8" class="mono" font-size="10">POWER RATING:</text>
+      <text x="285" y="95" fill="#f59e0b" class="mono" font-size="11" font-weight="700">5–10 kW Heavy Vehicle Alternator Bus</text>
+
+      <text x="12" y="124" fill="#94a3b8" class="body" font-size="11.5">• Role: Battalion Combat Team C2, Local Swarm Scheduling &amp; Target Vectoring</text>
+      <text x="12" y="139" fill="#22c55e" class="mono" font-size="11">• Bearers: Dual SDR Frequency Hopping Mesh + COFDM Tactical Mast Link</text>
+    </g>
+
+    <!-- Node 5: Forward Light Carrier / Buggy -->
+    <g id="nodeBuggy" transform="translate(55, 875)">
+      <rect width="545" height="140" rx="8" fill="url(#cardRear)" stroke="#f59e0b" stroke-width="1.2"/>
+      <rect x="12" y="12" width="85" height="24" rx="4" fill="#f59e0b" opacity="0.2"/>
+      <text x="18" y="28" fill="#fbbf24" class="mono" font-size="11" font-weight="800">C2 · Ac:D/C</text>
+
+      <text x="105" y="28" fill="#ffffff" class="label" font-size="15">LIGHT FORWARD CARRIER / RECON BUGGY</text>
+      <text x="12" y="52" fill="#cbd5e1" class="body" font-size="12">Carrier / Chassis: <tspan fill="#f59e0b" font-weight="600">High-Mobility UTV / Buggy / Armored Pickup</tspan></text>
+      
+      <rect x="12" y="62" width="255" height="44" rx="5" fill="#060913" stroke="#334155" stroke-width="0.8"/>
+      <text x="20" y="77" fill="#94a3b8" class="mono" font-size="10">COMPUTE SILICON:</text>
+      <text x="20" y="94" fill="#38bdf8" class="mono" font-size="11" font-weight="700">DRAGON Full 1U or CYCLONE Mini-Tower</text>
+
+      <rect x="277" y="62" width="255" height="44" rx="5" fill="#060913" stroke="#334155" stroke-width="0.8"/>
+      <text x="285" y="77" fill="#94a3b8" class="mono" font-size="10">POWER RATING:</text>
+      <text x="285" y="94" fill="#f59e0b" class="mono" font-size="11" font-weight="700">600 W – 2.4 kW 48V LFP Powerpack</text>
+
+      <text x="12" y="122" fill="#94a3b8" class="body" font-size="11.5">• Role: Rapid Infiltration, Forward Drone Team Base, Local Gateway to UGV/UAV</text>
+    </g>
+
+    <!-- Node 6: 150m Remote Antenna Standoff (ARM Decoupling) -->
+    <g id="nodeAntenna" transform="translate(55, 1030)">
+      <rect width="545" height="155" rx="8" fill="#050a17" stroke="#38bdf8" stroke-width="1.2" stroke-dasharray="4,2"/>
+      <rect x="12" y="12" width="130" height="24" rx="4" fill="#0284c7" opacity="0.25"/>
+      <text x="18" y="28" fill="#38bdf8" class="mono" font-size="10.5" font-weight="800">ARM DECOUPLING</text>
+
+      <text x="150" y="28" fill="#ffffff" class="label" font-size="14.5">150m REMOTE ANTENNA FIELD (TACTICAL STANDOFF)</text>
+      <text x="12" y="52" fill="#94a3b8" class="body" font-size="12">Doctrinal Rule: <tspan fill="#f59e0b" font-weight="600">Personnel &amp; Command Processing physically decoupled from RF emission</tspan></text>
+      
+      <rect x="12" y="62" width="520" height="52" rx="5" fill="#081024" stroke="#1e293b" stroke-width="1"/>
+      <text x="22" y="80" fill="#cbd5e1" class="body" font-size="11.5">RF Emission Point: 20–25m Pneumatic Mast with Phased Array MIMO + LEO Flat Panels</text>
+      <text x="22" y="99" fill="#22c55e" class="mono" font-size="11">Interconnection: Armored Multi-Channel Tactical Fiber Optic Cable (150m Standoff)</text>
+
+      <text x="12" y="132" fill="#ef4444" class="mono" font-size="11" font-weight="700">★ ANTI-RADIATION MISSILE (ARM) IMMUNITY:</text>
+      <text x="275" y="132" fill="#94a3b8" class="body" font-size="11">Kh-31P / HARM strike destroys antenna only;</text>
+      <text x="12" y="147" fill="#94a3b8" class="body" font-size="11">Underground bunker and armored C3 vehicles remain 100% intact and operational.</text>
+    </g>
+
+    <!-- Bottom Rear Standoff Marker -->
+    <path d="M 55,1205 L 600,1205" stroke="#f59e0b" stroke-width="1.5" stroke-dasharray="3,3"/>
+    <text x="180" y="1225" fill="#fbbf24" class="mono" font-size="11" font-weight="700">FLOT LINE (0 KM) ────────► DEEP FIELD (15-300 KM)</text>
+  </g>
+
+  <!-- ========================================================================= -->
+  <!-- 4. ZONE 2: TACTICAL FIELD & AIRSPACE (15–300 KM · MULTI-ECHELON MESH) -->
+  <!-- ========================================================================= -->
+  <g id="zone2Field">
+    <!-- Zone Boundary Box -->
+    <rect x="635" y="150" width="1230" height="1175" rx="10" fill="url(#fieldZoneBg)" stroke="#00e5ff" stroke-width="1.5" opacity="0.95"/>
+    <rect x="635" y="150" width="1230" height="32" rx="10" fill="#0284c7" opacity="0.3"/>
+    <text x="650" y="172" fill="#38bdf8" class="mono" font-size="12" font-weight="700" letter-spacing="1">ZONE B · 300 KM TACTICAL COMBAT AIRSPACE &amp; GROUND MESH (DEEP INTERDICTION)</text>
+    <text x="1650" y="172" fill="#00e5ff" class="mono" font-size="11" font-weight="700">AUTONOMOUS UxV NODES</text>
+
+    <!-- Operational Depth Distance Scale (Bottom of Zone 2) -->
+    <g id="distanceScale" transform="translate(650, 1260)">
+      <line x1="0" y1="20" x2="1200" y2="20" stroke="#475569" stroke-width="2"/>
+      <!-- Ticks -->
+      <line x1="0" y1="12" x2="0" y2="28" stroke="#f59e0b" stroke-width="3"/>
+      <text x="0" y="45" fill="#f59e0b" class="mono" font-size="11" font-weight="700">0 km (FLOT)</text>
+
+      <line x1="120" y1="14" x2="120" y2="26" stroke="#38bdf8" stroke-width="2"/>
+      <text x="100" y="45" fill="#94a3b8" class="mono" font-size="10.5">15–25 km</text>
+
+      <line x1="280" y1="14" x2="280" y2="26" stroke="#38bdf8" stroke-width="2"/>
+      <text x="260" y="45" fill="#94a3b8" class="mono" font-size="10.5">50 km</text>
+
+      <line x1="500" y1="14" x2="500" y2="26" stroke="#38bdf8" stroke-width="2"/>
+      <text x="470" y="45" fill="#94a3b8" class="mono" font-size="10.5">100 km (Operational)</text>
+
+      <line x1="850" y1="14" x2="850" y2="26" stroke="#38bdf8" stroke-width="2"/>
+      <text x="820" y="45" fill="#94a3b8" class="mono" font-size="10.5">200 km</text>
+
+      <line x1="1190" y1="12" x2="1190" y2="28" stroke="#00e5ff" stroke-width="3"/>
+      <text x="1100" y="45" fill="#00e5ff" class="mono" font-size="11" font-weight="700">300 km (Strategic OTH)</text>
+    </g>
+
+    <!-- Physical Radio Horizon Curvature Arc -->
+    <path d="M 640,1180 Q 1250,1130 1860,1050" fill="none" stroke="#f59e0b" stroke-width="2" stroke-dasharray="6,4" opacity="0.6"/>
+    <text x="1270" y="1120" fill="#f59e0b" class="mono" font-size="10.5" font-weight="700">PHYSICAL RADIO HORIZON LIMIT (TERRESTRIAL LOS CUT-OFF)</text>
+
+    <!-- Adversary EW Jamming Dome (Translucent Red Dome) -->
+    <path d="M 780,1180 Q 950,750 1180,750 Q 1410,750 1580,1180 Z" fill="url(#ewDomeGrad)" stroke="#ef4444" stroke-width="1.5" stroke-dasharray="4,3"/>
+    <rect x="980" y="760" width="400" height="34" rx="5" fill="#450a0a" stroke="#ef4444" stroke-width="1"/>
+    <text x="990" y="782" fill="#fca5a5" class="mono" font-size="11" font-weight="700">⚡ HOSTILE HIGH-POWER EW DOME (RF &amp; GNSS DENIAL)</text>
+    <text x="1005" y="810" fill="#f87171" class="body" font-size="11">Standard RF links jammed · Only Optical Spool &amp; eBPF AI survives</text>
+
+    <!-- ========================================================================= -->
+    <!-- AIRBORNE ECHELONS (UxV NODES) -->
+    <!-- ========================================================================= -->
+
+    <!-- Echelon 1: +5000m High-Altitude Air Hub (DRAGON, 100-300 km) -->
+    <g id="airEchelon1" transform="translate(1320, 200)">
+      <rect width="525" height="155" rx="8" fill="url(#cardDark)" stroke="#00e5ff" stroke-width="1.5" filter="url(#glowCyan)"/>
+      <rect x="12" y="12" width="75" height="24" rx="4" fill="#00e5ff" opacity="0.2"/>
+      <text x="20" y="28" fill="#00e5ff" class="mono" font-size="11" font-weight="800">C1 · Ac:D</text>
+
+      <text x="95" y="28" fill="#ffffff" class="label" font-size="14.5">HIGH-ALTITUDE AIR HUB (ECHELON 1: +5000m)</text>
+      <text x="12" y="52" fill="#cbd5e1" class="body" font-size="12">Airframe: <tspan fill="#00e5ff" font-weight="600">Strategic HALE/MALE Fixed-Wing UAV (100–300 km Reach)</tspan></text>
+      
+      <rect x="12" y="62" width="245" height="46" rx="5" fill="#050a18" stroke="#1e293b" stroke-width="0.8"/>
+      <text x="18" y="78" fill="#94a3b8" class="mono" font-size="10">COMPUTE SILICON:</text>
+      <text x="18" y="95" fill="#38bdf8" class="mono" font-size="11" font-weight="700">DRAGON Full 1U Tower (2.4 kW)</text>
+
+      <rect x="267" y="62" width="245" height="46" rx="5" fill="#050a18" stroke="#1e293b" stroke-width="0.8"/>
+      <text x="275" y="78" fill="#94a3b8" class="mono" font-size="10">ANTENNA &amp; BEARERS:</text>
+      <text x="275" y="95" fill="#f59e0b" class="mono" font-size="11" font-weight="700">MIMO Phased Array + LEO Satcom</text>
+
+      <text x="12" y="124" fill="#94a3b8" class="body" font-size="11.5">• Role: Strategic OTH Bridge directly bridging Rear 8x8 (0 km) to 300 km Strike Fleet</text>
+      <text x="12" y="140" fill="#00e5ff" class="mono" font-size="11">• Wire-rate eBPF Traffic Filtering, Global Clock Sync, High-Speed Encryption</text>
+    </g>
+
+    <!-- Echelon 2: 3500–5000m Airborne Sector Relay (CYCLONE) -->
+    <g id="airEchelon2" transform="translate(1120, 385)">
+      <rect width="505" height="145" rx="8" fill="url(#cardDark)" stroke="#38bdf8" stroke-width="1.2"/>
+      <rect x="12" y="12" width="75" height="24" rx="4" fill="#0284c7" opacity="0.25"/>
+      <text x="20" y="28" fill="#38bdf8" class="mono" font-size="11" font-weight="800">C1 · Ac:C</text>
+
+      <text x="95" y="28" fill="#ffffff" class="label" font-size="14.5">AIRBORNE SECTOR RELAY (ECHELON 2: 3500–5000m)</text>
+      <text x="12" y="52" fill="#cbd5e1" class="body" font-size="12">Airframe: <tspan fill="#38bdf8" font-weight="600">Fixed-Wing / VTOL Long-Endurance Carrier (40–120 km)</tspan></text>
+      
+      <rect x="12" y="62" width="235" height="44" rx="5" fill="#050a18" stroke="#1e293b" stroke-width="0.8"/>
+      <text x="18" y="77" fill="#94a3b8" class="mono" font-size="10">COMPUTE SILICON:</text>
+      <text x="18" y="94" fill="#38bdf8" class="mono" font-size="11" font-weight="700">CYCLONE Mini-Tower (600 W)</text>
+
+      <rect x="257" y="62" width="235" height="44" rx="5" fill="#050a18" stroke="#1e293b" stroke-width="0.8"/>
+      <text x="265" y="77" fill="#94a3b8" class="mono" font-size="10">RF SUITE:</text>
+      <text x="265" y="94" fill="#00e5ff" class="mono" font-size="11" font-weight="700">COFDM Dual-Band Tracking Array</text>
+
+      <text x="12" y="122" fill="#94a3b8" class="body" font-size="11.5">• Role: Sector Airspace Coverage, Cross-Echelon Routing, Real-Time Video Demux</text>
+    </g>
+
+    <!-- Echelon 3: 1200–3500m Tactical Reserve Relay (BARRACUDA) -->
+    <g id="airEchelon3" transform="translate(860, 560)">
+      <rect width="490" height="145" rx="8" fill="url(#cardDark)" stroke="#38bdf8" stroke-width="1.2"/>
+      <rect x="12" y="12" width="75" height="24" rx="4" fill="#0284c7" opacity="0.25"/>
+      <text x="20" y="28" fill="#38bdf8" class="mono" font-size="11" font-weight="800">C1 · Ac:B</text>
+
+      <text x="95" y="28" fill="#ffffff" class="label" font-size="14">TACTICAL RESERVE RELAY (ECHELON 3: 1200–3500m)</text>
+      <text x="12" y="52" fill="#cbd5e1" class="body" font-size="12">Airframe: <tspan fill="#38bdf8" font-weight="600">Heavy Multirotor / VTOL Platform (15–60 km)</tspan></text>
+      
+      <rect x="12" y="62" width="225" height="44" rx="5" fill="#050a18" stroke="#1e293b" stroke-width="0.8"/>
+      <text x="18" y="77" fill="#94a3b8" class="mono" font-size="10">COMPUTE SILICON:</text>
+      <text x="18" y="94" fill="#38bdf8" class="mono" font-size="11" font-weight="700">BARRACUDA Mini Heavy-Duty (300 W)</text>
+
+      <rect x="247" y="62" width="225" height="44" rx="5" fill="#050a18" stroke="#1e293b" stroke-width="0.8"/>
+      <text x="255" y="77" fill="#94a3b8" class="mono" font-size="10">RF HARDWARE:</text>
+      <text x="255" y="94" fill="#22c55e" class="mono" font-size="11" font-weight="700">Dynamic Beamforming FHSS SDR</text>
+
+      <text x="12" y="122" fill="#94a3b8" class="body" font-size="11.5">• Role: Local Resource Allocation, Dynamic Capacity Reserve at Critical Combat Points</text>
+    </g>
+
+    <!-- Echelon 4: 50–1200m Direct Escort Relay (AERO) -->
+    <g id="airEchelon4" transform="translate(660, 730)">
+      <rect width="470" height="145" rx="8" fill="url(#cardDark)" stroke="#22c55e" stroke-width="1.2"/>
+      <rect x="12" y="12" width="75" height="24" rx="4" fill="#22c55e" opacity="0.2"/>
+      <text x="20" y="28" fill="#22c55e" class="mono" font-size="11" font-weight="800">C1 · Ac:A</text>
+
+      <text x="95" y="28" fill="#ffffff" class="label" font-size="14">STRIKE ESCORT RELAY (ECHELON 4: 50–1200m)</text>
+      <text x="12" y="52" fill="#cbd5e1" class="body" font-size="12">Airframe: <tspan fill="#22c55e" font-weight="600">Tactical Escort Drone / Wingman (5–25 km)</tspan></text>
+      
+      <rect x="12" y="62" width="215" height="44" rx="5" fill="#050a18" stroke="#1e293b" stroke-width="0.8"/>
+      <text x="18" y="77" fill="#94a3b8" class="mono" font-size="10">COMPUTE SILICON:</text>
+      <text x="18" y="94" fill="#38bdf8" class="mono" font-size="11" font-weight="700">AERO Single Board (Jetson Thor/Orin)</text>
+
+      <rect x="237" y="62" width="215" height="44" rx="5" fill="#050a18" stroke="#1e293b" stroke-width="0.8"/>
+      <text x="245" y="77" fill="#94a3b8" class="mono" font-size="10">POWER DRAW:</text>
+      <text x="245" y="94" fill="#22c55e" class="mono" font-size="11" font-weight="700">40–130 W Direct Flight Bus</text>
+
+      <text x="12" y="122" fill="#94a3b8" class="body" font-size="11.5">• Role: Real-Time ATR Pre-Processing, Escort of Strike Swarms, Terminal Mesh Gateway</text>
+    </g>
+
+    <!-- ========================================================================= -->
+    <!-- GROUND ROBOTICS ECHELON (UGV NODES, 0–15m ALTITUDE) -->
+    <!-- ========================================================================= -->
+
+    <!-- Ground Node 1: UGV Telescopic Mast («Плющ») -->
+    <g id="ugvMast" transform="translate(660, 910)">
+      <rect width="395" height="145" rx="8" fill="url(#cardDark)" stroke="#f59e0b" stroke-width="1.2"/>
+      <rect x="12" y="12" width="75" height="24" rx="4" fill="#f59e0b" opacity="0.2"/>
+      <text x="20" y="28" fill="#f59e0b" class="mono" font-size="11" font-weight="800">C2 · Ac:D</text>
+
+      <text x="95" y="28" fill="#ffffff" class="label" font-size="14">UGV MAST «ПЛЮЩ» (12–15m)</text>
+      <text x="12" y="52" fill="#cbd5e1" class="body" font-size="11.5">Carrier: <tspan fill="#f59e0b" font-weight="600">Tracked UGV with Telescopic Pneumatic Mast</tspan></text>
+      
+      <rect x="12" y="60" width="370" height="44" rx="5" fill="#050a18" stroke="#1e293b" stroke-width="0.8"/>
+      <text x="20" y="76" fill="#38bdf8" class="mono" font-size="10.5">DRAGON Full 1U Tower (2.4 kW) · Heavy LFP Battery Buffer</text>
+      <text x="20" y="94" fill="#22c55e" class="mono" font-size="10.5">Elevated COFDM MIMO Array + Ground Tactical MANET Hub</text>
+
+      <text x="12" y="122" fill="#94a3b8" class="body" font-size="11.5">• Primary Ground Relay: Overcomes tree-line and terrain masking</text>
+    </g>
+
+    <!-- Ground Node 2: Recovery & Telemetry UGV («Фродо 6x6») -->
+    <g id="ugvRecovery" transform="translate(1070, 910)">
+      <rect width="385" height="145" rx="8" fill="url(#cardDark)" stroke="#38bdf8" stroke-width="1.2"/>
+      <rect x="12" y="12" width="75" height="24" rx="4" fill="#0284c7" opacity="0.25"/>
+      <text x="20" y="28" fill="#38bdf8" class="mono" font-size="11" font-weight="800">C2 · Ac:C</text>
+
+      <text x="95" y="28" fill="#ffffff" class="label" font-size="14">RECOVERY UGV «ФРОДО 6x6»</text>
+      <text x="12" y="52" fill="#cbd5e1" class="body" font-size="11.5">Carrier: <tspan fill="#38bdf8" font-weight="600">Heavy Wheeled 6x6 Robotic Evacuator</tspan></text>
+      
+      <rect x="12" y="60" width="360" height="44" rx="5" fill="#050a18" stroke="#1e293b" stroke-width="0.8"/>
+      <text x="20" y="76" fill="#38bdf8" class="mono" font-size="10.5">CYCLONE Mini-Tower (600 W Compute)</text>
+      <text x="20" y="94" fill="#f59e0b" class="mono" font-size="10.5">Telemetry Harvesting, Edge Diagnostics &amp; Blackbox Scan</text>
+
+      <text x="12" y="122" fill="#94a3b8" class="body" font-size="11.5">• Combat Evacuation, Sensor Diagnostics &amp; Recovery Node</text>
+    </g>
+
+    <!-- Ground Node 3: Swarm Deployer UGV («Каракурт») -->
+    <g id="ugvDeployer" transform="translate(1470, 910)">
+      <rect width="380" height="145" rx="8" fill="url(#cardDark)" stroke="#38bdf8" stroke-width="1.2"/>
+      <rect x="12" y="12" width="75" height="24" rx="4" fill="#0284c7" opacity="0.25"/>
+      <text x="20" y="28" fill="#38bdf8" class="mono" font-size="11" font-weight="800">C2 · Ac:B</text>
+
+      <text x="95" y="28" fill="#ffffff" class="label" font-size="14">SWARM DEPLOYER «КАРАКУРТ»</text>
+      <text x="12" y="52" fill="#cbd5e1" class="body" font-size="11.5">Carrier: <tspan fill="#38bdf8" font-weight="600">Tracked UGV with Containerized TPK Launcher</tspan></text>
+      
+      <rect x="12" y="60" width="355" height="44" rx="5" fill="#050a18" stroke="#1e293b" stroke-width="0.8"/>
+      <text x="20" y="76" fill="#38bdf8" class="mono" font-size="10.5">BARRACUDA Mini Heavy-Duty (300 W Compute)</text>
+      <text x="20" y="94" fill="#22c55e" class="mono" font-size="10.5">Automated Salvo Ignition &amp; Swarm Vectoring Bus</text>
+
+      <text x="12" y="122" fill="#94a3b8" class="body" font-size="11.5">• Rapid Salvo Launch of 12–24 Autonomous Strike Effectors</text>
+    </g>
+
+    <!-- Ground Node 4: Combat Turret / RWS (D-11) -->
+    <g id="ugvTurret" transform="translate(660, 1080)">
+      <rect width="395" height="135" rx="8" fill="url(#cardDark)" stroke="#22c55e" stroke-width="1.2"/>
+      <rect x="12" y="12" width="75" height="24" rx="4" fill="#22c55e" opacity="0.2"/>
+      <text x="20" y="28" fill="#22c55e" class="mono" font-size="11" font-weight="800">C1 · Ac:A</text>
+
+      <text x="95" y="28" fill="#ffffff" class="label" font-size="14">REMOTE COMBAT TURRET (D-11)</text>
+      <text x="12" y="52" fill="#cbd5e1" class="body" font-size="11.5">Carrier: <tspan fill="#22c55e" font-weight="600">Static / Wheeled Remote Weapon Station</tspan></text>
+      
+      <rect x="12" y="60" width="370" height="40" rx="5" fill="#050a18" stroke="#1e293b" stroke-width="0.8"/>
+      <text x="20" y="75" fill="#38bdf8" class="mono" font-size="10.5">AERO Single Board (Jetson Thor/Orin SoM, 40–130 W)</text>
+      <text x="20" y="90" fill="#22c55e" class="mono" font-size="10.5">Autonomous ATR Target Acquisition &amp; Ballistic Solver</text>
+
+      <text x="12" y="118" fill="#94a3b8" class="body" font-size="11.5">• Perimeter Kinetic Defense &amp; Anti-Armor Ambush Node</text>
+    </g>
+
+    <!-- ========================================================================= -->
+    <!-- NON-C4 KINETIC ACTUATORS (STRICTLY DISCRIMINATED) -->
+    <!-- ========================================================================= -->
+
+    <!-- Actuator 1: Micro-Optical Fiber Spool FPV -->
+    <g id="actuatorOptical" transform="translate(1070, 1080)">
+      <rect width="385" height="135" rx="8" fill="url(#cardActuator)" stroke="#d946ef" stroke-width="1.5" filter="url(#glowPurple)"/>
+      <rect x="12" y="12" width="135" height="24" rx="4" fill="#d946ef" opacity="0.25"/>
+      <text x="18" y="28" fill="#f472b6" class="mono" font-size="10" font-weight="800">ACTUATOR (NON-C4)</text>
+
+      <text x="155" y="28" fill="#ffffff" class="label" font-size="14">ZERO-RF OPTICAL FPV</text>
+      <text x="12" y="52" fill="#e879f9" class="mono" font-size="11">SINGLE-MODE MICRO-FIBER SPOOL (10–25 KM)</text>
+      
+      <rect x="12" y="60" width="360" height="40" rx="5" fill="#0f0414" stroke="#4a044e" stroke-width="0.8"/>
+      <text x="20" y="75" fill="#f472b6" class="mono" font-size="10.5">Zero Radio Emission · 4K Uncompressed Feed</text>
+      <text x="20" y="90" fill="#22c55e" class="mono" font-size="10.5">100% Penetration through Adversary EW Dome!</text>
+
+      <text x="12" y="118" fill="#cbd5e1" class="body" font-size="11.5">• Terminal Kinetic Strike effector; NOT a network router</text>
+    </g>
+
+    <!-- Actuator 2: Autonomous AI Vision Strike FPV & Interceptor -->
+    <g id="actuatorAI" transform="translate(1470, 1080)">
+      <rect width="380" height="135" rx="8" fill="url(#cardActuator)" stroke="#d946ef" stroke-width="1.2"/>
+      <rect x="12" y="12" width="135" height="24" rx="4" fill="#d946ef" opacity="0.25"/>
+      <text x="18" y="28" fill="#f472b6" class="mono" font-size="10" font-weight="800">ACTUATOR (NON-C4)</text>
+
+      <text x="155" y="28" fill="#ffffff" class="label" font-size="14">AI TERMINAL STRIKE FPV</text>
+      <text x="12" y="52" fill="#e879f9" class="mono" font-size="11">OPTICAL FLOW / YOLO AUTONOMOUS ATR LOCK</text>
+      
+      <rect x="12" y="60" width="355" height="40" rx="5" fill="#0f0414" stroke="#4a044e" stroke-width="0.8"/>
+      <text x="20" y="75" fill="#f472b6" class="mono" font-size="10.5">Edge Object Detection · Terminal Dive Guidance</text>
+      <text x="20" y="90" fill="#38bdf8" class="mono" font-size="10.5">Anti-Air C-UAS Interceptors &amp; Loitering Munitions</text>
+
+      <text x="12" y="118" fill="#cbd5e1" class="body" font-size="11.5">• Kinetic End-Effector; consumes target coordinates from C4</text>
+    </g>
+
+    <!-- ========================================================================= -->
+    <!-- 4 PHYSICAL COMMS CHANNELS & VECTOR PATHWAYS -->
+    <!-- ========================================================================= -->
+
+    <!-- CHANNEL 1: GOLD - Strategic Backbone (Bunker to 8x8 to Air Hub) -->
+    <path d="M 600,277 L 1320,277" stroke="#f59e0b" stroke-width="2.5" stroke-dasharray="8,4" marker-end="url(#mGold)"/>
+    <path d="M 600,452 L 1320,320" stroke="#f59e0b" stroke-width="2.5" stroke-dasharray="8,4" marker-end="url(#mGold)"/>
+    <text x="820" y="268" fill="#fbbf24" class="mono" font-size="11" font-weight="700">CHANNEL 1: STRATEGIC BACKBONE (FIBER + LEO PHASED ARRAY · 0 TO 300 KM)</text>
+
+    <!-- CHANNEL 2: CYAN - High-Bandwidth Aerial Mesh (Echelon 1 -> Echelon 2 -> Echelon 3 -> Echelon 4) -->
+    <path d="M 1320,340 L 1230,385" stroke="#00e5ff" stroke-width="2.5" marker-end="url(#mCyan)"/>
+    <path d="M 1120,510 L 980,560" stroke="#00e5ff" stroke-width="2.5" marker-end="url(#mCyan)"/>
+    <path d="M 860,680 L 780,730" stroke="#00e5ff" stroke-width="2.5" marker-end="url(#mCyan)"/>
+    <text x="1000" y="540" fill="#00e5ff" class="mono" font-size="11" font-weight="700">CHANNEL 2: HIGH-BANDWIDTH AERIAL MESH (COFDM/MIMO)</text>
+
+    <!-- CHANNEL 3: GREEN - Tactical Ground MANET (UGV Mast -> Recovery -> Deployer -> Turret) -->
+    <path d="M 1055,982 L 1070,982" stroke="#22c55e" stroke-width="2" stroke-dasharray="5,3" marker-end="url(#mGreen)"/>
+    <path d="M 1455,982 L 1470,982" stroke="#22c55e" stroke-width="2" stroke-dasharray="5,3" marker-end="url(#mGreen)"/>
+    <path d="M 857,1055 L 857,1080" stroke="#22c55e" stroke-width="2" stroke-dasharray="5,3" marker-end="url(#mGreen)"/>
+    <text x="1080" y="1068" fill="#22c55e" class="mono" font-size="11" font-weight="700">CHANNEL 3: TACTICAL GROUND MANET (SDR FHSS)</text>
+
+    <!-- Cross-Domain Air-to-Ground Downlinks -->
+    <path d="M 780,875 L 780,910" stroke="#00e5ff" stroke-width="1.8" stroke-dasharray="4,2" marker-end="url(#mCyan)"/>
+    <path d="M 980,705 L 1200,910" stroke="#00e5ff" stroke-width="1.8" stroke-dasharray="4,2" marker-end="url(#mCyan)"/>
+
+    <!-- CHANNEL 4: PURPLE - Zero-RF Micro-Optical Fiber Spool directly penetrating EW Dome -->
+    <path d="M 600,785 Q 850,920 1070,1147" fill="none" stroke="#d946ef" stroke-width="3" filter="url(#glowPurple)" marker-end="url(#mPurple)"/>
+    <text x="730" y="855" fill="#f472b6" class="mono" font-size="11.5" font-weight="800">CHANNEL 4: ZERO-RF OPTICAL FIBER SPOOL (PENETRATES EW DOME · ZERO EMISSION)</text>
+  </g>
+
+  <!-- ========================================================================= -->
+  <!-- 5. ZONE 3: TECHNICAL SPECIFICATION, SWaP-C & COMPUTE MATRIX -->
+  <!-- ========================================================================= -->
+  <g id="zone3Legend">
+    <!-- Zone Boundary Box -->
+    <rect x="1880" y="150" width="485" height="1175" rx="10" fill="url(#legendZoneBg)" stroke="#334155" stroke-width="1.5"/>
+    <rect x="1880" y="150" width="485" height="32" rx="10" fill="#1e293b" opacity="0.6"/>
+    <text x="1895" y="172" fill="#ffffff" class="mono" font-size="12" font-weight="700" letter-spacing="1">ZONE C · C4 SPECIFICATION &amp; TAXONOMY MATRIX</text>
+    <text x="2280" y="172" fill="#38bdf8" class="mono" font-size="11" font-weight="700">CANON</text>
+
+    <!-- Box 1: 4 Communications Channels Legend -->
+    <g id="legChannels" transform="translate(1900, 195)">
+      <rect width="445" height="185" rx="8" fill="#090e1f" stroke="#1e293b" stroke-width="1"/>
+      <text x="12" y="24" fill="#ffffff" class="label" font-size="13.5">1. PHYSICAL BEARER TAXONOMY (4 CHANNELS)</text>
+      
+      <!-- Channel 1 -->
+      <line x1="12" y1="45" x2="55" y2="45" stroke="#f59e0b" stroke-width="3" stroke-dasharray="6,3"/>
+      <text x="65" y="49" fill="#fbbf24" class="mono" font-size="11" font-weight="700">STRATEGIC BACKBONE (GOLD)</text>
+      <text x="65" y="65" fill="#94a3b8" class="body" font-size="11">Protected Fiber + LEO Satcom (0–300 km Trunk)</text>
+
+      <!-- Channel 2 -->
+      <line x1="12" y1="85" x2="55" y2="85" stroke="#00e5ff" stroke-width="3"/>
+      <text x="65" y="89" fill="#00e5ff" class="mono" font-size="11" font-weight="700">AERIAL COFDM/MIMO MESH (BLUE)</text>
+      <text x="65" y="105" fill="#94a3b8" class="body" font-size="11">High-Throughput Directional Over-The-Horizon Air Bridge</text>
+
+      <!-- Channel 3 -->
+      <line x1="12" y1="125" x2="55" y2="125" stroke="#22c55e" stroke-width="3" stroke-dasharray="4,2"/>
+      <text x="65" y="129" fill="#22c55e" class="mono" font-size="11" font-weight="700">TACTICAL GROUND MANET (GREEN)</text>
+      <text x="65" y="145" fill="#94a3b8" class="body" font-size="11">FHSS Anti-Jam SDR Mesh for Robotic UGVs &amp; Turrets</text>
+
+      <!-- Channel 4 -->
+      <line x1="12" y1="165" x2="55" y2="165" stroke="#d946ef" stroke-width="3"/>
+      <text x="65" y="169" fill="#f472b6" class="mono" font-size="11" font-weight="700">ZERO-RF MICRO-OPTICAL FIBER (PURPLE)</text>
+      <text x="65" y="180" fill="#94a3b8" class="body" font-size="10.5">10–25 km Spool · 100% EW Immunity · Uncompressed 4K</text>
+    </g>
+
+    <!-- Box 2: SWaP-C Containerization Tiers (C0–C4) -->
+    <g id="legSwap" transform="translate(1900, 395)">
+      <rect width="445" height="190" rx="8" fill="#090e1f" stroke="#1e293b" stroke-width="1"/>
+      <text x="12" y="24" fill="#ffffff" class="label" font-size="13.5">2. PURE SWaP-C CONTAINERIZATION (C0–C4)</text>
+
+      <rect x="12" y="38" width="35" height="20" rx="3" fill="#f59e0b" opacity="0.3"/>
+      <text x="19" y="52" fill="#fbbf24" class="mono" font-size="11" font-weight="800">C4</text>
+      <text x="55" y="52" fill="#e2e8f0" class="mono" font-size="11" font-weight="700">Strategic Fixed / Deep Underground (&gt;10 MW)</text>
+
+      <rect x="12" y="66" width="35" height="20" rx="3" fill="#f59e0b" opacity="0.3"/>
+      <text x="19" y="80" fill="#fbbf24" class="mono" font-size="11" font-weight="800">C3</text>
+      <text x="55" y="80" fill="#e2e8f0" class="mono" font-size="11" font-weight="700">Heavy Mobile: 8x8 DC &amp; 6x6 Full Rack (50–250 kW)</text>
+
+      <rect x="12" y="94" width="35" height="20" rx="3" fill="#f59e0b" opacity="0.3"/>
+      <text x="19" y="108" fill="#fbbf24" class="mono" font-size="11" font-weight="800">C2</text>
+      <text x="55" y="108" fill="#e2e8f0" class="mono" font-size="11" font-weight="700">Tactical Mobile: 4x4, Buggy &amp; Mast UGV (2.4–10 kW)</text>
+
+      <rect x="12" y="122" width="35" height="20" rx="3" fill="#00e5ff" opacity="0.3"/>
+      <text x="19" y="136" fill="#00e5ff" class="mono" font-size="11" font-weight="800">C1</text>
+      <text x="55" y="136" fill="#e2e8f0" class="mono" font-size="11" font-weight="700">Robotic Airframe &amp; Light UGV Node (40–600 W)</text>
+
+      <rect x="12" y="150" width="35" height="20" rx="3" fill="#64748b" opacity="0.3"/>
+      <text x="19" y="164" fill="#94a3b8" class="mono" font-size="11" font-weight="800">C0</text>
+      <text x="55" y="164" fill="#94a3b8" class="mono" font-size="11">Discrepant Wearable / Micro Sensor / Soldier (&lt;40 W)</text>
+
+      <text x="12" y="180" fill="#38bdf8" class="mono" font-size="10.5">Carrier Sizing Law: 4-axle=Rack, 2-axle=Half-Rack, UxV=SoM</text>
+    </g>
+
+    <!-- Box 3: Compute Silicon Index Matrix (Ac: A–H) -->
+    <g id="legCompute" transform="translate(1900, 600)">
+      <rect width="445" height="275" rx="8" fill="#090e1f" stroke="#1e293b" stroke-width="1"/>
+      <text x="12" y="24" fill="#ffffff" class="label" font-size="13.5">3. COMPUTE POWER INDEX (Ac: A–H MATRIX)</text>
+
+      <text x="15" y="48" fill="#f59e0b" class="mono" font-size="11" font-weight="800">H (8) — HYDRA</text>
+      <text x="150" y="48" fill="#cbd5e1" class="body" font-size="11">Exascale SuperPOD Cluster (&gt;275 PFLOPS, 10–40 MW)</text>
+
+      <text x="15" y="73" fill="#f59e0b" class="mono" font-size="11" font-weight="800">G (7) — GALLEON</text>
+      <text x="150" y="73" fill="#cbd5e1" class="body" font-size="11">Containerized DC (1.5–2.5 MW / 8x8 Mobile APU)</text>
+
+      <text x="15" y="98" fill="#f59e0b" class="mono" font-size="11" font-weight="800">F (6) — FORTRESS</text>
+      <text x="150" y="98" fill="#cbd5e1" class="body" font-size="11">Full Rack (NVL72 Architecture, ~185–250 kW)</text>
+
+      <text x="15" y="123" fill="#f59e0b" class="mono" font-size="11" font-weight="800">E (5) — ECLIPSE</text>
+      <text x="150" y="123" fill="#cbd5e1" class="body" font-size="11">Half-Rack 5U Rugged Blade (EL8000, 5–10 kW)</text>
+
+      <text x="15" y="148" fill="#38bdf8" class="mono" font-size="11" font-weight="800">D (4) — DRAGON</text>
+      <text x="150" y="148" fill="#cbd5e1" class="body" font-size="11">Full 1U High-Altitude Server / Mast (2.4 kW)</text>
+
+      <text x="15" y="173" fill="#38bdf8" class="mono" font-size="11" font-weight="800">C (3) — CYCLONE</text>
+      <text x="150" y="173" fill="#cbd5e1" class="body" font-size="11">Mini-Tower Airborne/Recovery Relay (600 W)</text>
+
+      <text x="15" y="198" fill="#38bdf8" class="mono" font-size="11" font-weight="800">B (2) — BARRACUDA</text>
+      <text x="150" y="198" fill="#cbd5e1" class="body" font-size="11">Mini Heavy-Duty Tactical Reserve / Deployer (300 W)</text>
+
+      <text x="15" y="223" fill="#22c55e" class="mono" font-size="11" font-weight="800">A (1) — AERO</text>
+      <text x="150" y="223" fill="#cbd5e1" class="body" font-size="11">Single Board SoM (NVIDIA Jetson Thor/Orin, 40–130 W)</text>
+
+      <rect x="12" y="240" width="420" height="26" rx="4" fill="#0284c7" opacity="0.2"/>
+      <text x="20" y="257" fill="#38bdf8" class="mono" font-size="10.5" font-weight="700">★ RELAYS REQUIRE NPU SILICON FOR WIRE-RATE eBPF &amp; ATR</text>
+    </g>
+
+    <!-- Box 4: Doctrinal Invariant Axioms -->
+    <g id="legAxioms" transform="translate(1900, 890)">
+      <rect width="445" height="275" rx="8" fill="#090e1f" stroke="#f59e0b" stroke-width="1"/>
+      <text x="12" y="24" fill="#fbbf24" class="label" font-size="13.5">4. DOCTRINAL INVARIANT LAWS (UWE STANDARD)</text>
+
+      <text x="12" y="50" fill="#ffffff" class="label" font-size="12">AXIOM I: DISCRIMINATION OF EFFECTORS VS ROUTERS</text>
+      <text x="12" y="68" fill="#94a3b8" class="body" font-size="11">• FPVs, Bombers &amp; Interceptors are <tspan fill="#d946ef" font-weight="700">Kinetic Actuators (UCV)</tspan>.</text>
+      <text x="12" y="84" fill="#94a3b8" class="body" font-size="11">  They are NOT C4 nodes and do not route network traffic.</text>
+
+      <text x="12" y="110" fill="#ffffff" class="label" font-size="12">AXIOM II: NPU-ACCELERATED PACKET FILTERING</text>
+      <text x="12" y="128" fill="#94a3b8" class="body" font-size="11">• Relays must carry <tspan fill="#38bdf8" font-weight="700">NVIDIA Jetson (Ac: A/B)</tspan> for wire-rate eBPF,</text>
+      <text x="12" y="144" fill="#94a3b8" class="body" font-size="11">  EW spectrum sanitization and edge target classification.</text>
+
+      <text x="12" y="170" fill="#ffffff" class="label" font-size="12">AXIOM III: KINEMATIC CARRIER SIZING RATIO</text>
+      <text x="12" y="188" fill="#94a3b8" class="body" font-size="11">• 4-axle chassis carries Full Rack (C3, Ac: G/F);</text>
+      <text x="12" y="204" fill="#94a3b8" class="body" font-size="11">• 2-axle chassis carries Half-Rack (C2, Ac: E/D);</text>
+      <text x="12" y="220" fill="#94a3b8" class="body" font-size="11">• Autonomous UxV carries Single Board SoM (C1, Ac: A–D).</text>
+
+      <text x="12" y="246" fill="#ffffff" class="label" font-size="12">AXIOM IV: RF DECOUPLING &amp; ZERO-RF PENETRATION</text>
+      <text x="12" y="264" fill="#94a3b8" class="body" font-size="11">• 150m standoff shields HQs; Micro-fiber bypasses 100% EW.</text>
+    </g>
+
+    <!-- Sign-off watermark -->
+    <text x="1910" y="1195" fill="#475569" class="mono" font-size="10">UNMANNED WARFARE ENGINE (UWE) · SPEC-UWE-C4-MESH-300KM</text>
+    <text x="1910" y="1212" fill="#334155" class="mono" font-size="9.5">PROPRIETARY TACTICAL BLUEPRINT · VERIFIED CANONICAL EDITION</text>
+  </g>
+</svg>
