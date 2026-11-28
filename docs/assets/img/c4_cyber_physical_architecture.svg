@@ -1,0 +1,572 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2400 1700" width="2400" height="1700">
+  <defs>
+    <!-- Master Background Gradient -->
+    <linearGradient id="masterDarkBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#030611"/>
+      <stop offset="50%" stop-color="#060b17"/>
+      <stop offset="100%" stop-color="#02040a"/>
+    </linearGradient>
+
+    <!-- Card Backgrounds -->
+    <linearGradient id="cardDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0c1326"/>
+      <stop offset="100%" stop-color="#070c18"/>
+    </linearGradient>
+
+    <linearGradient id="cardEAL" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#241505"/>
+      <stop offset="100%" stop-color="#140a02"/>
+    </linearGradient>
+
+    <linearGradient id="cardC2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e0a2b"/>
+      <stop offset="100%" stop-color="#0e0417"/>
+    </linearGradient>
+
+    <!-- Glowing Filters -->
+    <filter id="glowCyan" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    </filter>
+    <filter id="glowGreen" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    </filter>
+    <filter id="glowPurple" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    </filter>
+    <filter id="glowAmber" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    </filter>
+
+    <!-- Arrow Markers -->
+    <marker id="arrowCyan" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto">
+      <polygon points="0 1, 10 6, 0 11, 2 6" fill="#00e5ff"/>
+    </marker>
+    <marker id="arrowPurple" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto">
+      <polygon points="0 1, 10 6, 0 11, 2 6" fill="#d946ef"/>
+    </marker>
+    <marker id="arrowGreen" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto">
+      <polygon points="0 1, 10 6, 0 11, 2 6" fill="#22c55e"/>
+    </marker>
+    <marker id="arrowAmber" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto">
+      <polygon points="0 1, 10 6, 0 11, 2 6" fill="#f59e0b"/>
+    </marker>
+  </defs>
+
+  <style>
+    .title { font-family: 'SF Pro Display', 'Segoe UI', -apple-system, sans-serif; font-weight: 800; }
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', 'SF Mono', monospace; }
+    .label { font-family: 'SF Pro Text', 'Segoe UI', sans-serif; font-weight: 600; }
+    .body { font-family: 'SF Pro Text', 'Segoe UI', sans-serif; font-weight: 400; }
+  </style>
+
+  <!-- Background Base -->
+  <rect width="2400" height="1700" fill="url(#masterDarkBg)"/>
+
+  <!-- Subtle Tactical Grid Overlay -->
+  <g opacity="0.08" stroke="#38bdf8" stroke-width="1">
+    <path d="M 0,200 L 2400,200 M 0,400 L 2400,400 M 0,600 L 2400,600 M 0,800 L 2400,800 M 0,1000 L 2400,1000 M 0,1200 L 2400,1200 M 0,1400 L 2400,1400"/>
+    <path d="M 200,0 L 200,1700 M 600,0 L 600,1700 M 1000,0 L 1000,1700 M 1400,0 L 1400,1700 M 1800,0 L 1800,1700 M 2200,0 L 2200,1700"/>
+  </g>
+
+  <!-- ========================================================================= -->
+  <!-- MASTER HEADER -->
+  <!-- ========================================================================= -->
+  <g id="masterHeader">
+    <rect x="40" y="30" width="2320" height="110" rx="12" fill="#060c1d" stroke="#1e293b" stroke-width="2"/>
+    <rect x="40" y="30" width="2320" height="6" rx="3" fill="#00e5ff" filter="url(#glowCyan)"/>
+
+    <rect x="60" y="48" width="280" height="24" rx="4" fill="#0369a1" opacity="0.3"/>
+    <text x="70" y="64" fill="#38bdf8" class="mono" font-size="12" font-weight="700" letter-spacing="1.5">SOVEREIGN ARCHITECTURAL SPECIFICATION</text>
+    
+    <text x="60" y="102" fill="#ffffff" class="title" font-size="28" letter-spacing="0.5">UNMANNED WARFARE ENGINE (UWE) — C4 CYBER-PHYSICAL ARCHITECTURE</text>
+    <text x="60" y="125" fill="#94a3b8" class="body" font-size="14">Operational Chain: MDO Operational Envelope ──► C4 Cognitive Meta-Layer (C2 + Spectrum + Cyber) ──► CPS HAL Execution &amp; Power Index (Ac)</text>
+
+    <!-- Header Meta (Right) -->
+    <rect x="1860" y="45" width="230" height="80" rx="8" fill="#090e1e" stroke="#334155" stroke-width="1"/>
+    <text x="1875" y="66" fill="#94a3b8" class="mono" font-size="10" font-weight="700">SYSTEMS STRATEGIST &amp; ARCHITECT:</text>
+    <text x="1875" y="86" fill="#38bdf8" class="label" font-size="16">Serhii Khylevych</text>
+    <text x="1875" y="104" fill="#64748b" class="body" font-size="11">MilTech Architect &amp; Doctrine Author</text>
+
+    <rect x="2105" y="45" width="235" height="80" rx="8" fill="#090e1e" stroke="#334155" stroke-width="1"/>
+    <text x="2120" y="66" fill="#94a3b8" class="mono" font-size="10" font-weight="700">REGULATORY &amp; INTERFACE BASELINE:</text>
+    <text x="2120" y="84" fill="#22c55e" class="mono" font-size="11">NIST SP 800-160 · IEEE 1451</text>
+    <text x="2120" y="102" fill="#38bdf8" class="mono" font-size="11">STANAG 4754 (NGVA) · 10 U.S.C. 4401</text>
+  </g>
+
+  <!-- ========================================================================= -->
+  <!-- COLUMN BANNERS -->
+  <!-- ========================================================================= -->
+  <!-- Col 1 Banner -->
+  <g id="col1Banner">
+    <rect x="40" y="155" width="730" height="42" rx="8" fill="#0c162d" stroke="#00e5ff" stroke-width="1.5"/>
+    <text x="60" y="181" fill="#00e5ff" class="title" font-size="15" letter-spacing="1">COLUMN 1: MDO STRATEGIC ENVELOPE &amp; ISR PIPELINE</text>
+    <text x="640" y="181" fill="#64748b" class="mono" font-size="11">[OPERATIONAL INTENT]</text>
+  </g>
+
+  <!-- Col 2 Banner -->
+  <g id="col2Banner">
+    <rect x="800" y="155" width="800" height="42" rx="8" fill="#1b0e2b" stroke="#d946ef" stroke-width="1.5"/>
+    <text x="820" y="181" fill="#e879f9" class="title" font-size="15" letter-spacing="1">COLUMN 2: C4 COGNITIVE META-LAYER (UWE ENGINE)</text>
+    <text x="1440" y="181" fill="#a855f7" class="mono" font-size="11">[SPECTRUM &amp; CYBER FABRIC]</text>
+  </g>
+
+  <!-- Col 3 Banner -->
+  <g id="col3Banner">
+    <rect x="1630" y="155" width="730" height="42" rx="8" fill="#0a1d1d" stroke="#22c55e" stroke-width="1.5"/>
+    <text x="1650" y="181" fill="#4ade80" class="title" font-size="15" letter-spacing="1">COLUMN 3: CPS (CYBER-PHYSICAL SYSTEMS)</text>
+    <text x="2210" y="181" fill="#22c55e" class="mono" font-size="11">[HARDWARE &amp; ACTUATORS]</text>
+  </g>
+
+  <!-- ========================================================================= -->
+  <!-- COLUMN 1: MDO STRATEGIC ENVELOPE & ISR PIPELINE -->
+  <!-- ========================================================================= -->
+
+  <!-- Card 1.1: Streamlined MDO Operational Envelope -->
+  <g id="cardMDOEnvelope" transform="translate(40, 215)">
+    <rect width="730" height="280" rx="10" fill="url(#cardDark)" stroke="#1e293b" stroke-width="1.5"/>
+    <path d="M 0 10 Q 0 0 10 0 L 720 0 Q 730 0 730 10 L 730 36 L 0 36 Z" fill="#0f1d3a"/>
+    <text x="20" y="24" fill="#38bdf8" class="label" font-size="14">1.1 STREAMLINED MDO OPERATIONAL ENVELOPE</text>
+    <rect x="580" y="8" width="135" height="20" rx="4" fill="#0369a1" opacity="0.4"/>
+    <text x="590" y="22" fill="#7dd3fc" class="mono" font-size="10">JP 3-0 / FM 3-0 / NWP 3-0</text>
+
+    <!-- Multi-Domain Indicators -->
+    <g transform="translate(20, 50)">
+      <rect x="0" y="0" width="130" height="50" rx="6" fill="#0a1226" stroke="#0284c7" stroke-width="1"/>
+      <text x="12" y="22" fill="#38bdf8" class="mono" font-size="11" font-weight="700">AIR DOMAIN</text>
+      <text x="12" y="38" fill="#94a3b8" class="body" font-size="10">Troposphere/HAPS</text>
+
+      <rect x="140" y="0" width="130" height="50" rx="6" fill="#0a1226" stroke="#22c55e" stroke-width="1"/>
+      <text x="152" y="22" fill="#4ade80" class="mono" font-size="11" font-weight="700">LAND DOMAIN</text>
+      <text x="152" y="38" fill="#94a3b8" class="body" font-size="10">Breach / Defense Line</text>
+
+      <rect x="280" y="0" width="130" height="50" rx="6" fill="#0a1226" stroke="#06b6d4" stroke-width="1"/>
+      <text x="292" y="22" fill="#22d3ee" class="mono" font-size="11" font-weight="700">MARITIME</text>
+      <text x="292" y="38" fill="#94a3b8" class="body" font-size="10">Surface / Littoral Choke</text>
+
+      <rect x="420" y="0" width="130" height="50" rx="6" fill="#0a1226" stroke="#3b82f6" stroke-width="1"/>
+      <text x="432" y="22" fill="#60a5fa" class="mono" font-size="11" font-weight="700">SUBSEA</text>
+      <text x="432" y="38" fill="#94a3b8" class="body" font-size="10">Benthic / Shelf Barrier</text>
+
+      <rect x="560" y="0" width="130" height="50" rx="6" fill="#0a1226" stroke="#a855f7" stroke-width="1"/>
+      <text x="572" y="22" fill="#c084fc" class="mono" font-size="11" font-weight="700">SPACE LEO</text>
+      <text x="572" y="38" fill="#94a3b8" class="body" font-size="10">SmallSat Constellation</text>
+    </g>
+
+    <text x="20" y="130" fill="#f8fafc" class="label" font-size="13">• Sovereign Strategic Intent &amp; Rules of Engagement (ROE):</text>
+    <text x="35" y="152" fill="#94a3b8" class="body" font-size="12">Directs cross-domain fires synchronization, corridor clearance, and offensive sea denial without micro-managing kinematics.</text>
+
+    <text x="20" y="185" fill="#f8fafc" class="label" font-size="13">• Cryptographic Sovereign Mandates (CPM 2–3):</text>
+    <text x="35" y="207" fill="#94a3b8" class="body" font-size="12">Human Commander (Lt. Col. Hal Moore paradigm) injects non-repudiable Ed25519 authorization tokens establishing lethal intent.</text>
+
+    <rect x="20" y="225" width="690" height="38" rx="6" fill="#06182c" stroke="#0284c7" stroke-width="1"/>
+    <text x="35" y="248" fill="#38bdf8" class="mono" font-size="11">Doctrinal Focus: Theater Integration · Human Moral Authority · Decoupled Frictionless Tasking</text>
+  </g>
+
+  <!-- Card 1.2: Subordinate ISR Target Pipeline -->
+  <g id="cardISRPipeline" transform="translate(40, 515)">
+    <rect width="730" height="270" rx="10" fill="url(#cardDark)" stroke="#1e293b" stroke-width="1.5"/>
+    <path d="M 0 10 Q 0 0 10 0 L 720 0 Q 730 0 730 10 L 730 36 L 0 36 Z" fill="#0f2638"/>
+    <text x="20" y="24" fill="#38bdf8" class="label" font-size="14">1.2 SUBORDINATE ISR TARGET ACQUISITION PIPELINE</text>
+    <rect x="580" y="8" width="135" height="20" rx="4" fill="#0284c7" opacity="0.4"/>
+    <text x="592" y="22" fill="#7dd3fc" class="mono" font-size="10">STANAG 4609 / NATO ISR</text>
+
+    <text x="20" y="60" fill="#f8fafc" class="label" font-size="13">• Architectural Subordination Law:</text>
+    <text x="35" y="80" fill="#94a3b8" class="body" font-size="12">ISR is strictly a sensor-to-shooter data processing pipe dynamically scheduled by the C2 engine, not a distinct command layer.</text>
+
+    <text x="20" y="110" fill="#f8fafc" class="label" font-size="13">• Automated Target Recognition (ATR) &amp; Classification:</text>
+    <text x="35" y="130" fill="#94a3b8" class="body" font-size="12">Local edge accelerators (Hailo-8 / Hailo-10H) parse multi-spectral video/SAR, extracting classification tokens with zero cloud latency.</text>
+
+    <text x="20" y="160" fill="#f8fafc" class="label" font-size="13">• Normalized Tactical Target Vector Generation:</text>
+    <rect x="35" y="172" width="675" height="45" rx="6" fill="#05101f" stroke="#0ea5e9" stroke-dasharray="4 4"/>
+    <text x="45" y="192" fill="#38bdf8" class="mono" font-size="11">struct TargetVector { uint64 target_id; double lat, lon, alt; float vel[3];</text>
+    <text x="45" y="208" fill="#38bdf8" class="mono" font-size="11">                      uint32 classification_token; uint8 threat_priority; };</text>
+
+    <text x="20" y="245" fill="#64748b" class="mono" font-size="11">Output: High-fidelity TargetVector streamed directly to ICrossDomainKillWebRouter.</text>
+  </g>
+
+  <!-- Card 1.3: Bidirectional Dynamic Aggregation -->
+  <g id="cardBiAggregation" transform="translate(40, 805)">
+    <rect width="730" height="270" rx="10" fill="url(#cardDark)" stroke="#1e293b" stroke-width="1.5"/>
+    <path d="M 0 10 Q 0 0 10 0 L 720 0 Q 730 0 730 10 L 730 36 L 0 36 Z" fill="#1e1838"/>
+    <text x="20" y="24" fill="#c084fc" class="label" font-size="14">1.3 PRINCIPLE OF BIDIRECTIONAL DYNAMIC AGGREGATION</text>
+    <rect x="580" y="8" width="135" height="20" rx="4" fill="#7c3aed" opacity="0.4"/>
+    <text x="598" y="22" fill="#d8b4fe" class="mono" font-size="10">UWE SYNERGY LAW</text>
+
+    <rect x="20" y="50" width="335" height="150" rx="6" fill="#0e0c1f" stroke="#a855f7" stroke-width="1"/>
+    <text x="35" y="72" fill="#d8b4fe" class="mono" font-size="12" font-weight="700">DOWNLINK (Senior ──► Junior)</text>
+    <text x="35" y="94" fill="#f8fafc" class="body" font-size="11">Senior C2 node augments &amp; substitutes junior nodes:</text>
+    <text x="45" y="114" fill="#94a3b8" class="body" font-size="11">• Heavy neural inference offload (50–248 TOPS)</text>
+    <text x="45" y="132" fill="#94a3b8" class="body" font-size="11">• Multi-channel TDoA/AoA direction finding correlation</text>
+    <text x="45" y="150" fill="#94a3b8" class="body" font-size="11">• Inverse spectral mask synthesis for jammers</text>
+    <text x="45" y="168" fill="#94a3b8" class="body" font-size="11">• Battery preservation via "dumb terminal" downgrade</text>
+
+    <rect x="375" y="50" width="335" height="150" rx="6" fill="#0e0c1f" stroke="#06b6d4" stroke-width="1"/>
+    <text x="390" y="72" fill="#67e8f9" class="mono" font-size="12" font-weight="700">UPLINK (Junior ──► Senior)</text>
+    <text x="390" y="94" fill="#f8fafc" class="body" font-size="11">Junior nodes preserve senior node survivability:</text>
+    <text x="400" y="114" fill="#94a3b8" class="body" font-size="11">• Sacrificial RF emission repeaters &amp; decoys</text>
+    <text x="400" y="132" fill="#94a3b8" class="body" font-size="11">• Draws hostile artillery / TDoA triangulation away</text>
+    <text x="400" y="150" fill="#94a3b8" class="body" font-size="11">• Autonomous mesh bridging when senior link breaks</text>
+    <text x="400" y="168" fill="#94a3b8" class="body" font-size="11">• Low-altitude spooled optical tether restoration</text>
+
+    <text x="20" y="235" fill="#94a3b8" class="body" font-size="12">Result: Neither tier operates as an isolated island; command survival is distributed across the fleet.</text>
+  </g>
+
+  <!-- ========================================================================= -->
+  <!-- COLUMN 2: C4 COGNITIVE META-LAYER (UWE ENGINE) -->
+  <!-- ========================================================================= -->
+
+  <!-- Card 2.1: C2 Sovereign Cognitive Core -->
+  <g id="cardC2Core" transform="translate(800, 215)">
+    <rect width="800" height="240" rx="10" fill="url(#cardC2)" stroke="#d946ef" stroke-width="1.5"/>
+    <path d="M 0 10 Q 0 0 10 0 L 790 0 Q 800 0 800 10 L 800 36 L 0 36 Z" fill="#3b0764"/>
+    <text x="20" y="24" fill="#f0abfc" class="label" font-size="14">2.1 C2 SOVEREIGN COGNITIVE CORE</text>
+    <rect x="630" y="8" width="150" height="20" rx="4" fill="#a855f7" opacity="0.4"/>
+    <text x="642" y="22" fill="#f5d0fe" class="mono" font-size="10">MOORE-PLUMLEY ENGINE</text>
+
+    <g transform="translate(20, 50)">
+      <rect x="0" y="0" width="370" height="70" rx="6" fill="#180529" stroke="#c084fc" stroke-width="1"/>
+      <text x="15" y="22" fill="#f0abfc" class="mono" font-size="11" font-weight="700">HUMAN COMMANDER (Moore)</text>
+      <text x="15" y="40" fill="#e2e8f0" class="body" font-size="11">2–3 Commands Per Minute (CPM)</text>
+      <text x="15" y="58" fill="#a855f7" class="body" font-size="10">Constitutional Mandate · Moral Burden · Kill Sanction</text>
+
+      <rect x="390" y="0" width="370" height="70" rx="6" fill="#180529" stroke="#38bdf8" stroke-width="1"/>
+      <text x="405" y="22" fill="#7dd3fc" class="mono" font-size="11" font-weight="700">MACHINE SERGEANT (Plumley / UWE)</text>
+      <text x="405" y="40" fill="#e2e8f0" class="body" font-size="11">300–400 Actions Per Minute (APM)</text>
+      <text x="405" y="58" fill="#38bdf8" class="body" font-size="10">Aerodynamic Trim · Sub-ms Routing · RF Hop Control</text>
+    </g>
+
+    <text x="20" y="145" fill="#f8fafc" class="label" font-size="13">• ICrossDomainKillWebRouter &amp; Dynamic Swarm Allocation:</text>
+    <text x="35" y="167" fill="#cbd5e1" class="body" font-size="12">Executes real-time sensor-to-shooter matchmaking across Air, Ground, Sea, Subsea, and Space within &lt;1 ms.</text>
+
+    <text x="20" y="195" fill="#f8fafc" class="label" font-size="13">• Cyber-Physical Officer &amp; Node Ranking (Ry: 1..6):</text>
+    <text x="35" y="217" fill="#cbd5e1" class="body" font-size="12">R1 (Sensor Router) ──► R2 (Platoon/Swarm) ──► R3 (Strike Coord) ──► R4 (Fleet Moore) ──► R5 (Joint) ──► R6 (Theater)</text>
+  </g>
+
+  <!-- Card 2.2: Unified Multi-Bearer Comms Fabric -->
+  <g id="cardCommsFabric" transform="translate(800, 470)">
+    <rect width="800" height="210" rx="10" fill="url(#cardDark)" stroke="#1e293b" stroke-width="1.5"/>
+    <path d="M 0 10 Q 0 0 10 0 L 790 0 Q 800 0 800 10 L 800 36 L 0 36 Z" fill="#082f49"/>
+    <text x="20" y="24" fill="#38bdf8" class="label" font-size="14">2.2 UNIFIED MULTI-BEARER SPECTRUM &amp; OPTICAL FABRIC</text>
+    <rect x="630" y="8" width="150" height="20" rx="4" fill="#0284c7" opacity="0.4"/>
+    <text x="645" y="22" fill="#7dd3fc" class="mono" font-size="10">DYNAMIC FIBER LAW</text>
+
+    <text x="20" y="60" fill="#f8fafc" class="label" font-size="13">• Law of Dynamic Optical Mobility (Physical Fiber Invariant):</text>
+    <text x="35" y="80" fill="#94a3b8" class="body" font-size="12">1. Micro-Spool Tether: 10–20 km 80/165 µm single-mode fiber on FPV/UGV (zero-RF, unjammable 4K link).</text>
+    <text x="35" y="98" fill="#94a3b8" class="body" font-size="12">2. Stratospheric FSO Laser: Direct 1–10 Gbps free-space optical link for HAPS (Airbus Zephyr / Mynaric HAWK).</text>
+    <text x="35" y="116" fill="#94a3b8" class="body" font-size="12">3. Orbital OISL Laser: Space-to-space inter-satellite optical link up to 6,500 km (Mynaric CONDOR Mk3).</text>
+
+    <text x="20" y="145" fill="#f8fafc" class="label" font-size="13">• IMultiBearerCommsGateway &amp; Degraded-Mode Auxiliary Fallback:</text>
+    <text x="35" y="165" fill="#94a3b8" class="body" font-size="12">Sub-packet hitless failover: Micro-Spool Fiber ──► FSO Laser ──► Cognitive SDR MANET ──► LEO NTN (Starlink).</text>
+    <text x="35" y="185" fill="#94a3b8" class="body" font-size="12">Tier 1 Survival Lifeline: Injects 2–3 CPM lethal tokens into analog TA-57 copper / TDM time-slots when RF is scorched.</text>
+  </g>
+
+  <!-- Card 2.3: Cumulative Cyber-EW Defense Continuum -->
+  <g id="cardEWContinuum" transform="translate(800, 695)">
+    <rect width="800" height="210" rx="10" fill="url(#cardDark)" stroke="#1e293b" stroke-width="1.5"/>
+    <path d="M 0 10 Q 0 0 10 0 L 790 0 Q 800 0 800 10 L 800 36 L 0 36 Z" fill="#3f131a"/>
+    <text x="20" y="24" fill="#f87171" class="label" font-size="14">2.3 CUMULATIVE CYBER-EW DEFENSE CONTINUUM (Character 5: Ew)</text>
+    <rect x="630" y="8" width="150" height="20" rx="4" fill="#991b1b" opacity="0.4"/>
+    <text x="650" y="22" fill="#fca5a5" class="mono" font-size="10">8-PHASE SPECTRUM</text>
+
+    <!-- 8-Phase Flow Blocks -->
+    <g transform="translate(20, 50)">
+      <rect x="0" y="0" width="85" height="42" rx="4" fill="#1c0b0e" stroke="#ef4444" stroke-width="1"/>
+      <text x="12" y="18" fill="#fca5a5" class="mono" font-size="10" font-weight="700">[D] DETECT</text>
+      <text x="12" y="32" fill="#94a3b8" class="body" font-size="9">Threshold RF</text>
+
+      <rect x="95" y="0" width="85" height="42" rx="4" fill="#1c0b0e" stroke="#ef4444" stroke-width="1"/>
+      <text x="105" y="18" fill="#fca5a5" class="mono" font-size="10" font-weight="700">[B] BARRAGE</text>
+      <text x="105" y="32" fill="#94a3b8" class="body" font-size="9">Noise Dome</text>
+
+      <rect x="190" y="0" width="85" height="42" rx="4" fill="#1c0b0e" stroke="#ef4444" stroke-width="1"/>
+      <text x="207" y="18" fill="#fca5a5" class="mono" font-size="10" font-weight="700">[P] DF</text>
+      <text x="202" y="32" fill="#94a3b8" class="body" font-size="9">TDoA / AoA</text>
+
+      <rect x="285" y="0" width="85" height="42" rx="4" fill="#1c0b0e" stroke="#ef4444" stroke-width="1"/>
+      <text x="298" y="18" fill="#fca5a5" class="mono" font-size="10" font-weight="700">[M] MASK</text>
+      <text x="295" y="32" fill="#94a3b8" class="body" font-size="9">Inverse FFT</text>
+
+      <rect x="380" y="0" width="85" height="42" rx="4" fill="#1c0b0e" stroke="#ef4444" stroke-width="1"/>
+      <text x="395" y="18" fill="#fca5a5" class="mono" font-size="10" font-weight="700">[S] SPOT</text>
+      <text x="390" y="32" fill="#94a3b8" class="body" font-size="9">Hop Tracking</text>
+
+      <rect x="475" y="0" width="85" height="42" rx="4" fill="#1c0b0e" stroke="#ef4444" stroke-width="1"/>
+      <text x="483" y="18" fill="#fca5a5" class="mono" font-size="10" font-weight="700">[R] PROTOCOL</text>
+      <text x="483" y="32" fill="#94a3b8" class="body" font-size="9">Slot Slicing</text>
+
+      <rect x="570" y="0" width="85" height="42" rx="4" fill="#1c0b0e" stroke="#ef4444" stroke-width="1"/>
+      <text x="582" y="18" fill="#fca5a5" class="mono" font-size="10" font-weight="700">[F] SPOOF</text>
+      <text x="580" y="32" fill="#94a3b8" class="body" font-size="9">Constellation</text>
+
+      <rect x="665" y="0" width="95" height="42" rx="4" fill="#1c0b0e" stroke="#ef4444" stroke-width="1"/>
+      <text x="672" y="18" fill="#fca5a5" class="mono" font-size="10" font-weight="700">[I] INTRUSION</text>
+      <text x="672" y="32" fill="#94a3b8" class="body" font-size="9">Fleet Takeover</text>
+    </g>
+
+    <text x="20" y="120" fill="#f8fafc" class="label" font-size="13">• Cumulative Dependency Law:</text>
+    <text x="35" y="140" fill="#94a3b8" class="body" font-size="12">Higher phases strictly require preceding stages. Swarm C2 routes jamming tasks strictly to nodes with required PLL agility.</text>
+
+    <text x="20" y="170" fill="#f8fafc" class="label" font-size="13">• IElectronicWarfareResilienceGovernor:</text>
+    <text x="35" y="190" fill="#94a3b8" class="body" font-size="12">Enforces sub-microsecond hop synthesis, adaptive spectral nulling, and cognitive throttle to protect friendly multi-bearers.</text>
+  </g>
+
+  <!-- Card 2.4: Zero-Trust Cybersecurity Bus -->
+  <g id="cardCybersecurity" transform="translate(800, 920)">
+    <rect width="800" height="155" rx="10" fill="url(#cardDark)" stroke="#1e293b" stroke-width="1.5"/>
+    <path d="M 0 10 Q 0 0 10 0 L 790 0 Q 800 0 800 10 L 800 36 L 0 36 Z" fill="#042f2e"/>
+    <text x="20" y="24" fill="#2dd4bf" class="label" font-size="14">2.4 ZERO-TRUST CYBERSECURITY &amp; CRYPTOGRAPHIC FABRIC</text>
+    <rect x="630" y="8" width="150" height="20" rx="4" fill="#0d9488" opacity="0.4"/>
+    <text x="645" y="22" fill="#99f6e4" class="mono" font-size="10">NIST SP 800-160</text>
+
+    <text x="20" y="60" fill="#f8fafc" class="label" font-size="13">• Line-Rate eBPF / XDP DDoS Suppression (10–40 Gbps):</text>
+    <text x="35" y="78" fill="#94a3b8" class="body" font-size="12">Wire-rate packet discard drops hostile UDP storm floods before CPU kernel interruption, protecting C2 queue integrity.</text>
+
+    <text x="20" y="105" fill="#f8fafc" class="label" font-size="13">• Cryptographic Session Passports &amp; Post-Quantum Architecture:</text>
+    <text x="35" y="123" fill="#94a3b8" class="body" font-size="12">HMAC-SHA256 session tokens authenticate every tool/node state transition. Strategic core protected by Quantum Key Distribution (QKD).</text>
+  </g>
+
+  <!-- ========================================================================= -->
+  <!-- COLUMN 3: CPS (CYBER-PHYSICAL SYSTEMS) -->
+  <!-- ========================================================================= -->
+
+  <!-- Card 3.1: Manned & UxS Carrier Payloads -->
+  <g id="cardCarrierPayloads" transform="translate(1630, 215)">
+    <rect width="730" height="230" rx="10" fill="url(#cardDark)" stroke="#1e293b" stroke-width="1.5"/>
+    <path d="M 0 10 Q 0 0 10 0 L 720 0 Q 730 0 730 10 L 730 36 L 0 36 Z" fill="#143026"/>
+    <text x="20" y="24" fill="#4ade80" class="label" font-size="14">3.1 MANNED &amp; UxS CARRIER C2 PAYLOADS</text>
+    <rect x="580" y="8" width="135" height="20" rx="4" fill="#16a34a" opacity="0.4"/>
+    <text x="590" y="22" fill="#bbf7d0" class="mono" font-size="10">STANAG 4754 / MOSA</text>
+
+    <g transform="translate(20, 50)">
+      <rect x="0" y="0" width="335" height="50" rx="6" fill="#071a12" stroke="#22c55e" stroke-width="1"/>
+      <text x="12" y="22" fill="#4ade80" class="mono" font-size="11" font-weight="700">MANNED COMMAND NODES</text>
+      <text x="12" y="38" fill="#94a3b8" class="body" font-size="10">Bunkers (C4) · Mobile CPs (C2) · ПКП (A)</text>
+
+      <rect x="355" y="0" width="335" height="50" rx="6" fill="#071a12" stroke="#22c55e" stroke-width="1"/>
+      <text x="367" y="22" fill="#4ade80" class="mono" font-size="11" font-weight="700">UNCREWED ROBOTIC CARRIERS</text>
+      <text x="367" y="38" fill="#94a3b8" class="body" font-size="10">UxS Hosts: UAV · UGV · USV · UUV · UOV</text>
+    </g>
+
+    <text x="20" y="125" fill="#f8fafc" class="label" font-size="13">• Law of Hardware Abstraction &amp; Decoupled Lethality:</text>
+    <text x="35" y="145" fill="#94a3b8" class="body" font-size="12">The physical chassis is an invariant carrier. C2 capability is integrated as a decoupled modular payload via IC2PayloadHost.</text>
+
+    <text x="20" y="175" fill="#f8fafc" class="label" font-size="13">• IC2PayloadHost HAL Contract:</text>
+    <text x="35" y="195" fill="#94a3b8" class="body" font-size="12">Manages payload lifecycle, thermal margin ingest, and passes real-time chassis kinematic state vectors to the C2 Kill-Web.</text>
+  </g>
+
+  <!-- Card 3.2: Physical Comms Actuators -->
+  <g id="cardCommsActuators" transform="translate(1630, 460)">
+    <rect width="730" height="150" rx="10" fill="url(#cardDark)" stroke="#1e293b" stroke-width="1.5"/>
+    <path d="M 0 10 Q 0 0 10 0 L 720 0 Q 730 0 730 10 L 730 36 L 0 36 Z" fill="#0e2a30"/>
+    <text x="20" y="24" fill="#2dd4bf" class="label" font-size="14">3.2 PHYSICAL COMMS BEARER ACTUATORS</text>
+    <rect x="580" y="8" width="135" height="20" rx="4" fill="#0f766e" opacity="0.4"/>
+    <text x="595" y="22" fill="#99f6e4" class="mono" font-size="10">HARDWARE DRIVERS</text>
+
+    <text x="20" y="58" fill="#f8fafc" class="label" font-size="12">• Spooled Micro-Fiber Dispensers:</text>
+    <text x="35" y="74" fill="#94a3b8" class="body" font-size="11">Tensile payout governors for 10–20 km micro-optical line deployment at speeds up to 150 km/h without line snag.</text>
+
+    <text x="20" y="96" fill="#f8fafc" class="label" font-size="12">• Stabilized Airborne &amp; Space Optical Heads (FSO / OISL):</text>
+    <text x="35" y="112" fill="#94a3b8" class="body" font-size="11">Sub-microradian piezo mirror gimbal tracking for Mynaric HAWK / CONDOR Mk3 laser crosslinks.</text>
+
+    <text x="20" y="132" fill="#f8fafc" class="label" font-size="12">• Tactical SDR &amp; Transducers: GaN RF PAs, wideband acoustic arrays, CWDM optical filter drivers.</text>
+  </g>
+
+  <!-- Card 3.3: RF & Spectral Actuators -->
+  <g id="cardSpectralActuators" transform="translate(1630, 625)">
+    <rect width="730" height="150" rx="10" fill="url(#cardDark)" stroke="#1e293b" stroke-width="1.5"/>
+    <path d="M 0 10 Q 0 0 10 0 L 720 0 Q 730 0 730 10 L 730 36 L 0 36 Z" fill="#2a1b10"/>
+    <text x="20" y="24" fill="#f59e0b" class="label" font-size="14">3.3 RF &amp; SPECTRAL ACTUATORS</text>
+    <rect x="580" y="8" width="135" height="20" rx="4" fill="#d97706" opacity="0.4"/>
+    <text x="598" y="22" fill="#fde68a" class="mono" font-size="10">SPECTRAL HARDWARE</text>
+
+    <text x="20" y="58" fill="#f8fafc" class="label" font-size="12">• Agile GaN RF Synthesizers:</text>
+    <text x="35" y="74" fill="#94a3b8" class="body" font-size="11">Sub-microsecond PLL hopping hardware tracking hostile frequency-hopping transmitters across 20–6000 MHz.</text>
+
+    <text x="20" y="96" fill="#f8fafc" class="label" font-size="12">• Digital AESA Null-Steering Arrays:</text>
+    <text x="35" y="112" fill="#94a3b8" class="body" font-size="11">Dynamic phase and amplitude weights generating &gt;30 dB spatial attenuation notches directed at enemy jammers.</text>
+
+    <text x="20" y="132" fill="#f8fafc" class="label" font-size="12">• Optical ROADM &amp; EDFA: Reconfigurable optical add-drop multiplexers on coherent DWDM field trunks.</text>
+  </g>
+
+  <!-- Card 3.4: Aggregate Operational Power Index (Ac) -->
+  <g id="cardAcPowerIndex" transform="translate(1630, 790)">
+    <rect width="730" height="285" rx="10" fill="url(#cardDark)" stroke="#22c55e" stroke-width="1.5"/>
+    <path d="M 0 10 Q 0 0 10 0 L 720 0 Q 730 0 730 10 L 730 36 L 0 36 Z" fill="#0d2e1c"/>
+    <text x="20" y="24" fill="#4ade80" class="label" font-size="14">3.4 AGGREGATE OPERATIONAL POWER INDEX (Ac) &amp; THERMAL HAL</text>
+    <rect x="580" y="8" width="135" height="20" rx="4" fill="#15803d" opacity="0.4"/>
+    <text x="590" y="22" fill="#bbf7d0" class="mono" font-size="10">SWaP-C ALLOCATION</text>
+
+    <text x="20" y="55" fill="#f8fafc" class="label" font-size="12">• Tri-Fold Operational Metric: Compute TOPS + Watts + Thermal Cooling Envelope:</text>
+
+    <!-- 6 Verified Tiers -->
+    <g transform="translate(20, 65)">
+      <rect x="0" y="0" width="110" height="95" rx="4" fill="#07140e" stroke="#22c55e" stroke-width="1"/>
+      <text x="8" y="18" fill="#4ade80" class="mono" font-size="11" font-weight="700">Z: ZERO-RF</text>
+      <text x="8" y="34" fill="#94a3b8" class="body" font-size="9">RV1106 / FPGA</text>
+      <text x="8" y="50" fill="#38bdf8" class="mono" font-size="9">≤0.5 TOPS</text>
+      <text x="8" y="66" fill="#f59e0b" class="mono" font-size="9">&lt; 1W Power</text>
+      <text x="8" y="82" fill="#64748b" class="body" font-size="9">Wire Discard</text>
+
+      <rect x="116" y="0" width="110" height="95" rx="4" fill="#07140e" stroke="#22c55e" stroke-width="1"/>
+      <text x="124" y="18" fill="#4ade80" class="mono" font-size="11" font-weight="700">D: DETECT</text>
+      <text x="124" y="34" fill="#94a3b8" class="body" font-size="9">Hailo-8 Module</text>
+      <text x="124" y="50" fill="#38bdf8" class="mono" font-size="9">26 TOPS INT8</text>
+      <text x="124" y="66" fill="#f59e0b" class="mono" font-size="9">~2.5W Typical</text>
+      <text x="124" y="82" fill="#64748b" class="body" font-size="9">On-chip SRAM</text>
+
+      <rect x="232" y="0" width="110" height="95" rx="4" fill="#07140e" stroke="#22c55e" stroke-width="1"/>
+      <text x="240" y="18" fill="#4ade80" class="mono" font-size="11" font-weight="700">B: BARRAGE</text>
+      <text x="240" y="34" fill="#94a3b8" class="body" font-size="9">Hailo-10H / Orin</text>
+      <text x="240" y="50" fill="#38bdf8" class="mono" font-size="9">40 TOPS INT4</text>
+      <text x="240" y="66" fill="#f59e0b" class="mono" font-size="9">2.5–15W</text>
+      <text x="240" y="82" fill="#64748b" class="body" font-size="9">Edge GenAI</text>
+
+      <rect x="348" y="0" width="110" height="95" rx="4" fill="#07140e" stroke="#22c55e" stroke-width="1"/>
+      <text x="356" y="18" fill="#4ade80" class="mono" font-size="11" font-weight="700">S: SELECTIVE</text>
+      <text x="356" y="34" fill="#94a3b8" class="body" font-size="9">AGX Orin Ind.</text>
+      <text x="356" y="50" fill="#38bdf8" class="mono" font-size="9">248 TOPS</text>
+      <text x="356" y="66" fill="#f59e0b" class="mono" font-size="9">15–75W ECC</text>
+      <text x="356" y="82" fill="#64748b" class="body" font-size="9">-40°C to +85°C</text>
+
+      <rect x="464" y="0" width="110" height="95" rx="4" fill="#07140e" stroke="#22c55e" stroke-width="1"/>
+      <text x="472" y="18" fill="#4ade80" class="mono" font-size="11" font-weight="700">F: SPOOF</text>
+      <text x="472" y="34" fill="#94a3b8" class="body" font-size="9">VPX3-4936 SOSA</text>
+      <text x="472" y="50" fill="#38bdf8" class="mono" font-size="9">300–1000 TOPS</text>
+      <text x="472" y="66" fill="#f59e0b" class="mono" font-size="9">150–500W</text>
+      <text x="472" y="82" fill="#64748b" class="body" font-size="9">RTX 5000 Ada</text>
+
+      <rect x="580" y="0" width="110" height="95" rx="4" fill="#07140e" stroke="#22c55e" stroke-width="1"/>
+      <text x="588" y="18" fill="#4ade80" class="mono" font-size="11" font-weight="700">I: INTRUSION</text>
+      <text x="588" y="34" fill="#94a3b8" class="body" font-size="9">QKD Core Node</text>
+      <text x="588" y="50" fill="#38bdf8" class="mono" font-size="9">&gt;1000 TOPS</text>
+      <text x="588" y="66" fill="#f59e0b" class="mono" font-size="9">&gt; 1 kW Cluster</text>
+      <text x="588" y="82" fill="#64748b" class="body" font-size="9">Multi-Core Fiber</text>
+    </g>
+
+    <text x="20" y="185" fill="#f8fafc" class="label" font-size="13">• IPowerEnergy::C2PowerBudgetManager HAL Contract:</text>
+    <text x="35" y="205" fill="#94a3b8" class="body" font-size="12">Dynamically arbitrates bus power between vehicle mobility motors and C2 compute/RF transmission.</text>
+
+    <text x="20" y="235" fill="#f8fafc" class="label" font-size="13">• Active Thermal Dissipation Governor:</text>
+    <text x="35" y="255" fill="#94a3b8" class="body" font-size="12">Monitors chassis thermal margin (IC2PayloadHost::GetChassisThermalMarginCelsius) and applies clock throttle under extreme heat.</text>
+  </g>
+
+  <!-- ========================================================================= -->
+  <!-- DEDICATED PHYSICAL SIDECAR: EAL (WORLD MODEL) -->
+  <!-- ========================================================================= -->
+  <g id="ealPhysicalSidecar" transform="translate(40, 1100)">
+    <rect width="2320" height="240" rx="12" fill="url(#cardEAL)" stroke="#f59e0b" stroke-width="2"/>
+    <path d="M 0 12 Q 0 0 12 0 L 2308 0 Q 2320 0 2320 12 L 2320 40 L 0 40 Z" fill="#451a03"/>
+    
+    <text x="25" y="27" fill="#fbbf24" class="title" font-size="16" letter-spacing="1">DEDICATED PHYSICAL SIDECAR (STRICT SEPARATION: PURE PHYSICS, ZERO CYBER LOGIC)</text>
+    <rect x="1980" y="10" width="315" height="22" rx="4" fill="#b45309" opacity="0.4"/>
+    <text x="1995" y="25" fill="#fef3c7" class="mono" font-size="11">EAL: CYBER-PHYSICAL WORLD MODEL (HLD-0)</text>
+
+    <g transform="translate(25, 55)">
+      <!-- Box 1: METOC -->
+      <rect x="0" y="0" width="540" height="160" rx="8" fill="#1c0f04" stroke="#d97706" stroke-width="1"/>
+      <text x="15" y="25" fill="#fbbf24" class="label" font-size="13">1. METOC &amp; Atmospheric Dynamics (JP 3-59)</text>
+      <text x="15" y="48" fill="#94a3b8" class="body" font-size="11">• Real-time wind shear, barometric density, precipitation, icing</text>
+      <text x="15" y="68" fill="#94a3b8" class="body" font-size="11">• Atmospheric optical turbulence coefficient (Cn2) for FSO lasers</text>
+      <text x="15" y="88" fill="#94a3b8" class="body" font-size="11">• Solar radio flux &amp; ionospheric scintillation for GPS/LEO NTN</text>
+      <text x="15" y="115" fill="#f59e0b" class="mono" font-size="11">Pre-Flight Gate: Cancels FSO link if Cn2 &gt; threshold; shifts to fiber.</text>
+
+      <!-- Box 2: Terramechanics -->
+      <rect x="570" y="0" width="540" height="160" rx="8" fill="#1c0f04" stroke="#d97706" stroke-width="1"/>
+      <text x="15" y="25" fill="#fbbf24" class="label" font-size="13">2. Terramechanics &amp; Soil Mechanics (Bekker-Wong)</text>
+      <text x="15" y="48" fill="#94a3b8" class="body" font-size="11">• Ground pressure (kg/cm2) pre-flight gating for mud rasputitsa</text>
+      <text x="15" y="68" fill="#94a3b8" class="body" font-size="11">• Soil shear strength &amp; trench gap spanning for UGV C2 nodes</text>
+      <text x="15" y="88" fill="#94a3b8" class="body" font-size="11">• Prevents mobile C2 command post immobilization in kill-zones</text>
+      <text x="15" y="115" fill="#f59e0b" class="mono" font-size="11">Kinematic Gate: Blocks overland routing if slip ratio s &gt; 0.40.</text>
+
+      <!-- Box 3: Hydrodynamics -->
+      <rect x="1140" y="0" width="540" height="160" rx="8" fill="#1c0f04" stroke="#d97706" stroke-width="1"/>
+      <text x="15" y="25" fill="#fbbf24" class="label" font-size="13">3. Hydrodynamics &amp; Acoustic Bathymetry</text>
+      <text x="15" y="48" fill="#94a3b8" class="body" font-size="11">• Wave slamming vertical accelerations (15G limits at Sea State 6)</text>
+      <text x="15" y="68" fill="#94a3b8" class="body" font-size="11">• Sound Velocity Profile (SVP) layering &amp; acoustic shadow zones</text>
+      <text x="15" y="88" fill="#94a3b8" class="body" font-size="11">• Decouples subsea optical gateway buoys during storm chop</text>
+      <text x="15" y="115" fill="#f59e0b" class="mono" font-size="11">Hydro Gate: Forces subsea node dive if wave impact exceeds Gz max.</text>
+
+      <!-- Box 4: The Core Barrier Principle -->
+      <rect x="1710" y="0" width="560" height="160" rx="8" fill="#2d1502" stroke="#f59e0b" stroke-width="1.5"/>
+      <text x="15" y="25" fill="#fbbf24" class="label" font-size="13">THE CORE BARRIER PRINCIPLE (EAL ≠ CYBER):</text>
+      <text x="15" y="50" fill="#fef3c7" class="body" font-size="12">"Doctrine without Physics = 100% Fleet Loss."</text>
+      <text x="15" y="75" fill="#cbd5e1" class="body" font-size="11">EAL is the deterministic physical referee. It does not inspect packets, verify HMACs, or synthesize jamming waveforms.</text>
+      <text x="15" y="105" fill="#cbd5e1" class="body" font-size="11">It verifies whether physical transport laws permit robotic movement and antenna line-of-sight across real-world terrain.</text>
+      <text x="15" y="135" fill="#4ade80" class="mono" font-size="11">STATUS: STRICT SEPARATION ENFORCED BY HAL CONTRACTS</text>
+    </g>
+  </g>
+
+  <!-- ========================================================================= -->
+  <!-- BOTTOM BAR: THE FOUR INVARIANT LAWS OF UWE IN C4 -->
+  <!-- ========================================================================= -->
+  <g id="bottomLawsBar" transform="translate(40, 1365)">
+    <rect width="2320" height="290" rx="12" fill="#040814" stroke="#1e293b" stroke-width="2"/>
+    <path d="M 0 12 Q 0 0 12 0 L 2308 0 Q 2320 0 2320 12 L 2320 38 L 0 38 Z" fill="#081026"/>
+    
+    <text x="25" y="26" fill="#38bdf8" class="title" font-size="15" letter-spacing="1">THE FOUR INVARIANT LAWS OF THE UNMANNED WARFARE ENGINE (UWE) IN C4 ARCHITECTURE</text>
+    <text x="1950" y="26" fill="#64748b" class="mono" font-size="11">CYBER-PHYSICAL PRINCIPLES FOR HIGH-ATTRITION AUTONOMY</text>
+
+    <g transform="translate(25, 55)">
+      <!-- Law I -->
+      <rect x="0" y="0" width="550" height="210" rx="8" fill="#070e1e" stroke="#00e5ff" stroke-width="1"/>
+      <text x="20" y="30" fill="#00e5ff" class="mono" font-size="13" font-weight="700">LAW I: KINEMATIC PRIMACY</text>
+      <text x="20" y="55" fill="#e2e8f0" class="body" font-size="12">"Contact physics dictates software feasibility, never the reverse."</text>
+      <text x="20" y="85" fill="#94a3b8" class="body" font-size="11">• C2 routing nodes cannot violate terramechanics or wave limits.</text>
+      <text x="20" y="105" fill="#94a3b8" class="body" font-size="11">• Optical fiber payout must adhere to bend radii and spool friction.</text>
+      <text x="20" y="125" fill="#94a3b8" class="body" font-size="11">• Radio RF propagation models must ingest real-time METOC ducting.</text>
+      <text x="20" y="155" fill="#38bdf8" class="mono" font-size="11">C4 Implementation: EAL 4D Tensor Gating before mission commitment.</text>
+
+      <!-- Law II -->
+      <rect x="575" y="0" width="550" height="210" rx="8" fill="#070e1e" stroke="#38bdf8" stroke-width="1"/>
+      <text x="20" y="30" fill="#38bdf8" class="mono" font-size="13" font-weight="700">LAW II: HIERARCHICAL CONTAINERIZATION</text>
+      <text x="20" y="55" fill="#e2e8f0" class="body" font-size="12">"Scales friction from C0 man-pack up to C4 underground bunkers."</text>
+      <text x="20" y="85" fill="#94a3b8" class="body" font-size="11">• Container class (Cx) defines SWaP-C boundaries, not tactical rank.</text>
+      <text x="20" y="105" fill="#94a3b8" class="body" font-size="11">• Senior nodes (C3/C4) aggregate junior nodes (C0/C1) for heavy EW.</text>
+      <text x="20" y="125" fill="#94a3b8" class="body" font-size="11">• Junior nodes survive via sacrificial distribution and optical tethers.</text>
+      <text x="20" y="155" fill="#38bdf8" class="mono" font-size="11">C4 Implementation: Octet 1 [CxRy] in 6-character taxonomic matrix.</text>
+
+      <!-- Law III -->
+      <rect x="1150" y="0" width="550" height="210" rx="8" fill="#070e1e" stroke="#22c55e" stroke-width="1"/>
+      <text x="20" y="30" fill="#22c55e" class="mono" font-size="13" font-weight="700">LAW III: HARDWARE ABSTRACTION &amp; DECOUPLED LETHALITY</text>
+      <text x="20" y="55" fill="#e2e8f0" class="body" font-size="12">"The chassis is an invariant carrier; C2 and lethality are payloads."</text>
+      <text x="20" y="85" fill="#94a3b8" class="body" font-size="11">• Any UxS platform across 6 domains can host an active C2 node.</text>
+      <text x="20" y="105" fill="#94a3b8" class="body" font-size="11">• Governed by standardized HAL drivers (IC2PayloadHost, IMultiBearer).</text>
+      <text x="20" y="125" fill="#94a3b8" class="body" font-size="11">• OWM loitering munitions receive terminal guidance via C2 router.</text>
+      <text x="20" y="155" fill="#4ade80" class="mono" font-size="11">C4 Implementation: Dual-Token Architecture ([UxS Token] + [C2 Token]).</text>
+
+      <!-- Law IV -->
+      <rect x="1725" y="0" width="550" height="210" rx="8" fill="#070e1e" stroke="#d946ef" stroke-width="1"/>
+      <text x="20" y="30" fill="#d946ef" class="mono" font-size="13" font-weight="700">LAW IV: COGNITIVE SYNCHRONIZATION</text>
+      <text x="20" y="55" fill="#e2e8f0" class="body" font-size="12">"Dual-read tokens: human commander + tactical AI edge processor."</text>
+      <text x="20" y="85" fill="#94a3b8" class="body" font-size="11">• Unified 6-character token: C2: [CxRy] - [TcRc] - [EwAc].</text>
+      <text x="20" y="105" fill="#94a3b8" class="body" font-size="11">• Cuts commander cognitive burden and edge GPU parsing to microseconds.</text>
+      <text x="20" y="125" fill="#94a3b8" class="body" font-size="11">• Enables instantaneous Kill-Web routing under saturated EW jamming.</text>
+      <text x="20" y="155" fill="#f0abfc" class="mono" font-size="11">C4 Implementation: Canonical Token Standard &amp; Moore-Plumley Law.</text>
+    </g>
+  </g>
+
+  <!-- ========================================================================= -->
+  <!-- TACTICAL CONNECTING BUS LINES & DATA HIGHWAYS -->
+  <!-- ========================================================================= -->
+  <!-- Col 1 to Col 2: Strategic Orders & TargetVector Highway -->
+  <path d="M 770,350 L 785,350 L 785,335 L 800,335" fill="none" stroke="#00e5ff" stroke-width="2.5" marker-end="url(#arrowCyan)"/>
+  <path d="M 770,650 L 785,650 L 785,360 L 800,360" fill="none" stroke="#00e5ff" stroke-width="2.5" marker-end="url(#arrowCyan)"/>
+  <rect x="760" y="470" width="40" height="60" rx="4" fill="#061224" stroke="#00e5ff" stroke-width="1"/>
+  <text x="767" y="495" fill="#38bdf8" class="mono" font-size="9" transform="rotate(90, 775, 495)">TARGET_VEC</text>
+
+  <!-- Col 2 to Col 3: HAL Driver Execution Bus -->
+  <path d="M 1600,335 L 1615,335 L 1615,330 L 1630,330" fill="none" stroke="#d946ef" stroke-width="2.5" marker-end="url(#arrowPurple)"/>
+  <path d="M 1600,575 L 1615,575 L 1615,535 L 1630,535" fill="none" stroke="#38bdf8" stroke-width="2.5" marker-end="url(#arrowCyan)"/>
+  <path d="M 1600,800 L 1615,800 L 1615,700 L 1630,700" fill="none" stroke="#ef4444" stroke-width="2.5" marker-end="url(#arrowAmber)"/>
+  <path d="M 1600,995 L 1615,995 L 1615,930 L 1630,930" fill="none" stroke="#22c55e" stroke-width="2.5" marker-end="url(#arrowGreen)"/>
+
+  <!-- EAL to C2: Physical Kinematic Barrier Feed -->
+  <path d="M 1200,1100 L 1200,455" fill="none" stroke="#f59e0b" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#arrowAmber)"/>
+  <rect x="1145" y="860" width="110" height="24" rx="4" fill="#241505" stroke="#f59e0b" stroke-width="1"/>
+  <text x="1152" y="876" fill="#fbbf24" class="mono" font-size="10">KINEMATIC_GATE</text>
+
+</svg>
