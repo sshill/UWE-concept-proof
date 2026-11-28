@@ -45,7 +45,7 @@ function seal_local() {
     fi
 
     echo "⚙️ Стейджинг змінених файлів..."
-git add docs/ build_uwe_site.py push_to_github.sh test_build_uwe_site.py Expertise/ .gitignore AGENTS.md
+git add docs/ build_uwe_site.py cases_extended_data.py push_to_github.sh test_build_uwe_site.py Expertise/ .gitignore AGENTS.md
 
     echo "💾 Фіксація коміту: '${commit_msg} [verified: antigravity]'..."
     git commit -m "${commit_msg} [verified: antigravity]"

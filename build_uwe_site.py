@@ -6,6 +6,7 @@ import html as html_mod
 import re
 import json
 import shutil
+import cases_extended_data
 from pathlib import Path
 
 sys.dont_write_bytecode = True
@@ -13,11 +14,13 @@ sys.dont_write_bytecode = True
 WORKSPACE = Path(__file__).resolve().parent
 DOCS = WORKSPACE / "docs"
 BASE_URL = "https://sshill.github.io/UWE-concept-proof"
-C2_ARTICLE_PATH = "c2/joint-unmanned-operation.html"
-C4_ARTICLE_PATH = "c2/c4-military-communications-generational-crossroads.html"
+C4_HUB_PATH = "c4/index.html"
+C4_ARTICLE_PATH = "c4/c4-military-communications-generational-crossroads.html"
+C4_JOINT_OP_PATH = "c4/joint-unmanned-operation.html"
+C4_OFFICER_PATH = "c4/officer.html"
 
-# 32 Empirical Platform Benchmarks Metadata & Deep Cyber-Physical Content
-CASES_DATA = [
+# 110 Empirical Platform Benchmarks Metadata & Deep Cyber-Physical Content
+CASES_DATA_CORE = [
     {
         "id": "01",
         "slug": "01-honda-evtol",
@@ -855,13 +858,13 @@ CASES_DATA = [
         "lesson": "Establishes Orbital Regime in UWE: space vehicles (UOV) operate strictly under orbital mechanics laws (Kepler, Clohessy-Wiltshire) where altitude and inclination dictate energy, not aerodynamic endurance.",
         "related": ["10-orbital-guardian", "04-waverider-corvus", "16-rq81-diana"]
     },
-    {
+{
         "id": "32",
-        "slug": "32-izzy-fried-c2",
-        "domain": "C2",
-        "name": "Izzy Fried & Fox2Sierra Joint Multi-Domain C2",
-        "token": "C2: MB-HR-GW",
-        "token_full": "C2: Multi-Domain Orchestration • C4 Operational Cloud & Tactical Edge • Distributed Cloud Compute & Battery Pack • Joint Operation Mission Commander & Target Handoff • Human-Machine Swarm Shield • Resilient Wideband MESH / Starlink / COFDM Gateway",
+        "slug": "32-izzy-fried-c4",
+        "domain": "C4",
+        "name": "Izzy Fried & Fox2Sierra Joint Multi-Domain C4 Orchestration",
+        "token": "C4: 24-MO-SB",
+        "token_full": "C4: Multi-Domain Orchestration • Mobile C2 Footprint (Rank 4) • Multi-Tier Resilient MESH • Joint Operation Mission Commander & Target Handoff • Selective Smart EW • Mini Heavy-Duty AI Cluster",
         "hal": "IMultiDomainSwarmOrchestration",
         "hal_def": "Operational command-and-control clouds require IMultiDomainSwarmOrchestration and IAlgorithmicTargetHandoff to synchronize heterogeneous robotic platforms (UAV air cover + UGV ground screen + USV naval picket) while enforcing human-in-the-loop lethal weapon fire authorization.",
         "vendor": "Fox2Sierra & Tactical Edge Command",
@@ -1481,7 +1484,9 @@ CASES_DATA = [
     }
 ]
 
-VENDORS_DATA = [
+CASES_DATA = CASES_DATA_CORE + cases_extended_data.CASES_EXTENDED_DATA
+
+VENDORS_DATA_CORE = [
     {"slug": "anduril", "name": "Anduril Industries", "origin": "USA", "type": "OEM", "platforms": ["Anduril Fury (CCA)", "Ghost Shark XL-AUV", "ALTIUS Series"], "focus": "Autonomous defense-tech, Lattice OS, Collaborative Combat Aircraft, attritable robotic mass."},
     {"slug": "boeing", "name": "Boeing Defense, Space & Security", "origin": "USA / Australia", "type": "OEM", "platforms": ["MQ-25 Stingray CBARS", "MQ-28 Ghost Bat"], "focus": "Carrier-based unmanned aviation, aerial refueling infrastructure, modular CCA airframes."},
     {"slug": "lockheed-martin", "name": "Lockheed Martin (Skunk Works)", "origin": "USA", "type": "OEM", "platforms": ["Lamprey MMAUV", "U-2 / RQ-170 Heritage"], "focus": "Parasitic subsea autonomous systems, advanced stealth aerostructures, low-observable naval technologies."},
@@ -1536,6 +1541,8 @@ VENDORS_DATA = [
     {"slug": "bair-miltech", "name": "BAIR MilTech Architecture", "origin": "International", "type": "Research Source", "platforms": ["BAIR ARKHAN Autonomous Defense System"], "focus": "Heterogeneous carrier-parasite defense symbiosis, autonomous docking/charging stations, multi-domain edge AI fusion."}
 ]
 
+VENDORS_DATA = VENDORS_DATA_CORE + cases_extended_data.VENDORS_EXTENDED_DATA
+
 DOMAINS_DATA = [
     {
         "code": "UAV",
@@ -1543,13 +1550,21 @@ DOMAINS_DATA = [
         "medium": "Atmospheric Airspace (0 to 30 km)",
         "governing_laws": "Aerodynamic Lift-to-Drag (L/D), Mach number shock detachment, boundary-layer aerothermodynamics, wing loading.",
         "legacy_trap": "STANAG 4670 & DoD MTOW/HALE/MALE classifications rely on arbitrary weight and altitude boxes, ignoring kinetic threat omission limits and FPV interceptor speeds.",
-        "cases": [
+"cases": [
             "01-honda-evtol", "03-stealth-ucav", "04-waverider-corvus", "05-sickle-wing",
             "12-mq25-stingray", "13-fury-ghostbat", "16-rq81-diana", "18-vantage-tacitframe",
             "19-petrel-aero-sky", "20-tusas-aksungur", "23-lpp-jwi4000", "25-stat-caylus-b2lt",
             "26-kashmir-sentinel", "35-hopaero-rook", "38-preneu-tactical", "39-airbus-flexrotor",
             "41-chaklun-uav", "42-intelligent-energy-soar", "48-sentinel-corebreak",
-            "49-xq45-fibertailor", "51-canister-arrow", "53-nebesa-spaceplane", "54-skyx-flyingfish"
+            "49-xq45-fibertailor", "51-canister-arrow", "53-nebesa-spaceplane", "54-skyx-flyingfish",
+            "60-airbus-eurodrone", "61-bae-taranis", "63-ga-mq9b-skyguardian", "64-elbit-hermes900",
+            "66-lm-rq170-sentinel", "67-iai-heron-tp", "68-l3harris-fvr90", "69-ng-mq4c-triton",
+            "70-raytheon-coyote", "72-bell-v247-vigilant", "76-av-puma3-ae", "80-baykar-kizilelma",
+            "81-shieldai-xbat", "82-thor-rotor-wing", "84-orb-nomad-boxwing", "86-ga-fq42-vengeance",
+            "87-quantum-systems-reliant", "88-airbus-bird-of-prey", "89-bell-hsvtol-sprint",
+            "91-xdown-stud", "99-skyways-v3-cargo", "100-ga-mq9a-reaper", "101-ng-rq4-global-hawk",
+            "102-baykar-tb2", "103-baykar-akinci", "104-tai-anka", "105-ch5-wingloong2",
+            "109-rannon-40mm-cuas", "110-stark-virtus-helsing-hx2", "111-kai-aap150"
         ]
     },
     {
@@ -1560,7 +1575,11 @@ DOMAINS_DATA = [
         "legacy_trap": "Conflating combat rotorcraft with hobbyist slang ('FPV'). FPV is a pilot screen mode, not a cyber-physical combat aircraft category.",
         "cases": [
             "09-capstone-coaxial", "15-tekever-ar6", "21-tactical-ucv-spectrum",
-            "36-avidrone-tandem", "43-avilus-grille", "44-ziyan-greywhale-g1", "50-vyriy-slavic"
+            "33-neuronautics-toroidal", "36-avidrone-tandem", "43-avilus-grille", "44-ziyan-greywhale-g1",
+            "50-vyriy-slavic", "59-aero-sentinel-g2", "65-honeywell-thawk", "71-saab-skeldar-v200",
+            "73-teledyne-black-hornet4", "74-echoblue-heavy-octocopter", "75-bonv-airorca",
+            "78-firestorm250-multirotor", "83-fusionflight-jetquad", "98-darkhive-obelisk",
+            "106-shenzhen-uav3-folding"
         ]
     },
     {
@@ -1572,7 +1591,8 @@ DOMAINS_DATA = [
         "cases": [
             "02-slimak-ugv", "08-unex-artillery", "14-knds-centurio", "17-frodo-ugv",
             "22-stratonex-varan", "24-lurtz-kill-zone", "27-rusi-rasputitsa",
-            "45-tencore-mat1lda", "46-nodrics-mat1lda", "52-rovertech-zmiy", "55-bair-arkhan"
+            "45-tencore-mat1lda", "46-nodrics-mat1lda", "52-rovertech-zmiy", "55-bair-arkhan",
+            "62-gdls-mutt", "85-spider-excavator", "92-howe-scorpion-rs2", "97-single-wheel-gyro-ugv"
         ]
     },
     {
@@ -1582,7 +1602,8 @@ DOMAINS_DATA = [
         "governing_laws": "Hydrostatic pressure gradient (1 atm / 10m), acoustic transmission loss, acoustic cavitation, boundary-layer drag, parasitic energy harvesting.",
         "legacy_trap": "Classifying submersibles by geometric hull form factors (torpedo vs box) rather than physical Depth Horizons (D0 to D5) and acoustic signatures.",
         "cases": [
-            "07-ghostshark-auv", "11-lockheed-lamprey", "29-fitburg-sentinel", "47-navalgroup-ucuv"
+            "07-ghostshark-auv", "11-lockheed-lamprey", "29-fitburg-sentinel", "47-navalgroup-ucuv",
+            "79-nato-undersea-cui", "93-gd-knifefish-smcm"
         ]
     },
     {
@@ -1593,7 +1614,8 @@ DOMAINS_DATA = [
         "legacy_trap": "Using fragile recreational planing speedboats for open-ocean missions; high vertical g-shocks (>6g) destroy gimbal sensors and break hulls in Sea State 4+.",
         "cases": [
             "06-exail-usv", "28-south-china-reef", "30-philippine-carrier",
-            "34-regent-seaglider", "37-oshen-cstar"
+            "34-regent-seaglider", "37-oshen-cstar",
+            "94-splash-typhoon-usv", "107-aquadrone-cargo-whale", "108-saildrone-surveyor-sd3001"
         ]
     },
     {
@@ -1610,7 +1632,7 @@ DOMAINS_DATA = [
         }
     }
 ]
-CASE_CATEGORIES = [domain["code"] for domain in DOMAINS_DATA] + ["C2"]
+CASE_CATEGORIES = [domain["code"] for domain in DOMAINS_DATA] + ["C4"]
 
 VALIDATION_DATA = {
     "summary": {
@@ -1754,7 +1776,8 @@ VALIDATION_DATA = {
 def write_file(rel_path, content):
     dest = DOCS / rel_path
     dest.parent.mkdir(parents=True, exist_ok=True)
-    dest.write_text(content.strip() + "\n", encoding="utf-8")
+    clean_lines = [line.rstrip() for line in content.strip().splitlines()]
+    dest.write_text("\n".join(clean_lines) + "\n", encoding="utf-8")
     print(f"  [PAGE WRITTEN] docs/{rel_path}")
 
 def copy_asset_binary(src_name, rel_dest):
@@ -2257,7 +2280,7 @@ def render_header(active_nav="home", depth=0):
     <a href="{rel}index.html" class="{'active' if active_nav=='home' else ''}">Hub</a>
     <a href="{rel}domains/index.html" class="{'active' if active_nav=='domains' else ''}">Taxonomy & Domains</a>
     <a href="{rel}cases/index.html" class="{'active' if active_nav=='cases' else ''}">{len(CASES_DATA)} Benchmarks</a>
-    <a href="{rel}c2/index.html" class="{'active' if active_nav=='c2' else ''}">C2 &amp; Articles</a>
+<a href="{rel}c4/index.html" class="{'active' if active_nav=='c4' else ''}">C4 Architecture &amp; Articles</a>
     <a href="{rel}vendors/index.html" class="{'active' if active_nav=='vendors' else ''}">Vendors & OEMs</a>
 <a href="{rel}hal/index.html" class="{'active' if active_nav=='hal' else ''}">HAL Registry</a>
     <a href="{rel}consulting.html" class="{'active active-cta' if active_nav=='consulting' else 'active-cta'}">Advisory &amp; Consulting</a>
@@ -2294,7 +2317,7 @@ def render_spectrum_bar():
         "UUV": "#58a6ff",
         "USV": "#38bdf8",
         "UOV": "#ff7b72",
-        "C2": "#ec4899",
+"C4": "#ec4899",
     }
     domain_names = {
         "UAV": "Air",
@@ -2303,7 +2326,7 @@ def render_spectrum_bar():
         "UUV": "Subsea",
         "USV": "Surface",
         "UOV": "Orbital",
-        "C2": "C2/Cloud",
+        "C4": "C4 Command",
     }
     total = len(CASES_DATA)
     if total == 0:
@@ -2354,7 +2377,7 @@ def render_filter_pills():
         "UUV": "Subsea",
         "USV": "Surface",
         "UOV": "Orbital",
-        "C2": "C2/Cloud",
+"C4": "C4 Command",
     }
     d_pills = [f'<span class="filter-pill domain-pill active" data-domain-filter="ALL">All Categories ({total})</span>']
     for code in CASE_CATEGORIES:
@@ -2371,7 +2394,7 @@ def render_filter_pills():
     return "".join(d_pills), "".join(v_pills)
 
 def classification_path(code):
-    return "c2/index.html" if code == "C2" else f"domains/{code.lower()}.html"
+    return "c4/index.html" if code == "C4" else f"domains/{code.lower()}.html"
 
 
 def render_case_card(case, depth=0):
@@ -2575,16 +2598,16 @@ def build_index():
     <section class="reddit-card" style="border:1px solid #1f6feb; background:linear-gradient(135deg, rgba(31, 111, 235, 0.12) 0%, rgba(22, 27, 34, 0.95) 100%); margin-bottom:2rem; padding:1.5rem;">
       <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.5rem; margin-bottom:0.75rem;">
         <span class="badge" style="background:#1f6feb; color:#fff; font-size:0.8rem; font-weight:700;">🌟 NEW DOCTRINAL MILESTONE</span>
-        <span style="font-size:0.85rem; color:#8b949e;">Multi-Domain C2 Architecture • Kyiv Wartime Baseline</span>
+<span style="font-size:0.85rem; color:#8b949e;">Multi-Domain C4 Architecture • Kyiv Wartime Baseline</span>
       </div>
       <h2 style="margin:0 0 0.5rem 0; font-size:1.4rem; color:#fff;">
-        <a href="c2/officer.html" style="color:#58a6ff; text-decoration:none;">The Cyber-Physical Officer: Human-Machine Symbiosis in UWE</a>
+        <a href="c4/officer.html" style="color:#58a6ff; text-decoration:none;">The Cyber-Physical Officer: Human-Machine Symbiosis in UWE</a>
       </h2>
       <p style="margin:0 0 1rem 0; color:#c9d1d9; font-size:0.95rem; line-height:1.6;">
         Beyond "twitch-reflexes": The <strong>Moore-Plumley paradigm</strong>, <strong>APM (300–400)</strong> motor control vs. <strong>CPM (2–3)</strong> sovereign lethal will, the <strong>STDFUA</strong> real-time biometric fail-safe, and the <em>"I Shoot As I Think"</em> zero translation latency doctrine.
       </p>
 <div style="display:flex; gap:0.75rem; flex-wrap:wrap; align-items:center;">
-        <a href="c2/officer.html" class="badge badge-uav" style="font-size:0.88rem; padding:0.45rem 0.9rem; text-decoration:none;">Read C2 Symbiosis Whitepaper →</a>
+        <a href="c4/officer.html" class="badge badge-uav" style="font-size:0.88rem; padding:0.45rem 0.9rem; text-decoration:none;">Read C4 Officer Symbiosis Whitepaper →</a>
         <a href="https://www.linkedin.com/pulse/cyber-physical-officer-human-machine-symbiosis-engine-khylevych-pkjff" target="_blank" rel="noopener" style="color:#8b949e; font-size:0.85rem; text-decoration:none;">View Official Pulse Article ↗</a>
       </div>
     </section>
@@ -2687,10 +2710,10 @@ def build_case_pages():
         cons_li = "".join(f"<li>{c}</li>" for c in case["vulnerabilities"])
         related_links = "".join(f'<p style="margin:0.25rem 0;"><a href="{r}.html" class="badge badge-hal">Case #{r[:2]} Study →</a></p>' for r in case.get("related", []))
         c2_notice = ""
-        if case["domain"] == "C2":
+        if case["domain"] == "C4":
             c2_notice = f"""<div class="lesson-box">
         This benchmark concerns cross-domain orchestration, not a seventh physical domain.
-        <a href="../{C2_ARTICLE_PATH}">Read the Joint Cross-Domain Unmanned Operation article →</a>
+        <a href="../{C4_JOINT_OP_PATH}">Read the Joint Cross-Domain Unmanned Operation article →</a>
       </div>"""
 
         jsonld = {
@@ -2961,13 +2984,13 @@ def render_domain_taxonomy_section(code):
     </section>
     """
 
-    # 7. Cross-Domain C2 Officer Integration
+# 7. Cross-Domain C4 Officer Integration
     c2_section = f"""
     <section class="reddit-card" style="border-left:4px solid var(--accent); background:rgba(31, 111, 235, 0.05);">
-      <h3 style="color:#58a6ff; margin-top:0;">7. C2 Officer Symbiosis & Autonomous Kill Web Integration</h3>
+      <h3 style="color:#58a6ff; margin-top:0;">7. C4 Officer Symbiosis & Autonomous Kill Web Integration</h3>
       <p style="font-size:0.92rem; line-height:1.6; color:#e6edf3; margin-bottom:0.75rem;">
         How <strong>{code}</strong> autonomous fleets integrate into the human-machine command loop under the 
-        <a href="../c2/officer.html" style="color:#58a6ff; font-weight:600;">Moore-Plumley Doctrine</a>:
+        <a href="../c4/officer.html" style="color:#58a6ff; font-weight:600;">Moore-Plumley Doctrine</a>:
       </p>
       <div style="display:flex; gap:0.5rem; flex-wrap:wrap; align-items:center; margin-bottom:0.75rem;">
         <span class="badge" style="background:#161b22; border:1px solid var(--border); color:#d2a8ff;">ED25519 CPM Fire Release</span>
@@ -2976,7 +2999,7 @@ def render_domain_taxonomy_section(code):
       </div>
       <p style="font-size:0.88rem; color:var(--text-muted); line-height:1.5; margin:0;">
         Kinematic optimization and inter-platform target handoffs are managed by the engine at machine speed, while lethal authorization remains strictly anchored to the sovereign human commander under the <em>"I Shoot As I Think"</em> zero translation latency doctrine.
-        <a href="../c2/officer.html" style="color:#58a6ff; margin-left:0.5rem; font-weight:600;">Explore C2 Officer Doctrine →</a>
+        <a href="../c4/officer.html" style="color:#58a6ff; margin-left:0.5rem; font-weight:600;">Explore C4 Officer Doctrine →</a>
       </p>
     </section>
     """
@@ -3219,7 +3242,7 @@ def build_domains():
     {domains_cards}
     <div class="lesson-box">
       <strong>Cross-domain orchestration is a separate layer, not a seventh physical domain.</strong>
-      <a href="../c2/index.html">Explore C2 articles and Case #32 →</a>
+      <a href="../c4/index.html">Explore C4 articles and Case #32 →</a>
     </div>
   </div>
   {render_footer()}
@@ -3683,7 +3706,7 @@ def build_c2_officer():
             "name": "Unmanned Warfare Engine Initiative"
         },
         "datePublished": "2026-10-24",
-        "mainEntityOfPage": f"{BASE_URL}/c2/officer.html"
+"mainEntityOfPage": f"{BASE_URL}/c4/officer.html"
     }
 
     html = f"""<!doctype html>
@@ -3693,17 +3716,17 @@ def build_c2_officer():
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>The Cyber-Physical Officer: Human-Machine Symbiosis | UWE Standard</title>
   <meta name="description" content="Autonomous warfare command doctrine: The Moore-Plumley paradigm, APM (300-400) vs CPM (2-3) discrimination, STDFUA biometric fail-safe, and 'I Shoot As I Think' zero translation latency. Authored by Serhii Khylevych.">
-  <link rel="canonical" href="{BASE_URL}/c2/officer.html">
+  <link rel="canonical" href="{BASE_URL}/c4/officer.html">
   <link rel="stylesheet" href="../assets/css/style.css">
   <script type="application/ld+json">
   {json.dumps(jsonld, indent=2, ensure_ascii=False)}
   </script>
 </head>
 <body>
-  {render_header("c2", depth=1)}
+  {render_header("c4", depth=1)}
   <div class="container">
     <div style="margin-bottom:1rem; font-size:0.85rem; color:var(--text-muted);">
-      <a href="../index.html">Hub</a> &gt; <span style="color:#fff;">C2 Officer Symbiosis</span>
+      <a href="../index.html">Hub</a> &gt; <a href="index.html">C4 Command Architecture</a> &gt; <span style="color:#fff;">The Cyber-Physical Officer</span>
     </div>
 
     <!-- Hero Card -->
@@ -4262,7 +4285,7 @@ def build_c2_officer():
   {render_footer()}
 </body>
 </html>"""
-    write_file("c2/officer.html", html)
+    write_file(C4_OFFICER_PATH, html)
 
 def build_c4_articles():
     # 1. Build C4 Title Article (KB-UWE-C4-001)
@@ -4753,42 +4776,42 @@ def build_c4_articles():
 </html>"""
     write_file(C4_ARTICLE_PATH, html_c4)
 
-    # 2. Build Case #32 Article (Joint Cross-Domain Unmanned Operation)
-    case = next(c for c in CASES_DATA if c["slug"] == "32-izzy-fried-c2")
-    title_c2 = "Joint Cross-Domain Unmanned Operation"
-    jsonld_c2 = {
+# 2. Build Case #32 Article (Joint Cross-Domain Unmanned Operation)
+    case = next(c for c in CASES_DATA if c["slug"] == "32-izzy-fried-c4")
+    title_c4 = "Joint Cross-Domain Unmanned Operation"
+    jsonld_c4 = {
         "@context": "https://schema.org",
         "@type": "TechArticle",
-        "headline": title_c2,
+        "headline": title_c4,
         "author": {"@type": "Person", "name": "Serhii Khylevych"},
         "datePublished": "2026-11-07",
         "citation": "https://lnkd.in/p/d9qXKrmm",
-        "mainEntityOfPage": f"{BASE_URL}/{C2_ARTICLE_PATH}",
+        "mainEntityOfPage": f"{BASE_URL}/{C4_JOINT_OP_PATH}",
     }
-    article_c2 = f"""<!doctype html>
+    article_c4 = f"""<!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>{html_mod.escape(title_c2)} | UWE C2/C4 Articles</title>
+  <title>{html_mod.escape(title_c4)} | UWE C4 Command Architecture</title>
   <meta name="description" content="Case #32: Izzy Fried / Fox2Sierra and UWE multi-layer stratification across air, ground, and maritime domains.">
-  <link rel="canonical" href="{BASE_URL}/{C2_ARTICLE_PATH}">
+  <link rel="canonical" href="{BASE_URL}/{C4_JOINT_OP_PATH}">
   <link rel="stylesheet" href="../assets/css/style.css">
   <script type="application/ld+json">
-  {json.dumps(jsonld_c2, indent=2)}
+  {json.dumps(jsonld_c4, indent=2)}
   </script>
 </head>
 <body>
-  {render_header("c2", depth=1)}
+  {render_header("c4", depth=1)}
   <main class="container" style="max-width:960px;">
     <p><a href="index.html">← C4 Command Architecture Hub</a></p>
     <article class="reddit-card">
       <div class="card-meta">Serhii Khylevych · Expertise Ledger record: 2026-11-07 · Case #32</div>
-      <h1 class="hero-title">{title_c2}</h1>
+      <h1 class="hero-title">{title_c4}</h1>
       <p>Izzy Fried / Fox2Sierra</p>
       <div class="lesson-box">C4 is the cross-domain communications and orchestration meta-layer governing the six physical operational domains.</div>
       <p><strong>Ledger source:</strong> <a href="https://lnkd.in/p/d9qXKrmm" target="_blank" rel="noopener">Izzy Fried — LinkedIn Post ↗</a></p>
-      <p><strong>UWE Tokens:</strong> <code>C4: 24-MO-SB</code> (Harmonized from <code>C2: MB-HR-GW</code>), <code>UAV: AL-TC-DR</code>, <code>UGV: GL-EM-DR</code>, <code>USV: SL-PA-DR</code></p>
+      <p><strong>UWE Tokens:</strong> <code>C4: 24-MO-SB</code> (Harmonized from legacy <code>C2: MB-HR-GW</code>), <code>UAV: AL-TC-DR</code>, <code>UGV: GL-EM-DR</code>, <code>USV: SL-PA-DR</code></p>
       <h2>HAL Contract</h2>
       <p><code>ICrossDomainKillWebRouter</code> &amp; <code>IMultiBearerCommsGateway</code></p>
       <blockquote>Joint cross-domain autonomy requires ICrossDomainKillWebRouter and IMultiBearerCommsGateway to resolve heterogeneous telemetry into unified execution APIs.</blockquote>
@@ -4806,9 +4829,9 @@ def build_c4_articles():
   {render_footer()}
 </body>
 </html>"""
-    write_file(C2_ARTICLE_PATH, article_c2)
+    write_file(C4_JOINT_OP_PATH, article_c4)
 
-    # 3. Build C2/C4 Hub Index (c2/index.html)
+    # 3. Build C4 Hub Index (c4/index.html)
     index = f"""<!doctype html>
 <html lang="en">
 <head>
@@ -4816,11 +4839,11 @@ def build_c4_articles():
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>C4 Command Architecture &amp; Cross-Domain Orchestration | UWE</title>
   <meta name="description" content="UWE C4 Command Architecture: Communications, Computers, Electronic Warfare, and Cognitive Symbiosis governing the six physical operational domains.">
-  <link rel="canonical" href="{BASE_URL}/c2/index.html">
+  <link rel="canonical" href="{BASE_URL}/{C4_HUB_PATH}">
   <link rel="stylesheet" href="../assets/css/style.css">
 </head>
 <body>
-  {render_header("c2", depth=1)}
+  {render_header("c4", depth=1)}
   <main class="container">
     <div class="hero-box">
       <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.5rem; margin-bottom:1rem;">
@@ -4884,13 +4907,13 @@ def build_c4_articles():
       <article class="reddit-card" style="border-left:4px solid var(--amber); display:flex; flex-direction:column; justify-content:space-between;">
         <div>
           <span class="badge" style="background:#2d1b4e; color:#d2a8ff; font-size:0.75rem; margin-bottom:0.5rem;">EMPIRICAL BENCHMARK • CASE #32</span>
-          <h2 style="font-size:1.25rem; margin:0.35rem 0 0.5rem 0;"><a href="{Path(C2_ARTICLE_PATH).name}">{title_c2}</a></h2>
+<h2 style="font-size:1.25rem; margin:0.35rem 0 0.5rem 0;"><a href="{Path(C4_JOINT_OP_PATH).name}">{title_c4}</a></h2>
           <p style="font-size:0.88rem; color:var(--text-muted); line-height:1.5;">
             Case #32 — Izzy Fried / Fox2Sierra. Validates UWE 3-Tier Multi-Layer Architecture (MDO Intent ➔ Operational Meta-Layer ➔ CPS Execution) and ICrossDomainKillWebRouter.
           </p>
         </div>
         <div style="margin-top:1rem;">
-          <a href="{Path(C2_ARTICLE_PATH).name}" style="color:#d29922; font-weight:600; font-size:0.9rem;">View Case Analysis →</a>
+          <a href="{Path(C4_JOINT_OP_PATH).name}" style="color:#d29922; font-weight:600; font-size:0.9rem;">View Case Analysis →</a>
         </div>
       </article>
     </div>
@@ -4898,7 +4921,14 @@ def build_c4_articles():
   {render_footer()}
 </body>
 </html>"""
-    write_file("c2/index.html", index)
+    # Write canonical C4 Hub Index
+    write_file(C4_HUB_PATH, index)
+
+    # Backward-compatible redirect stubs in docs/c2/
+    for c2_file in ("index.html", "joint-unmanned-operation.html", "c4-military-communications-generational-crossroads.html", "officer.html"):
+        dest_url = f"../c4/{c2_file}" if c2_file != "index.html" else "../c4/index.html"
+        redirect_html = f"""<!doctype html>\n<html><head><meta http-equiv="refresh" content="0; url={dest_url}"><link rel="canonical" href="{dest_url}"></head><body>Redirecting to canonical C4 architecture at <a href="{dest_url}">{dest_url}</a></body></html>"""
+        write_file(f"c2/{c2_file}", redirect_html)
 
 def build_c2_articles():
     build_c4_articles()
@@ -4907,12 +4937,12 @@ def build_c2_articles():
 def build_seo_assets():
     # 1. Sitemap.xml
     urls = [
-        f"{BASE_URL}/index.html",
+f"{BASE_URL}/index.html",
         f"{BASE_URL}/domains/index.html",
         f"{BASE_URL}/cases/index.html",
-        f"{BASE_URL}/c2/index.html",
-f"{BASE_URL}/c2/officer.html",
-        f"{BASE_URL}/{C2_ARTICLE_PATH}",
+        f"{BASE_URL}/c4/index.html",
+f"{BASE_URL}/c4/officer.html",
+        f"{BASE_URL}/{C4_JOINT_OP_PATH}",
         f"{BASE_URL}/{C4_ARTICLE_PATH}",
 f"{BASE_URL}/vendors/index.html",
         f"{BASE_URL}/hal/index.html",
@@ -4925,9 +4955,9 @@ f"{BASE_URL}/vendors/index.html",
 
     sitemap_entries = "\n".join(f"""  <url>
     <loc>{u}</loc>
-<lastmod>2026-11-23</lastmod>
+<lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
-<priority>{'1.0' if u.endswith('index.html') and 'cases/' not in u and 'domains/' not in u else ('0.9' if 'c2/' in u or 'consulting.html' in u else '0.8')}</priority>
+<priority>{'1.0' if u.endswith('index.html') and 'cases/' not in u and 'domains/' not in u else ('0.9' if 'c4/' in u or 'consulting.html' in u else '0.8')}</priority>
   </url>""" for u in urls)
 
     sitemap_xml = f"""<?xml version="1.0" encoding="UTF-8"?>
@@ -4946,7 +4976,7 @@ Sitemap: {BASE_URL}/sitemap.xml
 def purge_stale_cases(docs_root):
     cases_dir = (Path(docs_root) / "cases").resolve()
     if cases_dir.exists():
-        for p in cases_dir.glob("[0-9][0-9]-*.html"):
+        for p in cases_dir.glob("[0-9][0-9]*-*.html"):
             rp = p.resolve()
             if rp.is_relative_to(cases_dir) and not p.is_symlink() and p.name != "index.html":
                 try:
@@ -4954,13 +4984,16 @@ def purge_stale_cases(docs_root):
                 except OSError as e:
                     raise ValueError(f"Failed to purge stale case file {p}: {e}")
 
-TOKEN_RE = re.compile(r"^[A-Z][A-Z0-9]{1,2}: [A-Z]{2}-[A-Z]{2}-[A-Z]{2}$")
+TOKEN_RE = re.compile(
+    r"^(?:C4: [0-9]{2}-[A-Z]{2}|UGV: [A-Z]{2}-[0-9][A-Z]|"
+    r"(?!C4:)[A-Z][A-Z0-9]{1,2}: [A-Z]{2}-[A-Z]{2})-[A-Z]{2}$"
+)
 UW_SF_RE = re.compile(r"\bUW[SF]\b")
 ALLOWED_TYPES = {
     "OEM", "Frontline Cluster", "Research Source", "Strategic Architect",
     "Military Trial Center", "Defense Think-Tank", "Strategic Source", "Defense Force Source"
 }
-ALLOWED_DOMAINS = {"UAV", "UCV", "UGV", "USV", "UUV", "UOV", "C2"}
+ALLOWED_DOMAINS = {"UAV", "UCV", "UGV", "USV", "UUV", "UOV", "C4"}
 ALLOWED_COLLISIONS = {
     "UAV: AI-CP-HL": {"04-waverider-corvus", "05-sickle-wing"},
     "UOV: LM-CA-HR": {"10-orbital-guardian", "31-spm-kondratyuk"},
@@ -4968,22 +5001,34 @@ ALLOWED_COLLISIONS = {
     "UGV: GL-DC-DR": {"14-knds-centurio", "24-lurtz-kill-zone"},
     "UGV: GL-EM-DR": {"17-frodo-ugv", "27-rusi-rasputitsa"},
     "UAV: AC-RE-AQ": {"23-lpp-jwi4000", "25-stat-caylus-b2lt"},
+    "C4: 45-NS-SF": {"57-cuas-airspace-governance", "58-cyber-physical-officer"},
+    "C4: 24-MO-SB": {"32-izzy-fried-c4", "77-operation-vivaldi-lyman", "95-nato-drone-landscape", "96-tale-of-two-markets"},
+    "UAV: AM-TD-DR": {"60-airbus-eurodrone", "63-ga-mq9b-skyguardian"},
+    "UAV: AM-PD-DR": {"64-elbit-hermes900", "104-tai-anka"},
+    "UAV: AH-TR-SS": {"66-lm-rq170-sentinel", "69-ng-mq4c-triton", "101-ng-rq4-global-hawk"},
+    "UAV: AH-TK-AS": {"80-baykar-kizilelma", "81-shieldai-xbat"},
+    "UAV: AL-TK-DR": {"88-airbus-bird-of-prey", "109-rannon-40mm-cuas"},
+    "UAV: AM-TA-DR": {"100-ga-mq9a-reaper", "105-ch5-wingloong2"},
+    "UCV: CQ-EB-AR": {"59-aero-sentinel-g2", "73-teledyne-black-hornet4"},
+    "UCV: CL-EB-MS": {"74-echoblue-heavy-octocopter", "75-bonv-airorca"},
+    "UAV: AL-TK-WR": {"49-xq45-fibertailor", "61-bae-taranis"},
+    "UAV: AL-TC-DR": {"13-fury-ghostbat", "111-kai-aap150"},
 }
 
 def validate_uwe_integrity(cases, vendors, domains, docs_root):
-    if len(cases) != 54:
-        raise ValueError(f"Expected 54 cases, found {len(cases)}")
-    if len({c["slug"] for c in cases}) != 54:
+    if len(cases) != 110:
+        raise ValueError(f"Expected 110 cases, found {len(cases)}")
+    if len({c["slug"] for c in cases}) != 110:
         raise ValueError("Duplicate case slug detected")
-    if len(vendors) != 52:
-        raise ValueError(f"Expected 52 vendors, found {len(vendors)}")
-    if len({v["slug"] for v in vendors}) != 52:
-        raise ValueError("Duplicate vendor slug detected")
-    if len(domains) != 6 or {d["code"] for d in domains} != ALLOWED_DOMAINS - {"C2"}:
-        raise ValueError("Expected the six physical domains, with C2 classified separately")
+    if len(vendors) != len({v["slug"] for v in vendors}):
+        raise ValueError(f"Duplicate vendor slug detected: {len(vendors)} vs {len({v['slug'] for v in vendors})}")
+    if len({v["slug"] for v in vendors}) < 90:
+        raise ValueError("Expected at least 90 unique vendors")
+    if len(domains) != 6 or {d["code"] for d in domains} != ALLOWED_DOMAINS - {"C4"}:
+        raise ValueError("Expected the six physical domains, with C4 classified separately")
 
     domain_members = [slug for d in domains for slug in d["cases"]]
-    physical_cases = {c["slug"] for c in cases if c["domain"] != "C2"}
+    physical_cases = {c["slug"] for c in cases if c["domain"] != "C4"}
     if set(domain_members) != physical_cases or len(domain_members) != len(physical_cases):
         raise ValueError("Physical-domain membership must cover each physical case exactly once")
     case_domains = {c["slug"]: c["domain"] for c in cases}
@@ -5041,10 +5086,10 @@ def validate_uwe_integrity(cases, vendors, domains, docs_root):
             raise ValueError(f"Declared collision {tok} mismatch in cases")
 
     cases_dir = (Path(docs_root) / "cases").resolve()
-    generated_case_files = list(cases_dir.glob("[0-9][0-9]-*.html"))
-    if len(generated_case_files) != 54:
-        raise ValueError(f"Expected 54 generated case files, found {len(generated_case_files)}")
-    for rel_path in ("c2/index.html", C2_ARTICLE_PATH, C4_ARTICLE_PATH):
+    generated_case_files = list(cases_dir.glob("[0-9][0-9]*-*.html"))
+    if len(generated_case_files) != 110:
+        raise ValueError(f"Expected 110 generated case files, found {len(generated_case_files)}")
+    for rel_path in ("c4/index.html", C4_ARTICLE_PATH, C4_JOINT_OP_PATH, C4_OFFICER_PATH):
         if not (Path(docs_root) / rel_path).is_file():
             raise ValueError(f"Missing C2/C4 article page: {rel_path}")
 
@@ -5067,7 +5112,7 @@ def validate_uwe_integrity(cases, vendors, domains, docs_root):
             snippet = content[max(0, idx - 20):min(len(content), idx + 40)].replace("\n", " ")
             raise ValueError(f"Workspace path leak in {p}: ...{snippet}...")
 
-    print("🛡️ [INTEGRITY CHECK PASSED] All 54 cases, 52 vendors, 6 physical domains, C2 articles and docs/ validated with zero leaks.")
+    print("🛡️ [INTEGRITY CHECK PASSED] All 110 cases, 92+ vendors, 6 physical domains, C4 architecture and docs/ validated with zero leaks.")
 
 def main():
     print("=" * 65)
@@ -5090,7 +5135,7 @@ def main():
     build_seo_assets()
     validate_uwe_integrity(CASES_DATA, VENDORS_DATA, DOMAINS_DATA, DOCS)
     
-    print(f"\n✅ Build Complete! {len(CASES_DATA)} Cases, {len(DOMAINS_DATA)} Domains, C2 Officer Symbiosis, {len(VENDORS_DATA)} Vendors & HAL Registry Generated.")
+    print(f"\n✅ Build Complete! {len(CASES_DATA)} Cases, {len(DOMAINS_DATA)} Domains, C4 Officer Symbiosis, {len(VENDORS_DATA)} Vendors & HAL Registry Generated.")
     print("📊 All pages include Schema.org JSON-LD and pre-rendered static HTML.")
 
 if __name__ == "__main__":
