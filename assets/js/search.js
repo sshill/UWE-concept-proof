@@ -5,7 +5,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const domainPills = document.querySelectorAll('.domain-pill');
   const vendorPills = document.querySelectorAll('.vendor-pill');
   const specSegs = document.querySelectorAll('.spec-seg');
-  
+
   let activeDomain = 'ALL';
   let activeVendor = 'ALL';
 

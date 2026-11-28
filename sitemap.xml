@@ -2,415 +2,757 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://sshill.github.io/UWE-concept-proof/index.html</loc>
-<lastmod>2026-11-23</lastmod>
+<lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
 <priority>1.0</priority>
   </url>
   <url>
     <loc>https://sshill.github.io/UWE-concept-proof/domains/index.html</loc>
-<lastmod>2026-11-23</lastmod>
+<lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
 <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sshill.github.io/UWE-concept-proof/cases/index.html</loc>
-<lastmod>2026-11-23</lastmod>
+<lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
 <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://sshill.github.io/UWE-concept-proof/c2/index.html</loc>
-<lastmod>2026-11-23</lastmod>
+    <loc>https://sshill.github.io/UWE-concept-proof/c4/index.html</loc>
+<lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
 <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://sshill.github.io/UWE-concept-proof/c2/officer.html</loc>
-<lastmod>2026-11-23</lastmod>
+    <loc>https://sshill.github.io/UWE-concept-proof/c4/officer.html</loc>
+<lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
 <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://sshill.github.io/UWE-concept-proof/c2/joint-unmanned-operation.html</loc>
-<lastmod>2026-11-23</lastmod>
+    <loc>https://sshill.github.io/UWE-concept-proof/c4/joint-unmanned-operation.html</loc>
+<lastmod>2026-11-28</lastmod>
+    <changefreq>weekly</changefreq>
+<priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://sshill.github.io/UWE-concept-proof/c4/c4-military-communications-generational-crossroads.html</loc>
+<lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
 <priority>0.9</priority>
   </url>
   <url>
     <loc>https://sshill.github.io/UWE-concept-proof/vendors/index.html</loc>
-<lastmod>2026-11-23</lastmod>
+<lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
 <priority>1.0</priority>
   </url>
   <url>
     <loc>https://sshill.github.io/UWE-concept-proof/hal/index.html</loc>
-<lastmod>2026-11-23</lastmod>
+<lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
 <priority>1.0</priority>
   </url>
   <url>
     <loc>https://sshill.github.io/UWE-concept-proof/consulting.html</loc>
-<lastmod>2026-11-23</lastmod>
+<lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
 <priority>0.9</priority>
   </url>
   <url>
     <loc>https://sshill.github.io/UWE-concept-proof/domains/uav.html</loc>
-<lastmod>2026-11-23</lastmod>
+<lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
 <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sshill.github.io/UWE-concept-proof/domains/ucv.html</loc>
-<lastmod>2026-11-23</lastmod>
+<lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
 <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sshill.github.io/UWE-concept-proof/domains/ugv.html</loc>
-<lastmod>2026-11-23</lastmod>
+<lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
 <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sshill.github.io/UWE-concept-proof/domains/uuv.html</loc>
-<lastmod>2026-11-23</lastmod>
+<lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
 <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sshill.github.io/UWE-concept-proof/domains/usv.html</loc>
-<lastmod>2026-11-23</lastmod>
+<lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
 <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sshill.github.io/UWE-concept-proof/domains/uov.html</loc>
-<lastmod>2026-11-23</lastmod>
+<lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
 <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sshill.github.io/UWE-concept-proof/cases/01-honda-evtol.html</loc>
-<lastmod>2026-11-23</lastmod>
+<lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
 <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sshill.github.io/UWE-concept-proof/cases/02-slimak-ugv.html</loc>
-<lastmod>2026-11-23</lastmod>
+<lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
 <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sshill.github.io/UWE-concept-proof/cases/03-stealth-ucav.html</loc>
-<lastmod>2026-11-23</lastmod>
+<lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
 <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sshill.github.io/UWE-concept-proof/cases/04-waverider-corvus.html</loc>
-<lastmod>2026-11-23</lastmod>
+<lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
 <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sshill.github.io/UWE-concept-proof/cases/05-sickle-wing.html</loc>
-<lastmod>2026-11-23</lastmod>
+<lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
 <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sshill.github.io/UWE-concept-proof/cases/06-exail-usv.html</loc>
-<lastmod>2026-11-23</lastmod>
+<lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
 <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sshill.github.io/UWE-concept-proof/cases/07-ghostshark-auv.html</loc>
-<lastmod>2026-11-23</lastmod>
+<lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
 <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sshill.github.io/UWE-concept-proof/cases/08-unex-artillery.html</loc>
-<lastmod>2026-11-23</lastmod>
+<lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
 <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sshill.github.io/UWE-concept-proof/cases/09-capstone-coaxial.html</loc>
-<lastmod>2026-11-23</lastmod>
+<lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
 <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sshill.github.io/UWE-concept-proof/cases/10-orbital-guardian.html</loc>
-<lastmod>2026-11-23</lastmod>
+<lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
 <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sshill.github.io/UWE-concept-proof/cases/11-lockheed-lamprey.html</loc>
-<lastmod>2026-11-23</lastmod>
+<lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
 <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sshill.github.io/UWE-concept-proof/cases/12-mq25-stingray.html</loc>
-<lastmod>2026-11-23</lastmod>
+<lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
 <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sshill.github.io/UWE-concept-proof/cases/13-fury-ghostbat.html</loc>
-<lastmod>2026-11-23</lastmod>
+<lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
 <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sshill.github.io/UWE-concept-proof/cases/14-knds-centurio.html</loc>
-<lastmod>2026-11-23</lastmod>
+<lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
 <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sshill.github.io/UWE-concept-proof/cases/15-tekever-ar6.html</loc>
-<lastmod>2026-11-23</lastmod>
+<lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
 <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sshill.github.io/UWE-concept-proof/cases/16-rq81-diana.html</loc>
-<lastmod>2026-11-23</lastmod>
+<lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
 <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sshill.github.io/UWE-concept-proof/cases/17-frodo-ugv.html</loc>
-<lastmod>2026-11-23</lastmod>
+<lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
 <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sshill.github.io/UWE-concept-proof/cases/18-vantage-tacitframe.html</loc>
-<lastmod>2026-11-23</lastmod>
+<lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
 <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sshill.github.io/UWE-concept-proof/cases/19-petrel-aero-sky.html</loc>
-<lastmod>2026-11-23</lastmod>
+<lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
 <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sshill.github.io/UWE-concept-proof/cases/20-tusas-aksungur.html</loc>
-<lastmod>2026-11-23</lastmod>
+<lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
 <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sshill.github.io/UWE-concept-proof/cases/21-tactical-ucv-spectrum.html</loc>
-<lastmod>2026-11-23</lastmod>
+<lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
 <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sshill.github.io/UWE-concept-proof/cases/22-stratonex-varan.html</loc>
-<lastmod>2026-11-23</lastmod>
+<lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
 <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sshill.github.io/UWE-concept-proof/cases/23-lpp-jwi4000.html</loc>
-<lastmod>2026-11-23</lastmod>
+<lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
 <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sshill.github.io/UWE-concept-proof/cases/24-lurtz-kill-zone.html</loc>
-<lastmod>2026-11-23</lastmod>
+<lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
 <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sshill.github.io/UWE-concept-proof/cases/25-stat-caylus-b2lt.html</loc>
-<lastmod>2026-11-23</lastmod>
+<lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
 <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sshill.github.io/UWE-concept-proof/cases/26-kashmir-sentinel.html</loc>
-<lastmod>2026-11-23</lastmod>
+<lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
 <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sshill.github.io/UWE-concept-proof/cases/27-rusi-rasputitsa.html</loc>
-<lastmod>2026-11-23</lastmod>
+<lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
 <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sshill.github.io/UWE-concept-proof/cases/28-south-china-reef.html</loc>
-<lastmod>2026-11-23</lastmod>
+<lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
 <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sshill.github.io/UWE-concept-proof/cases/29-fitburg-sentinel.html</loc>
-<lastmod>2026-11-23</lastmod>
+<lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
 <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sshill.github.io/UWE-concept-proof/cases/30-philippine-carrier.html</loc>
-<lastmod>2026-11-23</lastmod>
+<lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
 <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sshill.github.io/UWE-concept-proof/cases/31-spm-kondratyuk.html</loc>
-<lastmod>2026-11-23</lastmod>
+<lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
 <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://sshill.github.io/UWE-concept-proof/cases/32-izzy-fried-c2.html</loc>
-<lastmod>2026-11-23</lastmod>
+    <loc>https://sshill.github.io/UWE-concept-proof/cases/32-izzy-fried-c4.html</loc>
+<lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
 <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sshill.github.io/UWE-concept-proof/cases/34-regent-seaglider.html</loc>
-<lastmod>2026-11-23</lastmod>
+<lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
 <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sshill.github.io/UWE-concept-proof/cases/35-hopaero-rook.html</loc>
-<lastmod>2026-11-23</lastmod>
+<lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
 <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sshill.github.io/UWE-concept-proof/cases/36-avidrone-tandem.html</loc>
-<lastmod>2026-11-23</lastmod>
+<lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
 <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sshill.github.io/UWE-concept-proof/cases/37-oshen-cstar.html</loc>
-<lastmod>2026-11-23</lastmod>
+<lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
 <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sshill.github.io/UWE-concept-proof/cases/38-preneu-tactical.html</loc>
-<lastmod>2026-11-23</lastmod>
+<lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
 <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sshill.github.io/UWE-concept-proof/cases/39-airbus-flexrotor.html</loc>
-<lastmod>2026-11-23</lastmod>
+<lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
 <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sshill.github.io/UWE-concept-proof/cases/40-solaris-one.html</loc>
-<lastmod>2026-11-23</lastmod>
+<lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
 <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sshill.github.io/UWE-concept-proof/cases/41-chaklun-uav.html</loc>
-<lastmod>2026-11-23</lastmod>
+<lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
 <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sshill.github.io/UWE-concept-proof/cases/42-intelligent-energy-soar.html</loc>
-<lastmod>2026-11-23</lastmod>
+<lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
 <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sshill.github.io/UWE-concept-proof/cases/43-avilus-grille.html</loc>
-<lastmod>2026-11-23</lastmod>
+<lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
 <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sshill.github.io/UWE-concept-proof/cases/44-ziyan-greywhale-g1.html</loc>
-<lastmod>2026-11-23</lastmod>
+<lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
 <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sshill.github.io/UWE-concept-proof/cases/45-tencore-mat1lda.html</loc>
-<lastmod>2026-11-23</lastmod>
+<lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
 <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sshill.github.io/UWE-concept-proof/cases/46-nodrics-mat1lda.html</loc>
-<lastmod>2026-11-23</lastmod>
+<lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
 <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sshill.github.io/UWE-concept-proof/cases/47-navalgroup-ucuv.html</loc>
-<lastmod>2026-11-23</lastmod>
+<lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
 <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sshill.github.io/UWE-concept-proof/cases/48-sentinel-corebreak.html</loc>
-<lastmod>2026-11-23</lastmod>
+<lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
 <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sshill.github.io/UWE-concept-proof/cases/49-xq45-fibertailor.html</loc>
-<lastmod>2026-11-23</lastmod>
+<lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
 <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sshill.github.io/UWE-concept-proof/cases/50-vyriy-slavic.html</loc>
-<lastmod>2026-11-23</lastmod>
+<lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
 <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sshill.github.io/UWE-concept-proof/cases/51-canister-arrow.html</loc>
-<lastmod>2026-11-23</lastmod>
+<lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
 <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sshill.github.io/UWE-concept-proof/cases/52-rovertech-zmiy.html</loc>
-<lastmod>2026-11-23</lastmod>
+<lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
 <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sshill.github.io/UWE-concept-proof/cases/53-nebesa-spaceplane.html</loc>
-<lastmod>2026-11-23</lastmod>
+<lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
 <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sshill.github.io/UWE-concept-proof/cases/54-skyx-flyingfish.html</loc>
-<lastmod>2026-11-23</lastmod>
+<lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
 <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sshill.github.io/UWE-concept-proof/cases/55-bair-arkhan.html</loc>
-<lastmod>2026-11-23</lastmod>
+<lastmod>2026-11-28</lastmod>
+    <changefreq>weekly</changefreq>
+<priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sshill.github.io/UWE-concept-proof/cases/33-neuronautics-toroidal.html</loc>
+<lastmod>2026-11-28</lastmod>
+    <changefreq>weekly</changefreq>
+<priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sshill.github.io/UWE-concept-proof/cases/56-delta-c4isr.html</loc>
+<lastmod>2026-11-28</lastmod>
+    <changefreq>weekly</changefreq>
+<priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sshill.github.io/UWE-concept-proof/cases/57-cuas-airspace-governance.html</loc>
+<lastmod>2026-11-28</lastmod>
+    <changefreq>weekly</changefreq>
+<priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sshill.github.io/UWE-concept-proof/cases/58-cyber-physical-officer.html</loc>
+<lastmod>2026-11-28</lastmod>
+    <changefreq>weekly</changefreq>
+<priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sshill.github.io/UWE-concept-proof/cases/59-aero-sentinel-g2.html</loc>
+<lastmod>2026-11-28</lastmod>
+    <changefreq>weekly</changefreq>
+<priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sshill.github.io/UWE-concept-proof/cases/60-airbus-eurodrone.html</loc>
+<lastmod>2026-11-28</lastmod>
+    <changefreq>weekly</changefreq>
+<priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sshill.github.io/UWE-concept-proof/cases/61-bae-taranis.html</loc>
+<lastmod>2026-11-28</lastmod>
+    <changefreq>weekly</changefreq>
+<priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sshill.github.io/UWE-concept-proof/cases/62-gdls-mutt.html</loc>
+<lastmod>2026-11-28</lastmod>
+    <changefreq>weekly</changefreq>
+<priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sshill.github.io/UWE-concept-proof/cases/63-ga-mq9b-skyguardian.html</loc>
+<lastmod>2026-11-28</lastmod>
+    <changefreq>weekly</changefreq>
+<priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sshill.github.io/UWE-concept-proof/cases/64-elbit-hermes900.html</loc>
+<lastmod>2026-11-28</lastmod>
+    <changefreq>weekly</changefreq>
+<priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sshill.github.io/UWE-concept-proof/cases/65-honeywell-thawk.html</loc>
+<lastmod>2026-11-28</lastmod>
+    <changefreq>weekly</changefreq>
+<priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sshill.github.io/UWE-concept-proof/cases/66-lm-rq170-sentinel.html</loc>
+<lastmod>2026-11-28</lastmod>
+    <changefreq>weekly</changefreq>
+<priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sshill.github.io/UWE-concept-proof/cases/67-iai-heron-tp.html</loc>
+<lastmod>2026-11-28</lastmod>
+    <changefreq>weekly</changefreq>
+<priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sshill.github.io/UWE-concept-proof/cases/68-l3harris-fvr90.html</loc>
+<lastmod>2026-11-28</lastmod>
+    <changefreq>weekly</changefreq>
+<priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sshill.github.io/UWE-concept-proof/cases/69-ng-mq4c-triton.html</loc>
+<lastmod>2026-11-28</lastmod>
+    <changefreq>weekly</changefreq>
+<priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sshill.github.io/UWE-concept-proof/cases/70-raytheon-coyote.html</loc>
+<lastmod>2026-11-28</lastmod>
+    <changefreq>weekly</changefreq>
+<priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sshill.github.io/UWE-concept-proof/cases/71-saab-skeldar-v200.html</loc>
+<lastmod>2026-11-28</lastmod>
+    <changefreq>weekly</changefreq>
+<priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sshill.github.io/UWE-concept-proof/cases/72-bell-v247-vigilant.html</loc>
+<lastmod>2026-11-28</lastmod>
+    <changefreq>weekly</changefreq>
+<priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sshill.github.io/UWE-concept-proof/cases/73-teledyne-black-hornet4.html</loc>
+<lastmod>2026-11-28</lastmod>
+    <changefreq>weekly</changefreq>
+<priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sshill.github.io/UWE-concept-proof/cases/74-echoblue-heavy-octocopter.html</loc>
+<lastmod>2026-11-28</lastmod>
+    <changefreq>weekly</changefreq>
+<priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sshill.github.io/UWE-concept-proof/cases/75-bonv-airorca.html</loc>
+<lastmod>2026-11-28</lastmod>
+    <changefreq>weekly</changefreq>
+<priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sshill.github.io/UWE-concept-proof/cases/76-av-puma3-ae.html</loc>
+<lastmod>2026-11-28</lastmod>
+    <changefreq>weekly</changefreq>
+<priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sshill.github.io/UWE-concept-proof/cases/77-operation-vivaldi-lyman.html</loc>
+<lastmod>2026-11-28</lastmod>
+    <changefreq>weekly</changefreq>
+<priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sshill.github.io/UWE-concept-proof/cases/78-firestorm250-multirotor.html</loc>
+<lastmod>2026-11-28</lastmod>
+    <changefreq>weekly</changefreq>
+<priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sshill.github.io/UWE-concept-proof/cases/79-nato-undersea-cui.html</loc>
+<lastmod>2026-11-28</lastmod>
+    <changefreq>weekly</changefreq>
+<priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sshill.github.io/UWE-concept-proof/cases/80-baykar-kizilelma.html</loc>
+<lastmod>2026-11-28</lastmod>
+    <changefreq>weekly</changefreq>
+<priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sshill.github.io/UWE-concept-proof/cases/81-shieldai-xbat.html</loc>
+<lastmod>2026-11-28</lastmod>
+    <changefreq>weekly</changefreq>
+<priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sshill.github.io/UWE-concept-proof/cases/82-thor-rotor-wing.html</loc>
+<lastmod>2026-11-28</lastmod>
+    <changefreq>weekly</changefreq>
+<priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sshill.github.io/UWE-concept-proof/cases/83-fusionflight-jetquad.html</loc>
+<lastmod>2026-11-28</lastmod>
+    <changefreq>weekly</changefreq>
+<priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sshill.github.io/UWE-concept-proof/cases/84-orb-nomad-boxwing.html</loc>
+<lastmod>2026-11-28</lastmod>
+    <changefreq>weekly</changefreq>
+<priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sshill.github.io/UWE-concept-proof/cases/85-spider-excavator.html</loc>
+<lastmod>2026-11-28</lastmod>
+    <changefreq>weekly</changefreq>
+<priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sshill.github.io/UWE-concept-proof/cases/86-ga-fq42-vengeance.html</loc>
+<lastmod>2026-11-28</lastmod>
+    <changefreq>weekly</changefreq>
+<priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sshill.github.io/UWE-concept-proof/cases/87-quantum-systems-reliant.html</loc>
+<lastmod>2026-11-28</lastmod>
+    <changefreq>weekly</changefreq>
+<priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sshill.github.io/UWE-concept-proof/cases/88-airbus-bird-of-prey.html</loc>
+<lastmod>2026-11-28</lastmod>
+    <changefreq>weekly</changefreq>
+<priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sshill.github.io/UWE-concept-proof/cases/89-bell-hsvtol-sprint.html</loc>
+<lastmod>2026-11-28</lastmod>
+    <changefreq>weekly</changefreq>
+<priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sshill.github.io/UWE-concept-proof/cases/91-xdown-stud.html</loc>
+<lastmod>2026-11-28</lastmod>
+    <changefreq>weekly</changefreq>
+<priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sshill.github.io/UWE-concept-proof/cases/92-howe-scorpion-rs2.html</loc>
+<lastmod>2026-11-28</lastmod>
+    <changefreq>weekly</changefreq>
+<priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sshill.github.io/UWE-concept-proof/cases/93-gd-knifefish-smcm.html</loc>
+<lastmod>2026-11-28</lastmod>
+    <changefreq>weekly</changefreq>
+<priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sshill.github.io/UWE-concept-proof/cases/94-splash-typhoon-usv.html</loc>
+<lastmod>2026-11-28</lastmod>
+    <changefreq>weekly</changefreq>
+<priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sshill.github.io/UWE-concept-proof/cases/95-nato-drone-landscape.html</loc>
+<lastmod>2026-11-28</lastmod>
+    <changefreq>weekly</changefreq>
+<priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sshill.github.io/UWE-concept-proof/cases/96-tale-of-two-markets.html</loc>
+<lastmod>2026-11-28</lastmod>
+    <changefreq>weekly</changefreq>
+<priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sshill.github.io/UWE-concept-proof/cases/97-single-wheel-gyro-ugv.html</loc>
+<lastmod>2026-11-28</lastmod>
+    <changefreq>weekly</changefreq>
+<priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sshill.github.io/UWE-concept-proof/cases/98-darkhive-obelisk.html</loc>
+<lastmod>2026-11-28</lastmod>
+    <changefreq>weekly</changefreq>
+<priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sshill.github.io/UWE-concept-proof/cases/99-skyways-v3-cargo.html</loc>
+<lastmod>2026-11-28</lastmod>
+    <changefreq>weekly</changefreq>
+<priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sshill.github.io/UWE-concept-proof/cases/100-ga-mq9a-reaper.html</loc>
+<lastmod>2026-11-28</lastmod>
+    <changefreq>weekly</changefreq>
+<priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sshill.github.io/UWE-concept-proof/cases/101-ng-rq4-global-hawk.html</loc>
+<lastmod>2026-11-28</lastmod>
+    <changefreq>weekly</changefreq>
+<priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sshill.github.io/UWE-concept-proof/cases/102-baykar-tb2.html</loc>
+<lastmod>2026-11-28</lastmod>
+    <changefreq>weekly</changefreq>
+<priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sshill.github.io/UWE-concept-proof/cases/103-baykar-akinci.html</loc>
+<lastmod>2026-11-28</lastmod>
+    <changefreq>weekly</changefreq>
+<priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sshill.github.io/UWE-concept-proof/cases/104-tai-anka.html</loc>
+<lastmod>2026-11-28</lastmod>
+    <changefreq>weekly</changefreq>
+<priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sshill.github.io/UWE-concept-proof/cases/105-ch5-wingloong2.html</loc>
+<lastmod>2026-11-28</lastmod>
+    <changefreq>weekly</changefreq>
+<priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sshill.github.io/UWE-concept-proof/cases/106-shenzhen-uav3-folding.html</loc>
+<lastmod>2026-11-28</lastmod>
+    <changefreq>weekly</changefreq>
+<priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sshill.github.io/UWE-concept-proof/cases/107-aquadrone-cargo-whale.html</loc>
+<lastmod>2026-11-28</lastmod>
+    <changefreq>weekly</changefreq>
+<priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sshill.github.io/UWE-concept-proof/cases/108-saildrone-surveyor-sd3001.html</loc>
+<lastmod>2026-11-28</lastmod>
+    <changefreq>weekly</changefreq>
+<priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sshill.github.io/UWE-concept-proof/cases/109-rannon-40mm-cuas.html</loc>
+<lastmod>2026-11-28</lastmod>
+    <changefreq>weekly</changefreq>
+<priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sshill.github.io/UWE-concept-proof/cases/110-stark-virtus-helsing-hx2.html</loc>
+<lastmod>2026-11-28</lastmod>
+    <changefreq>weekly</changefreq>
+<priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sshill.github.io/UWE-concept-proof/cases/111-kai-aap150.html</loc>
+<lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
 <priority>0.8</priority>
   </url>
