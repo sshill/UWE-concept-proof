@@ -70,7 +70,7 @@ echo "⚙️ [Крок 1/5] Перевірка компіляції та ціл�
 
     echo ""
     echo "🔒 [Крок 3/5] Локальне запечатування актуального стану в main..."
-    seal_local "${@}" "feat(portal): release empirical benchmarks and C2 architecture"
+    seal_local "${@}" "feat(portal): release empirical benchmarks and C4 architecture"
 
     echo ""
     echo "📦 [Крок 4/5] Створення актуального зліпка docs/ для гілки portal-release..."
