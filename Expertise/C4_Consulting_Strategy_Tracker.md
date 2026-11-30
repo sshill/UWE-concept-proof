@@ -37,7 +37,7 @@ Stages: 0:Signal -> 1:Outreach -> 2:Replied -> 3:Intro Call -> 4:Proposal -> 5:I
 | 8 | **Colby Fitch** (SkyGuard Labs) | 🟢 Nurture | Stage 1 | Environment Audit ($3.5k) | Outreach sent; timer 4d |
 | 9 | **Joe Follansbee** (Dupuy Inst.) | 🟢 Nurture | Stage 1 | Research Fellow ($3k–$5k) | Outreach sent; timer 4d |
 | 10 | **Hamidreza Saberkari** (Montréal) | 🟢 Nurture | Stage 1 | R&D Partner | Outreach sent; timer 5d |
-| 11 | **Carlton Grant Bey** (Sentinel L5)| 🟡 Medium | Stage 1 | Subcontract Task Order | Proposal sent; timer 4d |
+| 11 | **Carlton Grant Bey** (GGA / Sentinel L5) | 🔥 High | Stage 2 | Architecture Subcontract | Meeting agreed; booking Dec 2/3 |
 | 12 | **Ivan Gavrilyuk** (ISTRIM) | 🟡 Medium | Stage 1 | C4 Subcontract | Proposal sent; timer 4d |
 
 ---
@@ -112,10 +112,16 @@ Stages: 0:Signal -> 1:Outreach -> 2:Replied -> 3:Intro Call -> 4:Proposal -> 5:I
 * **Core Pain Point:** Academic DTN models lack military software-defined stacks for defense grants.
 * **Target Deal:** Funded R&D Industrial Partner.
 
-### 11. Carlton Grant Bey (Sentinel L5) & Ivan Gavrilyuk (ISTRIM)
-* **Entity & Market:** USA & Ukraine/EU / Defense Prime Subcontracting.
-* **Current Status:** 🟡 Stage 1. Proposals delivered.
-* **Core Pain Point:** Prime contractors require combat-proven architecture for task orders.
+### 11. Carlton Grant Bey (Grant Global Associates / Sentinel L5™)
+* **Entity & Market:** USA / Defense Autonomy & Prospective Execution Governance (PEG).
+* **Current Status:** 🔥 Hot Lead. Replied with Zoom link for 20-min architecture sync (Dec 2/3).
+* **Core Pain Point:** US DoD (DoDD 3000.09) mandates deterministic, auditable execution boundaries for autonomous weapons without latency-dependent cloud links.
+* **Paywall Gate:** Keep discussion strictly at high-level governance and commercial collaboration; no unpaid code integration.
+* **Target Deal:** Joint Prime/Subcontracting Mandate or Architecture Advisory ($5,000–$7,500).
+
+### 12. Ivan Gavrilyuk (ISTRIM)
+* **Entity & Market:** Ukraine/EU / Tactical Communications & C4.
+* **Current Status:** 🟡 Stage 1. Proposal delivered.
 * **Target Deal:** Subcontracting Task Orders / Architecture Deliverables ($5,000+).
 
 ---
