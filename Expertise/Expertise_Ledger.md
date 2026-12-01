@@ -130,6 +130,7 @@ Every entry records the physical medium, UWE Token, tested HAL contract, and arc
 | 111 | **KAI AAP-150 High-Speed Jet UAV (MUM-T)** | [FB Reel 1119154367633218](https://www.facebook.com/reel/1119154367633218) / Defense Advancement & KAI | `UAV: AL-TC-DR` | `IMannedUnmannedTeamingFlightDirector` & `IAirborneFormationWakeGovernor` | Compact jet-powered MUM-T loyal wingman (150 kg MTOW, 790 km/h / Mach 0.65, 24 kg payload); validated in South Korea's first joint formation flight with FA-50 fighter over Goheung (20 min at 7,000 ft in 9–30m close formation); micro-turbojet speed matches fighter cruise eliminating propeller drag bottlenecks; 150 kg mass enables standard wing pylon carriage turning FA-50 into an airborne mothership; KAiLOT AI pilot executes autonomous aerodynamic trim (>50 Hz) to counter wingtip vortex turbulence from 12t leader; validates UWE Law 1 (Kinematic Primacy) and Law 3 (Hardware Abstraction & Decoupled Lethality). | 2026-11-25 |
 | 112 | **Rheinmetall FV-250 One-Way Effector** | [LinkedIn](https://lnkd.in/p/dVWpB3Hi) / Defence Network | `UAV: AL-PK-DA` | `IPickupDynamicLaunchDirector` & `IStandardMunitionPayloadAdapter` | Deep-strike OWE (<€100k, up to 1,500 km range, 220–230 km/h piston-propeller); carries standard 155-mm artillery shell eliminating bespoke warhead bottlenecks; vehicle-assisted launch from standard pickup bed (~90 km/h) eliminates high-G catapult/JATO shock on commercial electronics; validates UWE Law 2 (Containerization) and Law 3 (Decoupled Lethality). | 2026-12-01 |
 | 113 | **NATO HQ SACT Portable GNSS Jammer Kits (RFP-ACT-SACT-26-101)** | [LinkedIn](https://lnkd.in/p/d2b5TGW4) / NATO HQ SACT Cyberspace Branch | `C4: 11-BT-BA` | `IC4PayloadHost` & `IElectromagneticDenialGovernor` & `IGnssIndependentHoldoverClock` | Canonical C4 taxonomy (`[C_x R_y]-[T_c R_c]-[E_w A_c]`) validation via NATO RFP for 6 portable GNSS & drone-link jammers (JEWCS UK); `1` Man-Portable $C_1$, `1` Rank 1 operator, `B` Base Plan T2 (laptop IP + encrypted SATCOM kill-switch), `T` Tactical Edge, `B` Barrage EW (Phase 2 of 8-phase $E_w$ continuum: band-selectable GNSS L/G/E/B + UxV 400 MHz–6 GHz denial dome with 500m/5km/11km+ steps & 10,000m airspace deconfliction, without `S`/`F`/`I`), `A` AERO SWaP-C ($\ge 4\text{h}$ battery); validates "Any Carrier is a C4 Node" across ship, RIB, USV, vehicle, tripod. | 2026-12-01 |
+| 114 | **Stellar Exploration Interceptor (Jet & Electric C-UAS Family)** | [FB Reel 1161790319522033](https://www.facebook.com/reel/1161790319522033) / UST & TADTE | `UAV: AC-TK-DR` (Jet)<br>`UAV: AC-EK-DR` (200 km/h Electric) | `IIsrToInterceptorCueingGateway` & `IAirborneInterceptionDynamics` | Cooperative C-UAS interceptor family showcased at TADTE Taipei; receives engagement orders and target vectors directly from loitering reconnaissance drones, decoupling persistent sensing from high-speed kinetic interception (UWE Law 3); smallest electric variant (200 km/h / 55.5 m/s) covers head-on/slow targets while turbojet variants close the tail-chase speed deficit against fast 185+ km/h loitering munitions. | 2026-12-01 |
 
 ---
 
@@ -2278,6 +2279,24 @@ When processing a new link via `/exprt <URL>`, append the findings using this fo
   * **High-Altitude Airspace Spillover:** Even at 500m–11km ground radius, unshaped omnidirectional radiation projects conical interference up to 10,000m AGL, requiring strict predicted footprint tables and directional antenna sectoring to avoid civil aviation fratricide.
   * **Battery Thermal & Duty-Cycle Limits:** Delivering simultaneous multi-band jamming across 400 MHz–6 GHz on battery power ($\ge 4\text{h}$ mandatory, $>10\text{h}$ max score) creates severe RF power-amplifier thermal dissipation constraints inside sealed `STANAG 4370` salt-fog/dust enclosures.
 * **Architectural Lesson for UWE:** Directly validates UWE's canonical C4 Matrix (`C4: [C_x R_y]-[T_c R_c]-[E_w A_c]`) against live NATO procurement: HQ SACT Cyberspace Branch and JEWCS procure a portable `C4: 11-BT-BA` node abstracted from its USV/RIB/vehicle carrier ("Any Carrier is a C4 Node"), while explicitly situating the kit at Phase 2 (`B` — Barrage) of the 8-phase $E_w$ continuum rather than cognitive Selective Spot (`S`) or Spoofing (`F`).
+
+---
+
+### Case Study #114: Stellar Exploration Interceptor (Jet & Electric C-UAS Family, TADTE)
+* **Target Source:** [Facebook Reel 1161790319522033](https://www.facebook.com/reel/1161790319522033) / Unmanned Systems Technology (UST) at TADTE Taipei
+* **Date Analyzed:** 2026-12-01
+* **UWE 6-Character Tokens:**
+  * **Jet-Powered Variants:** `UAV: AC-TK-DR`
+  * **Electric Variant (200 km/h):** `UAV: AC-EK-DR`
+* **Hardware Abstraction Layer (HAL) Contract:** `IIsrToInterceptorCueingGateway` & `IAirborneInterceptionDynamics`
+* **The HAL One-Sentence Definition:** A cooperative C-UAS flight director ingesting 3D target state vectors from loitering reconnaissance UAVs (`IIsrToInterceptorCueingGateway`) and executing energy-optimal lead-pursuit interception across electric (200 km/h) and turbojet propulsion tiers.
+* **Physical Advantages (🟢):**
+  * **Decoupled Sensing & Lethality:** Eliminates heavy search radars and long-endurance optics on the expendable interceptor by relying on off-board cueing from reconnaissance drones.
+  * **Multi-Tier Propulsion Scaling:** Shared guidance architecture spans low-cost 200 km/h electric interceptors and high-speed turbojet interceptors for faster aerial threats.
+* **Engineering Vulnerabilities & Trade-offs (🔴):**
+  * **200 km/h Electric Closure Limit:** 55.5 m/s cruise limits the smallest electric variant to slow multirotors or head-on engagements, requiring turbojet (`T`) variants for tail-chasing 185+ km/h strike drones.
+  * **ISR-to-Interceptor Link Vulnerability:** EW jamming of the cueing relay demands autonomous onboard terminal optical tracking over the final engagement window.
+* **Architectural Lesson for UWE:** Validates UWE Law 3 (Hardware Abstraction & Decoupled Lethality) in C-UAS defense: separating persistent ISR loiterers from high-speed expendable interceptors maximizes interceptor mass fraction while scaling cleanly from 200 km/h electric to turbojet tiers.
 
 
 
