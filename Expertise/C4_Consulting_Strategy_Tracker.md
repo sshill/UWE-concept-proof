@@ -39,6 +39,8 @@ Stages: 0:Signal -> 1:Outreach -> 2:Replied -> 3:Intro Call -> 4:Proposal -> 5:I
 | 10 | **Hamidreza Saberkari** (Montréal) | 🟢 Nurture | Stage 1 | R&D Partner | Outreach sent; timer 5d |
 | 11 | **Carlton Grant Bey** (GGA / Sentinel L5) | 🔥 High | Stage 2 | Architecture Subcontract | Meeting agreed; booking Dec 2/3 |
 | 12 | **Ivan Gavrilyuk** (ISTRIM) | 🟡 Medium | Stage 1 | C4 Subcontract | Proposal sent; timer 4d |
+| 13 | **Mike Acosta** (Arquetipo / Stormbringer) | 🔥 High | Stage 2 | Portfolio DD / Fractional ($4k–$7.5k/mo) | Inbound accepted; note sent |
+| 14 | **Utkarsh Jain** (Veris / Stealth) | 🟡 Med-High | Stage 2 | DDIL Edge Arch / Infra ($4k–$7.5k) | Inbound accepted; note drafted |
 
 ---
 
@@ -123,6 +125,20 @@ Stages: 0:Signal -> 1:Outreach -> 2:Replied -> 3:Intro Call -> 4:Proposal -> 5:I
 * **Entity & Market:** Ukraine/EU / Tactical Communications & C4.
 * **Current Status:** 🟡 Stage 1. Proposal delivered.
 * **Target Deal:** Subcontracting Task Orders / Architecture Deliverables ($5,000+).
+
+### 13. Mike Acosta (Arquetipo Studio / Stormbringer AI)
+* **Entity & Market:** Madrid, Spain / EU Sovereign Defense Venture Studio & Certifiable AI (ex-Airbus Chief Engineer, ex-NATO UAS Architect).
+* **Current Status:** 🔥 High Priority (Stage 2). Inbound connection accepted; note sent.
+* **Core Pain Point:** Arquetipo launches European defense-tech ventures needing frontline attrition/EW validation beyond peacetime NATO/Airbus certification; StormEye needs deterministic physical execution layer.
+* **Paywall Gate:** Peer/competitor architect — strictly NO disclosure of HAL/EAL latency budgets, eBPF/LSM Ring-0 gate internals, or free critique of his Stored-Intention architecture before contract & invoice.
+* **Target Deal:** Portfolio Technical Due Diligence ($5,000/venture) or Fractional Principal Architect ($4,000–$7,500/mo).
+
+### 14. Utkarsh Jain (Veris / Stealth Decision Platform)
+* **Entity & Market:** SF Bay Area & New Delhi / Enterprise Cyber-Physical Security (300+ F500/enterprise clients incl. Adani Group) & Stealth high-stakes decision platform.
+* **Current Status:** 🟡 Medium-High (Stage 2). Follows since Nov 2026; inbound connection request received.
+* **Core Pain Point:** Hybrid-cloud security & decision systems go dark during kinetic infrastructure strikes and grid blackouts ("When the Cloud Catches Fire" — Gulf AWS outage); Stealth platform lacks combat-proven DDIL edge architecture.
+* **Paywall Gate:** Serial product builder in stealth — zero free product coaching on offline edge arbitration, multi-bearer failover, or C-UAS sensor fusion during intro call. Gate behind paid SOW.
+* **Target Deal:** DDIL Edge Architecture Sprint ($4,000–$7,500) or Critical Infrastructure Hardening Advisory ($5,000–$7,500/mo).
 
 ---
 
