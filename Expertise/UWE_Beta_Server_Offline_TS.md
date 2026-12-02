@@ -112,3 +112,75 @@
 | **Диск (NVMe)** | **30 GB NVMe SSD** | **150–250 GB NVMe SSD** (Gen4, ≥3000 MB/s read) | Зберігання ваг моделей (`1.5b/3b/7b` + додаткові `14b/32b` + embeddings), rootless контейнерного образу, Git/FTS5 індексу та зашифрованих аудит-логів. |
 | **Мережа / IPC** | `network_mode: none` + UDS або `127.0.0.1` (ported loopback) | Ізольований IPC (UDS / `vsock`) або `127.0.0.1` (≥1 Gbps loopback, <1 ms RTT) | Повна ізоляція від зовнішньої мережі; нульові затримки транспорту між Агентом і Анклавом. |
 | **Контейнерні ліміти** | `--read-only`, `--cap-drop=ALL`, `--tmpfs /tmp:size=1g` | `--gpus all`, `--read-only`, `--cap-drop=ALL`, `--tmpfs /tmp:rw,noexec,nosuid,size=8g`, `ulimit memlock=-1` | Захист периметра анклаву (Zero External Egress), запобігання витоку даних у swap/диск, стабільний пінінг пам'яті під GPU. |
+
+---
+
+## 8. Аудит Дієвості Реалізації та Інженерні Обмеження (Feasibility Audit)
+
+1. **KPI `1–5 секунд` × `5 паралельних потоків` (Бюджет токенів виходу):**
+   - На GPU рівня `RTX 4090` (24 GB) або `NVIDIA L40S` (48 GB) модель `qwen2.5-coder:7b` (Q4_K_M) при `OLLAMA_NUM_PARALLEL=5` забезпечує ~45–70 tok/s на потік (+0.2–0.5 с prefill).
+   - **Синхронний контур (SLA 1–5 с):** жорстко обмежений виходом **≤ 250–350 токенів** (структурований JSON: 6-символьний токен, HAL-інтерфейс, фізичні чеки, посилання на 2–3 прецеденти з `Expertise_Ledger.md`) із використанням Grammar-Constrained JSON Decoding (Ollama JSON Schema).
+   - **Асинхронний контур (SLA 10–30 с):** генерація довгих текстів (1000+ токенів) та виклики Heavy Arbiter (`14b`/`32b`) виносяться у фонову чергу, щоб не блокувати 5-потоковий синхронний KPI.
+   - **Upgrade path для інференсу:** клієнт оркестратора використовує уніфікований локальний HTTP-контракт, що дозволяє без переписування бізнес-логіки замінити `Ollama` (`llama.cpp`) на **`vLLM` (FP8/AWQ)** при зростанні навантаження.
+2. **Модель загроз контейнера на зовнішньому сервері (Threat Model):**
+   - Rootless-контейнер (`--network=none`, `--read-only`, `--cap-drop=ALL`) повністю закриває мережевий периметр, але на сторонньому хості не захищає від `root`-адміністратора хост-ОС.
+   - *Рівень Beta (свій/довірений bare-metal):* ключ анклаву зберігається лише в `tmpfs` (RAM), запечатується через **TPM 2.0** або апаратний **HSM**, swap вимкнено (`mlock`).
+   - *Рівень Enterprise / Banking-Grade:* розгортання всередині **Confidential VM (`AMD SEV-SNP` / `Intel TDX`)** + **NVIDIA H100 Confidential Computing** або на виділеному single-tenant bare-metal сервері у `PCI-DSS / SOC 2 Type II` дата-центрі.
+3. **Криптографічний контракт «Тільки для Агента» та UDS / Ported Loopback:**
+   - **Транспорт:** пріоритетно Unix Domain Socket (`/run/uwe-enclave/enclave.sock`, права `0600`) всередині `--network=none`; підтримка IP — виключно через портований loopback (`127.0.0.1:<port>` або OpenSSH TCP↔UDS тунель `ssh -N -L 127.0.0.1:18443:/run/uwe-enclave/enclave.sock`).
+   - **Криптоконверт:** пара ключів анклаву (`Ed25519` + `X25519`) генерується всередині контейнера; публічний ключ Агента закріплений (pinned) у конфігу анклаву. Кожен запит містить `nonce + timestamp` (захист від replay) і підпис Агента; відповідь шифрується **X25519 + XChaCha20-Poly1305** на публічний ключ Агента та підписується `Ed25519` ключем анклаву.
+   - **Zero-Trust валідація:** анклав обов'язково повторно валідує JSON-пакет від Агента перед інференсом.
+
+---
+
+## 9. Практичний Стек Розробки
+
+| Шар системи | Рекомендований стек | Призначення |
+| :--- | :--- | :--- |
+| **Контейнеризація** | **Podman (rootless)** або **Docker + NVIDIA Container Toolkit** | Ізоляція `--network=none`, `--read-only`, `--cap-drop=ALL`, `--tmpfs /tmp:noexec,nosuid`. |
+| **Ядро Анклаву (API/Gateway)** | **Python 3.12 + FastAPI + Uvicorn (UDS / `127.0.0.1`)** | Нативна робота через `--uds`, асинхронна обробка 5 потоків (`asyncio.Semaphore(5)`). |
+| **Валідація даних і схем** | **Pydantic v2** (`pydantic-core`) | Субмілісекундна строга перевірка JSON, фізичних діапазонів і 6-символьних токенів. |
+| **Криптографія** | **PyNaCl (`libsodium`)**: `Ed25519` + `X25519` + `XChaCha20-Poly1305` | Підпис і шифрування JSON-конверту без самописних криптоалгоритмів. |
+| **Локальний AI-інференс** | **Ollama** (`qwen2.5-coder:1.5b/3b/7b` + `nomic-embed-text` / `bge-m3`) *(upgrade path → `vLLM`)* | Повна офлайн-автономність, JSON Schema structured output, `OLLAMA_NUM_PARALLEL=5`. |
+| **Локальна база знань** | **SQLite 3 (`FTS5` + `sqlite-vec`)** | Єдиний файл БД без окремих векторних серверів; гібридний пошук по 114+ кейсах за <20 мс. |
+| **Парсинг файлів (Offline)** | `pdftotext` (`poppler-utils`) / `PyMuPDF` + `python-docx` | Витяг тексту на стороні Агента перед формуванням валідованого JSON. |
+| **Агент-клієнт (SDK/CLI)** | Окремий пакет **`uwe-agent-sdk`** (Python + `httpx` UDS + `PyNaCl`) | Акумуляція довільних даних → пре-валідація → підпис → UDS/SSH loopback → дешифрування. |
+| **Тестування та KPI QA** | `pytest` + `pytest-asyncio` + **`k6` / `Locust`** | Негативні криптотести (replay/підміна ключа) та стрес-тест 5 потоків (p95 ≤ 5 с). |
+
+---
+
+## 10. Оцінка Витрат (USA Rates + Комерційна Інфраструктура Банківського Рівня)
+
+### 10.1. Бюджет Розробки (CapEx, USA Senior Engineering Rates)
+Базові ставки США: Principal Systems/Security Architect (`$150–$210/год`), Senior Backend/AI Engineer (`$130–$175/год`), Senior DevSecOps/MLOps (`$135–$180/год`).
+
+| Сценарій розробки | Склад робіт | Трудомісткість / Строк | USA Contractor | US Agency (під ключ) |
+| :--- | :--- | :--- | :--- | :--- |
+| **1. Beta MVP** | Rootless контейнер-анклав (UDS + SSH loopback), `Ed25519/X25519`, `Deterministic UWE Validator`, `SQLite FTS5 + sqlite-vec` (114 кейсів), `Ollama` роутер (`1.5b/3b/7b`), `Agent SDK/CLI`, load-тест 5 потоків | **200 – 260 год** *(4–6 тижнів)* | **$27,500 – $46,000** | **$45,000 – $65,000** |
+| **2. Hardened Production (TEE + HSM)** | Усе з MVP + `AMD SEV-SNP / Intel TDX` або `TPM 2.0 / HSM` key sealing, `vLLM` під 5-stream SLA, асинхронний `14b/32b` Arbiter, SIEM/WORM-аудит | **450 – 600 год** *(8–12 тижнів)* | **$68,000 – $105,000** | **$95,000 – $140,000** *(+ pentest $12k–$22k)* |
+
+### 10.2. Комерційно Доступне Захищене Середовище Банківського Рівня (Tier III/IV, PCI-DSS / SOC 2 Type II / FIPS 140-3 HSM)
+
+#### Варіант А: Комерційна оренда (OpEx, США)
+| Конфігурація (24/7) | Склад захищеного середовища | Щомісячний OpEx | Витрати за 1 рік |
+| :--- | :--- | :--- | :--- |
+| **А1. Single-Tenant Bare Metal** *(Equinix Metal / PhoenixNAP / IBM)* | Виділений фізичний сервер (1× L40S 48 GB, 32 vCPU, 128 GB ECC, TPM 2.0, HW Firewall, Private VLAN/VPN) + Managed SOC/WORM | **$1,900 – $3,400 / міс** | **$22,800 – $40,800** |
+| **А2. Banking-Grade Commercial Cloud** *(AWS / Azure / GCP)* | 1× L40S 48 GB (`g6e.2xlarge`) у Private VPC без public IP + HSM-backed KMS + Private Bastion (FIDO2) + SIEM/WORM | **$2,000 – $3,300 / міс** | **$24,000 – $39,600** |
+| **А3. Повний Cloud TEE + Dedicated HSM** *(Confidential Compute)* | 1× **H100 80 GB Confidential (`SEV-SNP/TDX`)** + **Dedicated CloudHSM (`FIPS 140-3 L3`, 1–2 вузли)** + Private VPC + SIEM/WORM | **$4,850 – $7,400 / міс** *(з HA HSM до $8,600)* | **$58,200 – $88,800** |
+
+#### Варіант Б: Власний сервер у Tier III/IV банківському Colocation (Equinix / Digital Realty / CoreSite, США)
+- **Разовий CapEx (залізо):**
+  - *Оптимальний банківський (2U AMD EPYC `SEV-SNP`, 128 GB ECC, RAID-1 SED NVMe, TPM 2.0 + **1× L40S / RTX 6000 Ada 48 GB** + 2× `YubiHSM 2 FIPS` + HW Firewall):* **$15,700 – $23,000**.
+  - *Максимальний банківський (2U EPYC `SEV-SNP` + **1× H100 PCIe 80 GB CC** + `Thales Luna / Entrust nShield` FIPS 140-3 L3 HSM + Enterprise Firewall):* **$52,000 – $78,000**.
+- **Щомісячний OpEx (Colocation):** Locked Quarter/Half Rack (біометрія, охорона, 2N живлення) + приватний канал/Remote Hands + WORM/SIEM = **$950 – $2,100 / міс** (**$11,400 – $25,200 / рік**).
+
+### 10.3. Зведений Бюджет 1-го Року та 24-місячний TCO Інфраструктури (США)
+
+| Профіль реалізації | Розробка (CapEx) | Інфраструктура (1-й рік) | Pentest / Аудит* | **Разом 1-й рік** | **TCO інфра (24 міс)** |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **1. Beta MVP + Оренда Bare Metal/Cloud (L40S)** | $27,500 – $46,000 | $22,800 – $40,800 | $0 *(опц. $10k)* | **$50,300 – $86,800** | $45,600 – $81,600 |
+| **2. Beta MVP + Власний сервер у Tier III/IV Colo (L40S + YubiHSM)** | $27,500 – $46,000 | $27,100 – $48,200 | $0 *(опц. $10k)* | **$54,600 – $94,200** | **$38,500 – $73,400** *(окупність ~14–16 міс)* |
+| **3. Hardened Production + Cloud TEE & Dedicated HSM (H100)** | $68,000 – $105,000 | $58,200 – $88,800 | $12,000 – $22,000 | **$138,200 – $215,800** | $116,400 – $177,600 |
+| **4. Hardened Production + Власний TEE & Enterprise HSM у Colo** | $68,000 – $105,000 | $63,400 – $103,200 | $12,000 – $22,000 | **$143,400 – $230,200** | **$74,800 – $128,400** *(економія $40k–$50k на 2-му році)* |
+
+*\*Опційно: формальна сертифікація `SOC 2 Type II` власної організації поверх сертифікованого ДЦ — додатково `$15,000 – $35,000/рік`.*
