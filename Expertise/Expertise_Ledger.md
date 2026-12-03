@@ -131,6 +131,20 @@ Every entry records the physical medium, UWE Token, tested HAL contract, and arc
 | 112 | **Rheinmetall FV-250 One-Way Effector** | [LinkedIn](https://lnkd.in/p/dVWpB3Hi) / Defence Network | `UAV: AL-PK-DA` | `IPickupDynamicLaunchDirector` & `IStandardMunitionPayloadAdapter` | Deep-strike OWE (<€100k, up to 1,500 km range, 220–230 km/h piston-propeller); carries standard 155-mm artillery shell eliminating bespoke warhead bottlenecks; vehicle-assisted launch from standard pickup bed (~90 km/h) eliminates high-G catapult/JATO shock on commercial electronics; validates UWE Law 2 (Containerization) and Law 3 (Decoupled Lethality). | 2026-12-01 |
 | 113 | **NATO HQ SACT Portable GNSS Jammer Kits (RFP-ACT-SACT-26-101)** | [LinkedIn](https://lnkd.in/p/d2b5TGW4) / NATO HQ SACT Cyberspace Branch | `C4: 11-BT-BA` | `IC4PayloadHost` & `IElectromagneticDenialGovernor` & `IGnssIndependentHoldoverClock` | Canonical C4 taxonomy (`[C_x R_y]-[T_c R_c]-[E_w A_c]`) validation via NATO RFP for 6 portable GNSS & drone-link jammers (JEWCS UK); `1` Man-Portable $C_1$, `1` Rank 1 operator, `B` Base Plan T2 (laptop IP + encrypted SATCOM kill-switch), `T` Tactical Edge, `B` Barrage EW (Phase 2 of 8-phase $E_w$ continuum: band-selectable GNSS L/G/E/B + UxV 400 MHz–6 GHz denial dome with 500m/5km/11km+ steps & 10,000m airspace deconfliction, without `S`/`F`/`I`), `A` AERO SWaP-C ($\ge 4\text{h}$ battery); validates "Any Carrier is a C4 Node" across ship, RIB, USV, vehicle, tripod. | 2026-12-01 |
 | 114 | **Stellar Exploration Interceptor (Jet & Electric C-UAS Family)** | [FB Reel 1161790319522033](https://www.facebook.com/reel/1161790319522033) / UST & TADTE | `UAV: AC-TK-DR` (Jet)<br>`UAV: AC-EK-DR` (200 km/h Electric) | `IIsrToInterceptorCueingGateway` & `IAirborneInterceptionDynamics` | Cooperative C-UAS interceptor family showcased at TADTE Taipei; receives engagement orders and target vectors directly from loitering reconnaissance drones, decoupling persistent sensing from high-speed kinetic interception (UWE Law 3); smallest electric variant (200 km/h / 55.5 m/s) covers head-on/slow targets while turbojet variants close the tail-chase speed deficit against fast 185+ km/h loitering munitions. | 2026-12-01 |
+| 115 | **Dart 250 (Modini)** | [Covert Shores](https://www.hisutton.com) | `UAV: AL-TK-DA` | `ITerrainFollowingAntiRadiationDirector` | UK-designed jet OWE (>250 km, >400 km/h, 25 kg payload); terrain-following + passive ARM EW seeker (Dart 250EW). | 2026-12-03 |
+| 116 | **Nyan** | [Covert Shores](https://www.hisutton.com) | `UAV: AL-TK-DA` | `IMicroTurbojetStrikeDirector` | Ultra-compact Ukrainian $C_1$ jet-planer; micro-turbojet high-speed penetration compressing SHORAD reaction time. | 2026-12-03 |
+| 117 | **Rusty Dagger (AGM-188A ERAM)** | [Covert Shores](https://www.hisutton.com) | `UAV: AM-TK-DA` | `IEwResilientSubsonicStrikeDirector` | Zone 5 Technologies US/UA low-cost subsonic jet-planer (~227 kg / 500 lb class); high-subsonic EW-resilient deep strike. | 2026-12-03 |
+| 118 | **UJ-08 Skyline 300 (UkrJet)** | [Covert Shores](https://www.hisutton.com) | `UAV: AL-TK-DA` | `IHighSubsonicDeepStrikeDirector` | Forward-swept wing, V-tail turbojet OWE (600–800 km/h) derived from UJ-23 Topaz target drone. | 2026-12-03 |
+| 119 | **Peklo** | [Covert Shores](https://www.hisutton.com) | `UAV: AL-TK-DA` | `IBoosterAssistedTurbojetLaunchDirector` | Ukrainian "missile-drone" (~700 km/h, ~700 km range, ~50 kg warhead, ~70% domestic parts), booster-launched. | 2026-12-03 |
+| 120 | **Bars (Bavovna.AI)** | [Covert Shores](https://www.hisutton.com) | `UAV: AL-TK-DO` | `IDualRoleStrikeInterceptorDirector` | Modular jet UAV (450–700+ km/h, 700–1,000 km range, 22–105 kg payload) with AI optical terminal tracking. | 2026-12-03 |
+| 121 | **Ruta Block 1 (Destinus)** | [Covert Shores](https://www.hisutton.com) | `UAV: AM-TK-DO` | `ITercomOpticalTerminalDirector` | Destinus turbojet strike glider (500–800 km/h, >300 km range, 150 kg warhead), RATO launch, TERCOM + EO/IR. | 2026-12-03 |
+| 122 | **Ruta Block 2 (Destinus)** | [Covert Shores](https://www.hisutton.com) | `UAV: AM-TK-DO` | `ILongRangeTercomOpticalDirector` | Scaled Ruta variant (~700 km range, 250 kg warhead) for low-altitude GNSS-denied penetration. | 2026-12-03 |
+| 123 | **FP-5 Flamingo (Fire Point)** | [Covert Shores](https://www.hisutton.com) | `UAV: AH-TK-DR` | `IStrategicTurbofanHeavyStrikeDirector` | Heavy 6t strategic jet-planer (12–14m, AI-25TL turbofan, 850–950 km/h, 1,150 kg warhead, 3,000 km), mesh OITL. | 2026-12-03 |
+| 124 | **Geran-4** | [Covert Shores](https://www.hisutton.com) | `UAV: AM-TK-DO` | `ICompositeAirframeOpticalStrikeDirector` | Purpose-built composite jet OWE (300–400+ km/h, Telefly turbojet) with optical/AI terminal seeker. | 2026-12-03 |
+| 125 | **Filin (NPO Molniya)** | [Covert Shores](https://www.hisutton.com) | `UAV: AM-TK-DA` | `ILowCostCompositeTurbojetDirector` | Low-cost fiberglass/3D-printed jet-planer (up to 800 km/h, 1,200 km range, 50–100 kg warhead). | 2026-12-03 |
+| 126 | **Banderol (S8000, Kronshtadt)** | [Covert Shores](https://www.hisutton.com) | `UAV: AM-TK-DR` | `IAirLaunchedModularCruiseDirector` | Air-launched low-cost jet-planer (~700 km/h, ~500 km range, 150 kg warhead, SW800Pro, relay/SATCOM). | 2026-12-03 |
+| 127 | **Geran-5** | [Covert Shores](https://www.hisutton.com) | `UAV: AM-TK-DA` | `IScaledTurbojetAirframeDirector` | Scaled jet-powered OWE airframe for deep-strike saturation beyond propeller interception envelopes. | 2026-12-03 |
+| 128 | **Geran-5 K5-K** | [Covert Shores](https://www.hisutton.com) | `UAV: AM-TK-DA` | `IHighAltitudeSprintStrikeDirector` | Shortened Geran-5 (~4m, 3m span, TRD-200, 450–1,000 km/h, 6 km ceiling, 90 kg thermobaric warhead). | 2026-12-03 |
 
 ---
 
@@ -2297,6 +2311,132 @@ When processing a new link via `/exprt <URL>`, append the findings using this fo
   * **200 km/h Electric Closure Limit:** 55.5 m/s cruise limits the smallest electric variant to slow multirotors or head-on engagements, requiring turbojet (`T`) variants for tail-chasing 185+ km/h strike drones.
   * **ISR-to-Interceptor Link Vulnerability:** EW jamming of the cueing relay demands autonomous onboard terminal optical tracking over the final engagement window.
 * **Architectural Lesson for UWE:** Validates UWE Law 3 (Hardware Abstraction & Decoupled Lethality) in C-UAS defense: separating persistent ISR loiterers from high-speed expendable interceptors maximizes interceptor mass fraction while scaling cleanly from 200 km/h electric to turbojet tiers.
+
+---
+
+### Case Study #115: Dart 250 (Modini Jet-Planer / OWE)
+* **Target Source:** [Covert Shores](https://www.hisutton.com) — *Jet Drones / Low-Cost Cruise Missiles*
+* **Date Analyzed:** 2026-12-03
+* **UWE 6-Character Token:** `UAV: AL-TK-DA`
+* **HAL Contract:** `ITerrainFollowingAntiRadiationDirector` — executes low-altitude terrain-following penetration (>250 km, >400 km/h) and passive RF homing (Dart 250EW) onto hostile EW/radar emitters with a 25 kg warhead.
+* **Lesson:** De-noises "cruise missile" into an attritable $C_1/C_2$ jet-planer; passive ARM homing turns enemy EW into a terminal beacon.
+
+---
+
+### Case Study #116: Nyan (Compact Ukrainian Jet-Planer)
+* **Target Source:** [Covert Shores](https://www.hisutton.com) — *Jet Drones / Low-Cost Cruise Missiles*
+* **Date Analyzed:** 2026-12-03
+* **UWE 6-Character Token:** `UAV: AL-TK-DA`
+* **HAL Contract:** `IMicroTurbojetStrikeDirector` — governs micro-turbojet cruise and terminal dive on an ultra-compact $C_1$ low-RCS airframe.
+* **Lesson:** Minimal frontal cross-section and high subsonic speed compress mobile SHORAD/FPV intercept reaction windows to seconds.
+
+---
+
+### Case Study #117: Rusty Dagger (AGM-188A ERAM Jet-Planer)
+* **Target Source:** [Covert Shores](https://www.hisutton.com) — *Jet Drones / Low-Cost Cruise Missiles*
+* **Date Analyzed:** 2026-12-03
+* **UWE 6-Character Token:** `UAV: AM-TK-DA`
+* **HAL Contract:** `IEwResilientSubsonicStrikeDirector` — governs air- and ground-launched (~227 kg / 500 lb) high-subsonic penetration with EW-resilient INS/GNSS navigation.
+* **Lesson:** Bridges smart-bomb mass economics and cruise-missile reach in a standardized $C_2/C_3$ container.
+
+---
+
+### Case Study #118: UJ-08 Skyline 300 (UkrJet Jet-Planer)
+* **Target Source:** [Covert Shores](https://www.hisutton.com) — *Jet Drones / Low-Cost Cruise Missiles*
+* **Date Analyzed:** 2026-12-03
+* **UWE 6-Character Token:** `UAV: AL-TK-DA`
+* **HAL Contract:** `IHighSubsonicDeepStrikeDirector` — manages forward-swept wing and V-tail control surfaces across 600–800 km/h turbojet transit.
+* **Lesson:** Repurposing target-drone aerodynamics (UJ-23 Topaz) accelerates mass-producible jet-planer deployment.
+
+---
+
+### Case Study #119: Peklo (Booster-Launched Ukrainian Jet-Planer)
+* **Target Source:** [Covert Shores](https://www.hisutton.com) — *Jet Drones / Low-Cost Cruise Missiles*
+* **Date Analyzed:** 2026-12-03
+* **UWE 6-Character Token:** `UAV: AL-TK-DA`
+* **HAL Contract:** `IBoosterAssistedTurbojetLaunchDirector` — synchronizes ground booster separation with turbojet spool-up for ~700 km/h, ~700 km strikes (~50 kg warhead).
+* **Lesson:** ~70% domestic COTS/industrial componentization validates UWE Law 2 & Law 3 attrition economics.
+
+---
+
+### Case Study #120: Bars (Bavovna.AI Modular Jet-Planer)
+* **Target Source:** [Covert Shores](https://www.hisutton.com) — *Jet Drones / Low-Cost Cruise Missiles*
+* **Date Analyzed:** 2026-12-03
+* **UWE 6-Character Token:** `UAV: AL-TK-DO`
+* **HAL Contract:** `IDualRoleStrikeInterceptorDirector` — abstracts 22–105 kg modular payload across 450–700+ km/h cruise (700–1,000 km) with edge-AI optical terminal tracking.
+* **Lesson:** Modular jet chassis serves both deep strike and high-speed counter-jet interception.
+
+---
+
+### Case Study #121: Ruta Block 1 (Destinus Jet-Planer)
+* **Target Source:** [Covert Shores](https://www.hisutton.com) — *Jet Drones / Low-Cost Cruise Missiles*
+* **Date Analyzed:** 2026-12-03
+* **UWE 6-Character Token:** `UAV: AM-TK-DO`
+* **HAL Contract:** `ITercomOpticalTerminalDirector` — governs Destinus T150 turbojet RATO launch, low-altitude TERCOM navigation (>300 km, 500–800 km/h), and EO/IR terminal lock (150 kg warhead).
+* **Lesson:** Decouples runway dependency via RATO while sustaining GNSS-denied low-level penetration.
+
+---
+
+### Case Study #122: Ruta Block 2 (Destinus Extended Jet-Planer)
+* **Target Source:** [Covert Shores](https://www.hisutton.com) — *Jet Drones / Low-Cost Cruise Missiles*
+* **Date Analyzed:** 2026-12-03
+* **UWE 6-Character Token:** `UAV: AM-TK-DO`
+* **HAL Contract:** `ILongRangeTercomOpticalDirector` — scales airframe fuel/payload envelope to ~700 km range and 250 kg warhead under identical TERCOM + EO/IR HAL contracts.
+* **Lesson:** Proves aerodynamic scaling within the same `UAV: AM-TK-DO` token family.
+
+---
+
+### Case Study #123: FP-5 Flamingo (Fire Point Strategic Jet-Planer)
+* **Target Source:** [Covert Shores](https://www.hisutton.com) — *Jet Drones / Low-Cost Cruise Missiles*
+* **Date Analyzed:** 2026-12-03
+* **UWE 6-Character Token:** `UAV: AH-TK-DR`
+* **HAL Contract:** `IStrategicTurbofanHeavyStrikeDirector` — governs 6t airframe (12–14m, AI-25TL turbofan, 850–950 km/h, 3,000 km range, 1,150 kg warhead) with INS/GNSS and mesh relay OITL terminal feed.
+* **Lesson:** Heavy $C_3/C_4$ expendable turbofan jet-planer replaces multi-million strategic cruise missiles at fraction of cost.
+
+---
+
+### Case Study #124: Geran-4 (Composite Turbojet OWE)
+* **Target Source:** [Covert Shores](https://www.hisutton.com) — *Jet Drones / Low-Cost Cruise Missiles*
+* **Date Analyzed:** 2026-12-03
+* **UWE 6-Character Token:** `UAV: AM-TK-DO`
+* **HAL Contract:** `ICompositeAirframeOpticalStrikeDirector` — governs purpose-built low-RCS composite jet airframe (300–400+ km/h, Telefly turbojet) with optical/AI terminal seeker.
+* **Lesson:** Adversary transition from propeller delta wings to dedicated jet-planer geometry compresses defender reaction times.
+
+---
+
+### Case Study #125: Filin (NPO Molniya Low-Cost Jet-Planer)
+* **Target Source:** [Covert Shores](https://www.hisutton.com) — *Jet Drones / Low-Cost Cruise Missiles*
+* **Date Analyzed:** 2026-12-03
+* **UWE 6-Character Token:** `UAV: AM-TK-DA`
+* **HAL Contract:** `ILowCostCompositeTurbojetDirector` — manages fiberglass/carbon + 3D-printed airframe up to 800 km/h, 1,200 km range, 50–100 kg warhead.
+* **Lesson:** Additive manufacturing and COTS turbojets industrialize high-subsonic saturation raids.
+
+---
+
+### Case Study #126: Banderol (S8000 Kronshtadt Air-Launched Jet-Planer)
+* **Target Source:** [Covert Shores](https://www.hisutton.com) — *Jet Drones / Low-Cost Cruise Missiles*
+* **Date Analyzed:** 2026-12-03
+* **UWE 6-Character Token:** `UAV: AM-TK-DR`
+* **HAL Contract:** `IAirLaunchedModularCruiseDirector` — manages air-launched separation (~700 km/h, ~500 km range, 150 kg warhead, SW800Pro turbojet) with radio/SATCOM relay link.
+* **Lesson:** Air-launching cheap 3D-printed jet-planers bypasses ground booster logistics and extends standoff release envelopes.
+
+---
+
+### Case Study #127: Geran-5 (Scaled Turbojet OWE)
+* **Target Source:** [Covert Shores](https://www.hisutton.com) — *Jet Drones / Low-Cost Cruise Missiles*
+* **Date Analyzed:** 2026-12-03
+* **UWE 6-Character Token:** `UAV: AM-TK-DA`
+* **HAL Contract:** `IScaledTurbojetAirframeDirector` — governs scaled turbojet OWE airframe for deep-strike saturation beyond mobile gun and slow propeller interceptor envelopes.
+* **Lesson:** Forces defender transition from mobile machine-gun teams to high-speed jet/rocket C-UAS interceptors (`UAV: AC-TK-DR`).
+
+---
+
+### Case Study #128: Geran-5 K5-K (High-Altitude Sprint Jet-Planer)
+* **Target Source:** [Covert Shores](https://www.hisutton.com) — *Jet Drones / Low-Cost Cruise Missiles*
+* **Date Analyzed:** 2026-12-03
+* **UWE 6-Character Token:** `UAV: AM-TK-DA`
+* **HAL Contract:** `IHighAltitudeSprintStrikeDirector` — manages shortened ~4m airframe (3m span, TRD-200 turbojet, 450–1,000 km/h, 6 km ceiling) delivering a 90 kg thermobaric warhead.
+* **Lesson:** High-altitude (6 km) high-speed (up to 1,000 km/h) flight profiles defeat low-altitude acoustic/visual C-UAS picket lines.
 
 
 
