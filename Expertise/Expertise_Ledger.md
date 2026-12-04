@@ -145,6 +145,7 @@ Every entry records the physical medium, UWE Token, tested HAL contract, and arc
 | 126 | **Banderol (S8000, Kronshtadt)** | [Covert Shores](https://www.hisutton.com) | `UAV: AM-TK-DR` | `IAirLaunchedModularCruiseDirector` | Air-launched low-cost jet-planer (~700 km/h, ~500 km range, 150 kg warhead, SW800Pro, relay/SATCOM). | 2026-12-03 |
 | 127 | **Geran-5** | [Covert Shores](https://www.hisutton.com) | `UAV: AM-TK-DA` | `IScaledTurbojetAirframeDirector` | Scaled jet-powered OWE airframe for deep-strike saturation beyond propeller interception envelopes. | 2026-12-03 |
 | 128 | **Geran-5 K5-K** | [Covert Shores](https://www.hisutton.com) | `UAV: AM-TK-DA` | `IHighAltitudeSprintStrikeDirector` | Shortened Geran-5 (~4m, 3m span, TRD-200, 450–1,000 km/h, 6 km ceiling, 90 kg thermobaric warhead). | 2026-12-03 |
+| 129 | **KBP International GRYF (C-UAS Mothership)** | [LinkedIn](https://lnkd.in/p/eu93yyCh) / Future Forces Forum | `UAV: AM-PC-PR` | `IAirborneMothershipCarrier` & `IParasiteInterceptorReleaseDirector` | Czech 200 kg canard piston-pusher UAV (6.4m span, 150 km/h, 12h endurance, ~500 km range) carrying 50 kg across 4 hardpoints (Odin interceptors or light missiles); decouples 12h piston loiter from high-C terminal interceptor sprint (UWE Law 3). | 2026-12-04 |
 
 ---
 
@@ -2437,6 +2438,15 @@ When processing a new link via `/exprt <URL>`, append the findings using this fo
 * **UWE 6-Character Token:** `UAV: AM-TK-DA`
 * **HAL Contract:** `IHighAltitudeSprintStrikeDirector` — manages shortened ~4m airframe (3m span, TRD-200 turbojet, 450–1,000 km/h, 6 km ceiling) delivering a 90 kg thermobaric warhead.
 * **Lesson:** High-altitude (6 km) high-speed (up to 1,000 km/h) flight profiles defeat low-altitude acoustic/visual C-UAS picket lines.
+
+---
+
+### Case Study #129: KBP International GRYF (C-UAS Mothership UAV)
+* **Target Source:** [LinkedIn Post](https://www.linkedin.com/posts/czech-firm-kbp-international-showed-off-gryf-share-7519357479684567041-lH6N/) (`https://lnkd.in/p/eu93yyCh`) / Future Forces Forum Prague
+* **Date Analyzed:** 2026-12-04
+* **UWE 6-Character Token:** `UAV: AM-PC-PR`
+* **HAL Contract:** `IAirborneMothershipCarrier` & `IParasiteInterceptorReleaseDirector` — governs 12h piston-cruise picket loiter, asymmetric 4-hardpoint roll-trim compensation during Odin interceptor release, and airborne relay target handoff.
+* **Lesson:** Validates UWE Law 3 (Decoupled Lethality) in C-UAS: pairing a 12h piston mothership (150 km/h, 200 kg MTOW, 50 kg payload) with air-launched sprint interceptors eliminates ground-climb energy waste and extends radar/radio horizon.
 
 
 
