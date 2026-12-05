@@ -1,23 +1,26 @@
-🏷️ UWE COMPOSITE TOPONOMY (CARRIER + C4):
-UAV: AM-PS-PR + C4: 12-MT-MB (lab rig: UCV: CL-ES-MR)
+Huge thanks to the NUAA & HKUST team for A2A-UAV (105k samples, 5 modalities)—a brilliant stress-test for UWE C4!
 
+🏷️ UWE TOPONOMY: UAV: AM-PS-PR + C4: 12-MT-MB (lab rig: UCV: CL-ES-MR)
 CARRIER [UAV: AM-PS-PR]:
-• A (Atmospheric) — high-altitude picket.
-• M (Medium C2) — wing with 1-2 kW generator.
-• P (Piston ICE) — piston engine (10-12+ hr).
-• S (Sensor Suite) — RGB, LWIR, 360 Pano, RF, 77 GHz.
-• P (Patrol Picket) — C-UAS early-warning patrol.
-• R (Relay Link) — cueing to interceptors.
+• A — Atmospheric picket
+• M — Medium 1-2 kW wing
+• P — Piston 12+ hr
+• S — 5 sensors (RGB/LWIR/Pano/RF/77GHz)
+• P — C-UAS Patrol
+• R — Relay cueing
 
 ONBOARD C4 [C4: 12-MT-MB]:
-• 1 (C1 Pod) — modular airborne compute crate.
-• 2 (Rank 2) — automated sector fusion.
-• M (Clustered Mesh) — COFDM/MIMO 300 km mesh.
-• T (Tactical Relay) — airborne routing node.
-• M (Multi-Spectral EW) — spectral filtering & EW defense.
-• B (BARRACUDA Ac:B) — ~300 W (3,500 TFLOPS FP4).
+• 1 — C1 pod
+• 2 — Rank 2 fusion
+• M — 300 km Mesh
+• T — Tactical router
+• M — Spectral/EW filter
+• B — BARRACUDA Ac:B (~300W, 3,500 TFLOPS FP4)
 
-🎯 AUDIT OF A2A-UAV (arXiv:2611.21311v1):
-Running this FP32 pipeline live (18 Pano R-CNN tiles + 500 MB/s IQ = ~13.3 TFLOPs/sweep, ~397 TFLOPS at 30 fps) needs ground racks Ac:D/E (2.4-10 kW), while 250 ms soft sync causes 20-60 m smear. In UWE, load is elastic: the heavy relay (UAV + C4 Ac:B) runs PPS-synced FP4 ROI triage onboard and offloads heavy classification down the mesh to Ac:D/E nodes.
+⚠️ ACADEMIC PIPELINE CAVEATS:
+1. The Airborne FP32 Illusion: 18 Pano R-CNN tiles + PNGs from 500 MB/s IQ cost ~13.3 TFLOPs/sweep. Even at 4 Hz this requires ~152 TFLOPS FP32 (Ac:C, 600W), and at 30 fps demands ground racks Ac:D/E (2.4-10 kW)—a 19x-140x deficit on Ac:A (Thor, 8.06 TFLOPS FP32)!
+2. Soft 250 ms sync smears fast threats by 20-60 m.
+
+🟢 UWE ARCHITECTURE: In-memory DSP, PPS-synced FP4 + radar ROI-gating on the relay (Ac:A/B), elastically offloading heavy classification down the mesh to Ac:D/E nodes.
 
 ⚡ HAL: IHardwareTriggerTimeSyncGovernor & IC4ElasticComputeOffloadGovernor.
