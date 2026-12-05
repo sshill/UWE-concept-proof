@@ -146,6 +146,7 @@ Every entry records the physical medium, UWE Token, tested HAL contract, and arc
 | 127 | **Geran-5** | [Covert Shores](https://www.hisutton.com) | `UAV: AM-TK-DA` | `IScaledTurbojetAirframeDirector` | Scaled jet-powered OWE airframe for deep-strike saturation beyond propeller interception envelopes. | 2026-12-03 |
 | 128 | **Geran-5 K5-K** | [Covert Shores](https://www.hisutton.com) | `UAV: AM-TK-DA` | `IHighAltitudeSprintStrikeDirector` | Shortened Geran-5 (~4m, 3m span, TRD-200, 450–1,000 km/h, 6 km ceiling, 90 kg thermobaric warhead). | 2026-12-03 |
 | 129 | **KBP International GRYF (C-UAS Mothership)** | [LinkedIn](https://lnkd.in/p/eu93yyCh) / Future Forces Forum | `UAV: AM-PC-PR` | `IAirborneMothershipCarrier` & `IParasiteInterceptorReleaseDirector` | Czech 200 kg canard piston-pusher UAV (6.4m span, 150 km/h, 12h endurance, ~500 km range) carrying 50 kg across 4 hardpoints (Odin interceptors or light missiles); decouples 12h piston loiter from high-C terminal interceptor sprint (UWE Law 3). | 2026-12-04 |
+| 130 | **NUAA & HKUST A2A-UAV (Multimodal Air-to-Air Sensing Platform & Dataset)** | `arXiv:2611.21311v1` ([GitHub](https://github.com/lht-research/A2A-UAV)) | `UAV: AM-PS-PR` + `C4: 12-MT-MB`<br>*(vs. lab rig `UCV: CL-ES-MR`)* | `IHardwareTriggerTimeSyncGovernor` & `IC4ElasticComputeOffloadGovernor` | 5-modality air-to-air dataset (105,294 samples, 209,539 boxes; HAROGIC NXM-60 2.42 GHz @ 500 MB/s IQ, TI IWR1843AOP 77 GHz, Skydroid C12 RGB/LWIR, Insta360 X5 5.7K Pano); naive FP32 pipeline (~13.3 TFLOPs/sweep, ~397 TFLOPS @ 30 fps) demands ground rack `Ac:D/E` (2.4–10 kW) while 4 Hz (250 ms) soft sync induces 20–60m spatial smear at combat closure speeds; UWE solves this via composite heavy airborne relay (`UAV: AM-PS-PR` + `C4: 12-MT-MB`, `Ac:B` ~300W / 3,500 TFLOPS FP4) executing PPS-synced FP4 ROI/STFT triage onboard and elastically offloading heavy multi-tile classification down the 300 km mesh to `Ac:D/E` nodes. | 2026-12-05 |
 
 ---
 
@@ -2447,6 +2448,27 @@ When processing a new link via `/exprt <URL>`, append the findings using this fo
 * **UWE 6-Character Token:** `UAV: AM-PC-PR`
 * **HAL Contract:** `IAirborneMothershipCarrier` & `IParasiteInterceptorReleaseDirector` — governs 12h piston-cruise picket loiter, asymmetric 4-hardpoint roll-trim compensation during Odin interceptor release, and airborne relay target handoff.
 * **Lesson:** Validates UWE Law 3 (Decoupled Lethality) in C-UAS: pairing a 12h piston mothership (150 km/h, 200 kg MTOW, 50 kg payload) with air-launched sprint interceptors eliminates ground-climb energy waste and extends radar/radio horizon.
+
+---
+
+### Case Study #130: NUAA & HKUST A2A-UAV (Multimodal Air-to-Air Sensing Platform & Dataset)
+* **Target Source:** `arXiv:2611.21311v1 [cs.CV]` ([Local PDF](file:///home/hills/Documents/UWS/Expertise/comments/1796154790939.pdf) / [GitHub](https://github.com/lht-research/A2A-UAV)) — *A2A-UAV: A Multimodal Air-to-Air Dataset for UAV Detection and Identification* (NUAA Nanjing & HKUST Hong Kong)
+* **Date Analyzed:** 2026-12-05
+* **UWE Composite Toponomy (Operational Target vs. Lab Rig):**
+  * **Operational Heavy Airborne Relay (Carrier + Onboard C4 Node):** `UAV: AM-PS-PR` + `C4: 12-MT-MB` (`Ac:B` BARRACUDA ~300W / 3,500 TFLOPS FP4)
+  * **Academic Data-Logging Multirotor Rig:** `UCV: CL-ES-MR`
+* **Hardware Abstraction Layer (HAL) Contract:**
+  * **Interfaces:** `IHardwareTriggerTimeSyncGovernor` & `IC4ElasticComputeOffloadGovernor`
+  * **One-Sentence Definition:** *"Airborne C4 relay nodes mounted on invariant UAV carriers (`UAV: AM-PS-PR` + `C4: 12-MT-MB`) require IHardwareTriggerTimeSyncGovernor for sub-millisecond PPS strobe alignment across 5 modalities and IC4ElasticComputeOffloadGovernor to dynamically partition workload—executing wire-rate FP4 ROI/STFT triage on local Ac:A/B silicon while elastically offloading heavy multi-tile classification over the 300 km mesh to higher-tier Ac:D/E ground command nodes."*
+* **Physical Advantages of Dataset Architecture (🟢):**
+  * **Five-Modality Air-to-Air Coverage:** Time-indexed RGB (`1280×720`), 360° panoramic (`5760×2880` @ 30 fps), LWIR (`384×288`, 8–14 µm), RF time-frequency (`2.42 GHz`, 125 MSa/s), and 77 GHz FMCW radar (`3.32 GHz` BW, 20 Hz) across 105,294 day/night samples (209,539 manual boxes).
+  * **Small-Target & Protocol Granularity:** Quantifies micro-pixel IoU fragility (86% RGB boxes `<32×32 px`, median `18×18 px` where a 3 px shift drops IoU to `0.53`) and intra-protocol RF ambiguity across 13 DJI models (`69.32%` accuracy; `32.79%` of errors from 3 identical Mini 4 Pro units; `38.92%` Air 3 $\rightarrow$ Air 3S confusion on DJI O4).
+* **Cyber-Physical & SWaP-C Bottlenecks (🔴):**
+  * **FP32 Compute & I/O Wall:** Naive execution of 18 panoramic R-CNN tiles (`1280×1280`) + RGB (`1706×960`) + `500 MB/s` IQ STFT (~`2.08 GB/s` raw DMA, `~13.32 TFLOPs FP32/sweep`) demands `~152 TFLOPS FP32` peak (`Ac:C` 600W) even at `4 Hz` and `~1,130 TFLOPS FP32` (`Ac:D/E` 2.4–10 kW ground racks) at `30 fps`, rendering onboard multirotor execution impossible without quantization and ROI culling.
+  * **Temporal Smear at Combat Closure Speeds:** Soft `4 Hz` (`250 ms`) sync and `±120 ms` radar pairing smear fast aerial threats ($V_{\text{rel}} = 80\text{--}250\text{ m/s}$) across **19–60 meters**, invalidating kinetic fire-control without sub-millisecond hardware PPS strobing.
+  * **2.42 GHz DJI Monoculture & Hover Endurance Trap:** Fixed `2.3575–2.4825 GHz` span is blind to sub-GHz FHSS, fiber-optic spools, and RF-silent autonomous OWEs, while hovering a multirotor under ~75W sensor draw plus compute exhausts batteries in `<25 min`.
+* **Architectural Lesson for UWE:** Validates UWE's composite Carrier + C4 Node doctrine (`UAV` + `C4`) and **Elastic Hierarchical Compute Delegation**: airborne perception must never be modeled as a static monolithic FP32 load trapped on one airframe. Mounting a `C4: 12-MT-MB` (`Ac:B` ~300W) module onto a 12-hour piston fixed-wing picket (`UAV: AM-PS-PR`) enables onboard sub-ms PPS gating and FP4 ROI/CFAR pre-filtering while dynamically delegating heavy multi-frame/open-set RF-visual inference down the tactical mesh to `Ac:D/E` (`2.4–10 kW`) C2/C3 command nodes, passing only compact 3D intercept vectors to expendable kinetic actuators.
+
 
 
 
