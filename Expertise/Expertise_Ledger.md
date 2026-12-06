@@ -147,6 +147,7 @@ Every entry records the physical medium, UWE Token, tested HAL contract, and arc
 | 128 | **Geran-5 K5-K** | [Covert Shores](https://www.hisutton.com) | `UAV: AM-TK-DA` | `IHighAltitudeSprintStrikeDirector` | Shortened Geran-5 (~4m, 3m span, TRD-200, 450–1,000 km/h, 6 km ceiling, 90 kg thermobaric warhead). | 2026-12-03 |
 | 129 | **KBP International GRYF (C-UAS Mothership)** | [LinkedIn](https://lnkd.in/p/eu93yyCh) / Future Forces Forum | `UAV: AM-PC-PR` | `IAirborneMothershipCarrier` & `IParasiteInterceptorReleaseDirector` | Czech 200 kg canard piston-pusher UAV (6.4m span, 150 km/h, 12h endurance, ~500 km range) carrying 50 kg across 4 hardpoints (Odin interceptors or light missiles); decouples 12h piston loiter from high-C terminal interceptor sprint (UWE Law 3). | 2026-12-04 |
 | 130 | **NUAA & HKUST A2A-UAV (Multimodal Air-to-Air Sensing Platform & Dataset)** | `arXiv:2611.21311v1` ([GitHub](https://github.com/lht-research/A2A-UAV)) | `UAV: AM-PS-PR` + `C4: 12-MT-MB`<br>*(vs. lab rig `UCV: CL-ES-MR`)* | `IHardwareTriggerTimeSyncGovernor` & `IC4ElasticComputeOffloadGovernor` | 5-modality air-to-air dataset (105,294 samples, 209,539 boxes; HAROGIC NXM-60 2.42 GHz @ 500 MB/s IQ, TI IWR1843AOP 77 GHz, Skydroid C12 RGB/LWIR, Insta360 X5 5.7K Pano); naive FP32 pipeline (~13.3 TFLOPs/sweep, ~397 TFLOPS @ 30 fps) demands ground rack `Ac:D/E` (2.4–10 kW) while 4 Hz (250 ms) soft sync induces 20–60m spatial smear at combat closure speeds; UWE solves this via composite heavy airborne relay (`UAV: AM-PS-PR` + `C4: 12-MT-MB`, `Ac:B` ~300W / 3,500 TFLOPS FP4) executing PPS-synced FP4 ROI/STFT triage onboard and elastically offloading heavy multi-tile classification down the 300 km mesh to `Ac:D/E` nodes. | 2026-12-05 |
+| 131 | **European Defence T&E Autonomy & U.S. DOT&E Oversight (`GAO-15-503` / Tim De Zitter)** | [LinkedIn](https://lnkd.in/p/de4wtt-Z) (`ugcPost-7534522873319698432`) & `GAO-15-503` | `C4: 12-BT-MC`<br>*(SDTS precedent: `USV: DF-PK-MR`)* | `ISovereignTelemetryTapGateway` & `IOperationalTaxonomyPassport` | Belgian MoD lifecycle analysis contrasting European DTEB (>400 ranges without wartime priority access) and post-fielding OEM black-box data lock-in against U.S. DOT&E oversight (vindicated in 10/10 GAO-15-503 disputes: DDG-51 SDTS, F-35 $491M EWIIP, G/ATOR GaAs->GaN, Paladin PIM); validates UWE's vendor-independent 6-character taxonomy bridging acquisition acceptance and plug-and-play national/coalition combat employment without owning physical ranges. | 2026-12-06 |
 
 ---
 
@@ -2468,6 +2469,26 @@ When processing a new link via `/exprt <URL>`, append the findings using this fo
   * **Temporal Smear at Combat Closure Speeds:** Soft `4 Hz` (`250 ms`) sync and `±120 ms` radar pairing smear fast aerial threats ($V_{\text{rel}} = 80\text{--}250\text{ m/s}$) across **19–60 meters**, invalidating kinetic fire-control without sub-millisecond hardware PPS strobing.
   * **2.42 GHz DJI Monoculture & Hover Endurance Trap:** Fixed `2.3575–2.4825 GHz` span is blind to sub-GHz FHSS, fiber-optic spools, and RF-silent autonomous OWEs, while hovering a multirotor under ~75W sensor draw plus compute exhausts batteries in `<25 min`.
 * **Architectural Lesson for UWE:** Validates UWE's composite Carrier + C4 Node doctrine (`UAV` + `C4`) and **Elastic Hierarchical Compute Delegation**: airborne perception must never be modeled as a static monolithic FP32 load trapped on one airframe. Mounting a `C4: 12-MT-MB` (`Ac:B` ~300W) module onto a 12-hour piston fixed-wing picket (`UAV: AM-PS-PR`) enables onboard sub-ms PPS gating and FP4 ROI/CFAR pre-filtering while dynamically delegating heavy multi-frame/open-set RF-visual inference down the tactical mesh to `Ac:D/E` (`2.4–10 kW`) C2/C3 command nodes, passing only compact 3D intercept vectors to expendable kinetic actuators.
+
+---
+
+### Case Study #131: European Defence T&E Autonomy & U.S. DOT&E Oversight (`GAO-15-503` / Tim De Zitter)
+* **Target Source:** [LinkedIn Post](https://www.linkedin.com/posts/tim-de-zitter_dod-operational-testing-ugcPost-7534522873319698432-jAJx/) (`https://lnkd.in/p/de4wtt-Z`) by Tim De Zitter (Belgian MoD Lifecycle Manager) & U.S. GAO Report `GAO-15-503` (*DOD Operational Testing*)
+* **Date Analyzed:** 2026-12-06
+* **UWE 6-Character Tokens:**
+  * **Sovereign Mobile T&E Telemetry & EW Audit Node:** `C4: 12-BT-MC` (`Ac:C` CYCLONE 600W)
+  * **Unmanned Self-Defense Test Ship Benchmark (`GAO-15-503` p. 17):** `USV: DF-PK-MR`
+* **Hardware Abstraction Layer (HAL) Contract:**
+  * **Interfaces:** `ISovereignTelemetryTapGateway` & `IOperationalTaxonomyPassport`
+  * **One-Sentence Definition:** *"Lifecycle sovereignty requires ISovereignTelemetryTapGateway to mandate a MoD-owned raw deterministic telemetry tap bypassing OEM black-box filters during in-service fault investigations, coupled with IOperationalTaxonomyPassport so any platform earning its vendor-independent 6-character UWE index transitions seamlessly from acceptance testing into national and allied combat C2."*
+* **Institutional & Cyber-Physical Advantages of Independent Oversight (🟢):**
+  * **10/10 Empirical Vindication (`GAO-15-503`):** Across 454 DoD programs (42 disputed), GAO confirmed DOT&E had substantive grounds in all 10 audited cases—blocking paper workarounds (Paladin IED "cleared routes"), enforcing semiconductor re-qualification (`GaAs -> GaN` on G/ATOR), funding `$491M` EW threat emitters (F-35 EWIIP), and requiring unmanned live-fire surrogates (`$320M–$470M` SDTS for DDG-51 Flight III).
+  * **Dual-Use Acceptance-to-Operations Taxonomy:** While UWE does not supply physical test ranges, its vendor-independent 6-character physical matrix serves both as an objective acceptance yardstick and as a direct operational C2 token across local and coalition doctrines.
+* **European Procurement & Lifecycle Vulnerabilities Identified (🔴):**
+  * **Post-Fielding OEM Evidence Lock-In:** Without contractual sovereign bus taps (`B`), armed forces depend on the manufacturer's proprietary logs to prove a manufacturer's own technical or safety defect.
+  * **Illusion of Shared Range Capacity (EDA DTEB):** Cataloguing `>400` public European test facilities provides zero assured priority access when multiple allies face simultaneous wartime surge demands.
+* **Architectural Lesson for UWE:** Confirms that strategic autonomy in defense procurement begins with **vendor-independent cyber-physical arbitration**: separating physical envelope verification from OEM marketing via the 6-character UWE operational index (`IOperationalTaxonomyPassport`) and mandating sovereign telemetry taps (`ISovereignTelemetryTapGateway`) eliminates vendor lock-in across both weapon acceptance and live coalition operations.
+
 
 
 
