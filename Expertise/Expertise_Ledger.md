@@ -2540,3 +2540,14 @@ When processing a new link via `/exprt <URL>`, append the findings using this fo
 
 
 
+
+---
+
+### Case #134: Tim De Zitter — C-UAS Detection Legality & UWE Full-Lifecycle Architecture
+* **Date:** `2026-12-10`
+* **Source:** [LinkedIn Post (`7536423158816501760`)](https://lnkd.in/p/d2FicMcM) — *«Detecting a drone is not a single legal activity»* (analyzing US DOJ OLC 24 Nov 2026 55-page opinion on Pen-Trap Statute & Wiretap Act).
+* **Domain / Scope:** `C4 / C-UAS` (Full-Lifecycle Counter-Unmanned Threat Governance).
+* **Hardware Abstraction Layer (HAL) Contract:**
+  * **Interfaces:** `ISensorModalityGate` & `ILifecycleComplianceAudit`
+  * **One-Sentence Definition:** *"Full-lifecycle C-UAS architecture requires `ISensorModalityGate` to physically isolate independent kinematic/EO/IR/radar observation from RF/COMINT content interception, coupled with `ILifecycleComplianceAudit` to cryptographically seal sensor configurations and data-retention postures across every OTA software update."*
+* **Architectural Lesson for UWE:** Validates that **UWE** is not a point sensor or effector, but an end-to-end **full-lifecycle** counter-unmanned-threat system (`Detect -> Tokenize -> ROE Gate -> Intercept -> Forensic/OTA Audit`) where software updates cannot silently alter legal or operational posture behind an unchanged operator UI.
