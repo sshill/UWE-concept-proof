@@ -2562,3 +2562,22 @@ When processing a new link via `/exprt <URL>`, append the findings using this fo
   * **Interface:** `IPlatformMissionContract`
   * **One-Sentence Definition:** *"Operational integration across diverse unmanned fleets requires `IPlatformMissionContract` to decouple invariant domain chassis (`UCV`/`UAV`/`USV`/`UGV`) from mission/doctrine decorators (e.g., `OWM` loitering strike vs. `ISR`), unifying procurement and C4 dispatch under a deterministic 6-character UWE token."*
 * **Architectural Lesson for UWE:** Confirms that rejecting "one universal platform" is necessary but insufficient without a **unified HAL and 6-character taxonomy**; otherwise, "FPV" and "loitering munition" remain fragmented procurement silos instead of interchangeable cyber-physical executors.
+
+---
+
+### Case #136: MARESCO MAR-01 — Greek Man-Portable 6-DoF Shelf UUV (EURONAVAL 2026)
+* **Date:** `2026-12-11`
+* **Sources (OEM & Tier 2 Defense Media):**
+  * **Tier 1 (OEM):** [MARESCO Official (`maresco.gr`)](https://www.maresco.gr/) (SHA256 `764224a2b1d255e8a1285cc72a4a8a69bed379671df2157699025a0d82a8fc7f`; in-house 60 bar hyperbaric test chamber & subsea tank in Kallithea, Athens).
+  * **Tier 2 (Defense Media):** *Flight* (`flight.com.gr`) — *«Η MARESCO στην EURONAVAL 2026 – Πρώτη παρουσίαση του νέου αυτόνομου υποβρύχιου οχήματος MAR-01»*.
+* **UWE 6-Character Token:** `UUV: SM-EV-HA`
+  * `S` (Shelf / 300 m) — `300 m` max depth (`~31 bar`).
+  * `M` (Man-Portable $C_1$) — `1.9 m × 15 cm`, `< 25 kg` single-operator launch.
+  * `E` (Electric Li-Ion) — `> 12 h` at `3 kn` (`> 5 kn` max).
+  * `V` (Vectored 6-DoF) — `1` main + `4` auxiliary thrusters for hover/station-keeping.
+  * `H` (Hybrid Multi-Mission) — modular FLS, multibeam echosounder, SVP for MCM, CUIP, SBW, ASW.
+  * `A` (Acoustic + Surface RF/SATCOM) — INS/DVL/USBL/bathymetric nav + acoustic swarm readiness.
+* **Hardware Abstraction Layer (HAL) Contract:**
+  * **Interfaces:** `ISubseaStationKeeping6DoF` & `IAcousticSwarmMesh`
+  * **One-Sentence Definition:** *"Man-portable shelf UUVs (`UUV: SM-EV-HA`) require `ISubseaStationKeeping6DoF` to coordinate 5-thruster vectoring for current-compensated hover during CUIP/MCM inspection, paired with `IAcousticSwarmMesh` to deconflict multi-vehicle trajectories over low-bandwidth subsea acoustic links."*
+* **Architectural Lesson for UWE:** Validates the $C_1$ man-portable (`< 25 kg`) 6-DoF shelf class (`300 m`) as a scalable swarmable building block for littoral CUIP and mine countermeasures, bridging torpedo-shaped transit (`12 h`) with precision hovering.
