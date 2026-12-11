@@ -2551,3 +2551,14 @@ When processing a new link via `/exprt <URL>`, append the findings using this fo
   * **Interfaces:** `ISensorModalityGate` & `ILifecycleComplianceAudit`
   * **One-Sentence Definition:** *"Full-lifecycle C-UAS architecture requires `ISensorModalityGate` to physically isolate independent kinematic/EO/IR/radar observation from RF/COMINT content interception, coupled with `ILifecycleComplianceAudit` to cryptographically seal sensor configurations and data-retention postures across every OTA software update."*
 * **Architectural Lesson for UWE:** Validates that **UWE** is not a point sensor or effector, but an end-to-end **full-lifecycle** counter-unmanned-threat system (`Detect -> Tokenize -> ROE Gate -> Intercept -> Forensic/OTA Audit`) where software updates cannot silently alter legal or operational posture behind an unchanged operator UI.
+
+---
+
+### Case #135: Patrick Lurtz Dr.-Ing. — Purpose Before Platform vs. UWE Operational Integration & HAL
+* **Date:** `2026-12-11`
+* **Source:** [LinkedIn Post (`7537158949830062080`)](https://lnkd.in/p/d6JAVX-Z) — *«🎯 PURPOSE BEFORE PLATFORM.»* (comparing FPV quadcopter, ISR quadcopter, fixed-wing UAV, loitering munition, USV / naval drone).
+* **Domain / Scope:** `Cross-Domain` (`UCV` / `UAV` / `USV` / `UGV` Operational Integration & Procurement Taxonomy).
+* **Hardware Abstraction Layer (HAL) Contract:**
+  * **Interface:** `IPlatformMissionContract`
+  * **One-Sentence Definition:** *"Operational integration across diverse unmanned fleets requires `IPlatformMissionContract` to decouple invariant domain chassis (`UCV`/`UAV`/`USV`/`UGV`) from mission/doctrine decorators (e.g., `OWM` loitering strike vs. `ISR`), unifying procurement and C4 dispatch under a deterministic 6-character UWE token."*
+* **Architectural Lesson for UWE:** Confirms that rejecting "one universal platform" is necessary but insufficient without a **unified HAL and 6-character taxonomy**; otherwise, "FPV" and "loitering munition" remain fragmented procurement silos instead of interchangeable cyber-physical executors.
