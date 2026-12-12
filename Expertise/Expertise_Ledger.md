@@ -2581,3 +2581,18 @@ When processing a new link via `/exprt <URL>`, append the findings using this fo
   * **Interfaces:** `ISubseaStationKeeping6DoF` & `IAcousticSwarmMesh`
   * **One-Sentence Definition:** *"Man-portable shelf UUVs (`UUV: SM-EV-HA`) require `ISubseaStationKeeping6DoF` to coordinate 5-thruster vectoring for current-compensated hover during CUIP/MCM inspection, paired with `IAcousticSwarmMesh` to deconflict multi-vehicle trajectories over low-bandwidth subsea acoustic links."*
 * **Architectural Lesson for UWE:** Validates the $C_1$ man-portable (`< 25 kg`) 6-DoF shelf class (`300 m`) as a scalable swarmable building block for littoral CUIP and mine countermeasures, bridging torpedo-shaped transit (`12 h`) with precision hovering.
+
+---
+
+### Case #137: Nick S. — "Baba Yaga" Propaganda Calque vs. UWE UCV 6-Character Taxonomy & Ordnance Convergence
+* **Date:** `2026-12-12`
+* **Source:** [LinkedIn Post (`7537218521831727104`)](https://lnkd.in/p/dQ2eWsqG) — *«Baba Yaga: The Myth of a Dying Drone Class»*.
+* **Domain / Scope:** `UCV` (Unmanned Combat Vehicles — Heavy Multirotor Bombers & Logistics).
+* **UWE 6-Character Token Examples:**
+  * `UCV: CL-EB-DR` — Vampire / Kazhan heavy tactical bomber (60/80–82/120 mm drop bay).
+  * `UCV: CL-EB-MS` — Vampire invariant chassis re-tasked as logistics/comms relay.
+  * `UCV: LQ-ME-AP` — 14 kg mine-layer / relay.
+* **Hardware Abstraction Layer (HAL) Contract:**
+  * **Interface:** `ILogisticsSupplyChainTracker` & `IModularOrdnanceBay`
+  * **One-Sentence Definition:** *"Heavy multirotors (`UCV: CL-EB-DR` / `CL-EB-MS`) decouple invariant lift chassis from `IModularOrdnanceBay` (converging with 60/80/120 mm military mortar supply chains), while `ILogisticsSupplyChainTracker` isolates platform capability from supply-chain bottlenecks."*
+* **Architectural Lesson for UWE:** Rejects "Baba Yaga" as a Russian propaganda calque more dangerous than "FPV"; proves 60/80/120 mm aerial mortar delivery is enduring ordnance convergence, and separates UCV platform physics from military logistics failures.
