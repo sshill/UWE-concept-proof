@@ -2742,3 +2742,14 @@ When processing a new link via `/exprt <URL>`, append the findings using this fo
 * **UWE 6-Character Token:** `UAV: AL-EI-DR`
 * **HAL Contract:** `IVtolTransitionDrive` & `IPayloadThermalCore` (hybrid eVTOL fixed-wing for defense/ISR).
 * **Architectural Lesson:** Confirms Lift+Cruise / eVTOL fixed-wing platforms are strictly `UAV` with modular EO/IR payloads.
+
+---
+
+### Case #154: Mukta A. D. — Legacy "UAV / UCV / Payload" Propulsion Silos vs. UWE Taxonomy & HAL
+* **Date:** `2026-12-13`
+* **Source:** [LinkedIn Group Post (`7536410435697238016`)](https://lnkd.in/p/dHJ7iiZa) — *«UAV (Drone) Propulsion - An Ultimate PDF Guide»*.
+* **Domain / Scope:** `UAV` / `UCV` (Propulsion, Power Management & Hardware Abstraction).
+* **Hardware Abstraction Layer (HAL) Contract:**
+  * **Interfaces:** `IPropulsionDrive` & `IPowerEnergy::HybridBusManager`
+  * **One-Sentence Definition:** *"Legacy propulsion guides conflate `UAV` fixed-wing and `UCV` multirotor envelopes; UWE resolves this via 6-character domain/powerplant tokenization (`E`/`P`/`T`/`H`) and `IPropulsionDrive` / `IPowerEnergy::HybridBusManager` contracts that abstract ESCs, ICEs, and hybrid buses behind a deterministic piecewise energy budget."*
+* **Architectural Lesson for UWE:** Confirms that generic "UAV / UCV / Payload" marketing checklists fail to separate aerodynamic domains from powerplant physics; UWE taxonomy + HAL decouples flight autonomy from vendor propulsion hardware.
