@@ -2596,3 +2596,14 @@ When processing a new link via `/exprt <URL>`, append the findings using this fo
   * **Interface:** `ILogisticsSupplyChainTracker` & `IModularOrdnanceBay`
   * **One-Sentence Definition:** *"Heavy multirotors (`UCV: CL-EB-DR` / `CL-EB-MS`) decouple invariant lift chassis from `IModularOrdnanceBay` (converging with 60/80/120 mm military mortar supply chains), while `ILogisticsSupplyChainTracker` isolates platform capability from supply-chain bottlenecks."*
 * **Architectural Lesson for UWE:** Rejects "Baba Yaga" as a Russian propaganda calque more dangerous than "FPV"; proves 60/80/120 mm aerial mortar delivery is enduring ordnance convergence, and separates UCV platform physics from military logistics failures.
+
+---
+
+### Case #138: Patrick Lurtz Dr.-Ing. — Drone Network Warfare vs. UWE C4 Sovereign Infrastructureless Cellular Mesh
+* **Date:** `2026-12-13`
+* **Source:** [LinkedIn Post (`7537849722812698624`)](https://lnkd.in/p/dY_r_C7r) — *«📡 DRONE WARFARE IS AN NETWORK WARFARE...»*.
+* **Domain / Scope:** `C4` (Tactical Communications, EW-Resilient Mesh & Sovereign Cellular Architecture).
+* **Hardware Abstraction Layer (HAL) Contract:**
+  * **Interface:** `ISovereignTacticalMesh`
+  * **One-Sentence Definition:** *"Contested drone network warfare requires `ISovereignTacticalMesh` to replace vulnerable stationary civilian cell towers with a self-healing, infrastructureless tactical cellular/mesh fabric hosted on mobile airborne and ground relay nodes, insulating military C2 from both technical EW and administrative telecom compromise."*
+* **Architectural Lesson for UWE:** Validates that relying on commercial cellular infrastructure exposes military operations to both kinetic tower destruction and deep technical/administrative adversary interference; sovereign tactical connectivity without fixed nodes is the foundational 3-year priority for UWE C4.
