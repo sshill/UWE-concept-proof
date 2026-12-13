@@ -2607,3 +2607,138 @@ When processing a new link via `/exprt <URL>`, append the findings using this fo
   * **Interface:** `ISovereignTacticalMesh`
   * **One-Sentence Definition:** *"Contested drone network warfare requires `ISovereignTacticalMesh` to replace vulnerable stationary civilian cell towers with a self-healing, infrastructureless tactical cellular/mesh fabric hosted on mobile airborne and ground relay nodes, insulating military C2 from both technical EW and administrative telecom compromise."*
 * **Architectural Lesson for UWE:** Validates that relying on commercial cellular infrastructure exposes military operations to both kinetic tower destruction and deep technical/administrative adversary interference; sovereign tactical connectivity without fixed nodes is the foundational 3-year priority for UWE C4.
+
+---
+
+### Case #139: DJI (China) — Integrated Commercial Thermal Multirotors (Zenmuse H20T/XT2, Mavic 3T)
+* **Date:** `2026-12-13`
+* **Source:** [LinkedIn Group Post (`7536377252469727233`)](https://lnkd.in/p/dnhjgHyC)
+* **UWE 6-Character Token:** `UCV: CQ-EI-DR`
+* **HAL Contract:** `IPayloadThermalCore` (640×512 radiometric EO/IR + laser rangefinder integrated on commercial quadrotor bus).
+* **Architectural Lesson:** Thermal imaging is a single payload index (`I`), not a vehicle class; high commercial share (~90% public safety) relies on tight hardware-software coupling rather than open HAL modularity.
+
+---
+
+### Case #140: Teledyne FLIR (USA) — OEM Thermal Sensor Cores (Vue Pro, Boson, Hadron)
+* **Date:** `2026-12-13`
+* **Source:** [LinkedIn Group Post (`7536377252469727233`)](https://lnkd.in/p/dnhjgHyC)
+* **UWE Classification:** `PAYLOAD: EO/IR-CORE` (Component OEM, not a carrier vehicle).
+* **HAL Contract:** `IPayloadThermalCore` (160×120 to 640×512 radiometric core abstraction).
+* **Architectural Lesson:** Confirms Law 3 (Hardware Abstraction): sensor OEMs belong in the payload/HAL layer, not in vehicle-class market rankings.
+
+---
+
+### Case #141: Autel Robotics (China) — Enterprise Thermal Multirotors (EVO Max 4T XE, EVO II Dual 640T)
+* **Date:** `2026-12-13`
+* **Source:** [LinkedIn Group Post (`7536377252469727233`)](https://lnkd.in/p/dnhjgHyC)
+* **UWE 6-Character Token:** `UCV: CQ-EI-DR`
+* **HAL Contract:** `IPayloadThermalCore` (non-NDAA enterprise multirotor).
+* **Architectural Lesson:** Illustrates how supply-chain/NDAA compliance constraints sit at the procurement/governance layer, independent of quadrotor kinematics.
+
+---
+
+### Case #142: Parrot (France) — NDAA-Compliant Light Thermal Multirotor (Anafi USA / Thermal)
+* **Date:** `2026-12-13`
+* **Source:** [LinkedIn Group Post (`7536377252469727233`)](https://lnkd.in/p/dnhjgHyC)
+* **UWE 6-Character Token:** `UCV: CQ-EI-MR`
+* **HAL Contract:** `IPayloadThermalCore` (integrating Teledyne FLIR Boson core on a $C_1$ NDAA-compliant airframe).
+* **Architectural Lesson:** Demonstrates modular sensor-core integration (`FLIR Boson` inside a European $C_1$ carrier).
+
+---
+
+### Case #143: Skydio (USA) — Edge-AI Autonomous Multirotor (X10, X2E)
+* **Date:** `2026-12-13`
+* **Source:** [LinkedIn Group Post (`7536377252469727233`)](https://lnkd.in/p/dnhjgHyC)
+* **UWE 6-Character Token:** `UCV: CQ-EI-AA`
+* **HAL Contract:** `IAutonomousObstacleAvoidance` & `IPayloadThermalCore` (GPS-denied visual-inertial autonomy).
+* **Architectural Lesson:** Differentiator is onboard edge autonomy (`AA`), while thermal remains a secondary payload index.
+
+---
+
+### Case #144: Yuneec International (China) — Mid-Tier Commercial Thermal Multirotors
+* **Date:** `2026-12-13`
+* **Source:** [LinkedIn Group Post (`7536377252469727233`)](https://lnkd.in/p/dnhjgHyC)
+* **UWE 6-Character Token:** `UCV: CQ-EI-MR`
+* **HAL Contract:** `IPayloadThermalCore` (commercial/public-safety multirotor).
+* **Architectural Lesson:** Reinforces that mid-tier commercial multirotors share identical UWE kinematic/container profiles regardless of brand.
+
+---
+
+### Case #145: AeroVironment (USA) — Defense-Grade Tactical Fixed-Wing UAS
+* **Date:** `2026-12-13`
+* **Source:** [LinkedIn Group Post (`7536377252469727233`)](https://lnkd.in/p/dnhjgHyC)
+* **UWE 6-Character Token:** `UAV: AL-EI-DR`
+* **HAL Contract:** `IPayloadThermalCore` & `ITacticalFixedWingDirector` (defense-grade EO/IR integration).
+* **Architectural Lesson:** Fixed-wing `UAV` aerodynamics cannot be conflated with `UCV` quadrotors under a generic "Thermal Drone" label.
+
+---
+
+### Case #146: senseFly / AgEagle (Switzerland) — Fixed-Wing Mapping & Thermal Resale
+* **Date:** `2026-12-13`
+* **Source:** [LinkedIn Group Post (`7536377252469727233`)](https://lnkd.in/p/dnhjgHyC)
+* **UWE 6-Character Token:** `UAV: AL-EM-MR`
+* **HAL Contract:** `IPayloadThermalCore` (swappable mapping/thermal sensor on lightweight fixed-wing).
+* **Architectural Lesson:** Confirms payload interchangeability between RGB/multispectral mapping and thermal cores on `UAV` airframes.
+
+---
+
+### Case #147: Flyability (Switzerland) — Caged Confined-Space Inspection Multirotor
+* **Date:** `2026-12-13`
+* **Source:** [LinkedIn Group Post (`7536377252469727233`)](https://lnkd.in/p/dnhjgHyC)
+* **UWE 6-Character Token:** `UCV: CQ-EI-MR`
+* **HAL Contract:** `ICagedCollisionResilientDrive` & `IPayloadThermalCore` (protective spherical cage for indoor/industrial confined spaces).
+* **Architectural Lesson:** The defining physical law is collision-resilient caged kinematics, not the optional thermal camera.
+
+---
+
+### Case #148: Wingtra (Switzerland) — Fixed-Wing VTOL Surveying Platform
+* **Date:** `2026-12-13`
+* **Source:** [LinkedIn Group Post (`7536377252469727233`)](https://lnkd.in/p/dnhjgHyC)
+* **UWE 6-Character Token:** `UAV: AL-EI-MR`
+* **HAL Contract:** `IVtolTransitionDrive` & `IPayloadThermalCore` (tailsitter VTOL fixed-wing for large-area surveying).
+* **Architectural Lesson:** Tailsitter VTOL transition dynamics belong strictly to `UAV`, distinct from multirotor `UCV`.
+
+---
+
+### Case #149: Terra Drone Corporation (Japan) — Industrial Inspection Multirotor Services
+* **Date:** `2026-12-13`
+* **Source:** [LinkedIn Group Post (`7536377252469727233`)](https://lnkd.in/p/dnhjgHyC)
+* **UWE 6-Character Token:** `UCV: CQ-EI-MR`
+* **HAL Contract:** `IPayloadThermalCore` (industrial inspection service fleet).
+* **Architectural Lesson:** Service-delivery business models still map to standard `UCV` physical tokens.
+
+---
+
+### Case #150: ideaForge Technology (India) — Domestic Defense & Surveillance UAVs
+* **Date:** `2026-12-13`
+* **Source:** [LinkedIn Group Post (`7536377252469727233`)](https://lnkd.in/p/dnhjgHyC)
+* **UWE 6-Character Token:** `UCV: CQ-EI-DR`
+* **HAL Contract:** `IPayloadThermalCore` (ruggedized defense/surveillance multirotor).
+* **Architectural Lesson:** Regional defense-industrial sovereignty operates on the same underlying `UCV` physics.
+
+---
+
+### Case #151: Percepto (Israel) — Autonomous Drone-in-a-Box Industrial Monitoring
+* **Date:** `2026-12-13`
+* **Source:** [LinkedIn Group Post (`7536377252469727233`)](https://lnkd.in/p/dnhjgHyC)
+* **UWE 6-Character Token:** `UCV: CQ-EB-MA`
+* **HAL Contract:** `IDroneInABoxDocking` & `IPayloadThermalCore` (automated base-station charging, launch, and AI site analytics).
+* **Architectural Lesson:** Key innovation is autonomous ground-docking lifecycle (`IDroneInABoxDocking`), not the thermal sensor itself.
+
+---
+
+### Case #152: Delair (France) — Fixed-Wing Industrial & Infrastructure UAV
+* **Date:** `2026-12-13`
+* **Source:** [LinkedIn Group Post (`7536377252469727233`)](https://lnkd.in/p/dnhjgHyC)
+* **UWE 6-Character Token:** `UAV: AL-EI-DR`
+* **HAL Contract:** `ITacticalFixedWingDirector` & `IPayloadThermalCore` (long-range BVLOS infrastructure/energy inspection).
+* **Architectural Lesson:** BVLOS fixed-wing endurance (`UAV`) vs. short-range multirotor (`UCV`) is obscured by "Thermal Drone" marketing.
+
+---
+
+### Case #153: Quantum-Systems (Germany) — Hybrid eVTOL Fixed-Wing Defense & Mapping
+* **Date:** `2026-12-13`
+* **Source:** [LinkedIn Group Post (`7536377252469727233`)](https://lnkd.in/p/dnhjgHyC)
+* **UWE 6-Character Token:** `UAV: AL-EI-DR`
+* **HAL Contract:** `IVtolTransitionDrive` & `IPayloadThermalCore` (hybrid eVTOL fixed-wing for defense/ISR).
+* **Architectural Lesson:** Confirms Lift+Cruise / eVTOL fixed-wing platforms are strictly `UAV` with modular EO/IR payloads.
