@@ -16,7 +16,7 @@
   <nav class="nav-links">
     <a href="../index.html" class="">Hub</a>
     <a href="../domains/index.html" class="active">Taxonomy & Domains</a>
-    <a href="../cases/index.html" class="">110 Benchmarks</a>
+    <a href="../cases/index.html" class="">144 Benchmarks</a>
 <a href="../c4/index.html" class="">C4 Architecture &amp; Articles</a>
     <a href="../vendors/index.html" class="">Vendors & OEMs</a>
 <a href="../hal/index.html" class="">HAL Registry</a>
@@ -169,7 +169,7 @@
 
 
     <div style="margin-top:2.5rem; border-top:2px solid var(--border); padding-top:1.5rem;">
-      <h2 style="font-size:1.35rem; margin-bottom:1rem;">🔬 Empirical Benchmarks in UAV (53 Cases)</h2>
+      <h2 style="font-size:1.35rem; margin-bottom:1rem;">🔬 Empirical Benchmarks in UAV (72 Cases)</h2>
       <p style="color:var(--text-muted); font-size:0.9rem; margin-bottom:1rem;">Empirical validation of platforms operating within the UAV physical envelope:</p>
       <div>
         <article class="reddit-card case-item" data-domain="UAV" data-vendor="honda" id="case-01">
@@ -2766,6 +2766,937 @@
       <span style="font-size:0.8rem; color:var(--text-muted);">Related Triad:</span>
       <a href="../cases/01-honda-evtol.html" class="badge badge-hal" style="margin-right:0.35rem;">🔗 Case #01</a><a href="../cases/02-slimak-ugv.html" class="badge badge-hal" style="margin-right:0.35rem;">🔗 Case #02</a><a href="../cases/07-ghostshark-auv.html" class="badge badge-hal" style="margin-right:0.35rem;">🔗 Case #07</a>
       <a href="../cases/111-kai-aap150.html" class="badge" style="background:var(--accent); color:#fff;">Full Study →</a>
+    </div>
+  </div>
+</article>
+<article class="reddit-card case-item" data-domain="UAV" data-vendor="rheinmetall" id="case-112">
+  <div class="card-meta">
+    <span>Posted by <strong>Serhii Khylevych</strong> (Systems Architect)</span>
+    <span>•</span>
+    <span>2026-12-01</span>
+    <span>•</span>
+    <a href="../domains/uav.html" class="badge badge-uav">UAV</a>
+    <a href="../vendors/index.html#rheinmetall" class="badge badge-vendor">Rheinmetall</a>
+  </div>
+  <h2 class="card-title">
+    <a href="../cases/112-rheinmetall-fv250.html">Case #112: Rheinmetall FV-250 One-Way Effector</a>
+  </h2>
+
+  <div class="token-banner">
+    <div><strong>UWE Token:</strong> <code>UAV: AL-PK-DA</code></div>
+    <div style="font-size:0.82rem; color:var(--text-muted); margin-top:0.25rem;">UAV: Atmospheric Lift • C2 Light • Piston Heavy-Fuel • Kinetic OWE • Deep Strike • Anti-Jam GNSS/INS</div>
+  </div>
+
+  <div class="hal-box">
+    <div class="hal-title">⚙️ Tested HAL Contract: <a href="../hal/index.html#IPickupDynamicLaunchDirector"><code>IPickupDynamicLaunchDirector</code></a></div>
+    <div><em>"Manages vehicle-assisted dynamic launch from standard pickup beds (~90 km/h) and decoupled 155-mm artillery shell payload integration."</em></div>
+  </div>
+
+  <div class="pros-cons-grid">
+    <div class="col-pro">
+      <h4>🟢 Physical Superiority (Compliance with Law of Kinematics)</h4>
+      <ul class="points"><li>Carries standard 155-mm artillery shell eliminating bespoke warhead bottlenecks.</li><li>Pickup bed launch (~90 km/h) eliminates high-G catapult/JATO shock on commercial electronics.</li><li>Up to 1,500 km range at <€100k unit cost.</li></ul>
+    </div>
+    <div class="col-con">
+      <h4>🔴 Engineering Vulnerabilities & Cyber-Physical Limits</h4>
+      <ul class="points"><li>Piston-propeller cruise (220-230 km/h) vulnerable to fast jet C-UAS interceptors.</li><li>Requires flat road/field stretch for 90 km/h launch vehicle.</li></ul>
+    </div>
+  </div>
+
+  <div class="lesson-box">
+    <strong>💡 Architectural Lesson for UWE:</strong> Validates UWE Law 2 (Containerization) and Law 3 (Decoupled Lethality) by mating a 155-mm shell to a sub-€100k airframe.
+  </div>
+
+  <div class="citation-box">
+    <div>
+      <strong>OSINT Source:</strong> <a href="https://lnkd.in/p/dVWpB3Hi" target="_blank" rel="noopener">Defence Network ↗</a>
+    </div>
+    <div style="display:flex; align-items:center; gap:0.5rem;">
+      <span style="font-size:0.8rem; color:var(--text-muted);">Related Triad:</span>
+      <a href="../cases/115-modini-dart250.html" class="badge badge-hal" style="margin-right:0.35rem;">🔗 Case #115</a><a href="../cases/117-zone5-rusty-dagger.html" class="badge badge-hal" style="margin-right:0.35rem;">🔗 Case #117</a><a href="../cases/123-firepoint-fp5-flamingo.html" class="badge badge-hal" style="margin-right:0.35rem;">🔗 Case #123</a>
+      <a href="../cases/112-rheinmetall-fv250.html" class="badge" style="background:var(--accent); color:#fff;">Full Study →</a>
+    </div>
+  </div>
+</article>
+<article class="reddit-card case-item" data-domain="UAV" data-vendor="stellar-exploration" id="case-114">
+  <div class="card-meta">
+    <span>Posted by <strong>Serhii Khylevych</strong> (Systems Architect)</span>
+    <span>•</span>
+    <span>2026-12-01</span>
+    <span>•</span>
+    <a href="../domains/uav.html" class="badge badge-uav">UAV</a>
+    <a href="../vendors/index.html#stellar-exploration" class="badge badge-vendor">Stellar Exploration</a>
+  </div>
+  <h2 class="card-title">
+    <a href="../cases/114-stellar-exploration-interceptor.html">Case #114: Stellar Exploration C-UAS Interceptor Family</a>
+  </h2>
+
+  <div class="token-banner">
+    <div><strong>UWE Token:</strong> <code>UAV: AC-TK-DR</code></div>
+    <div style="font-size:0.82rem; color:var(--text-muted); margin-top:0.25rem;">UAV: Atmospheric Compact • C1 • Turbojet/Electric • Kinetic Interceptor • Defend • Redundant RF/Optical</div>
+  </div>
+
+  <div class="hal-box">
+    <div class="hal-title">⚙️ Tested HAL Contract: <a href="../hal/index.html#IIsrToInterceptorCueingGateway"><code>IIsrToInterceptorCueingGateway</code></a></div>
+    <div><em>"Translates engagement orders and target vectors from loitering ISR drones into high-speed kinetic interception trajectories."</em></div>
+  </div>
+
+  <div class="pros-cons-grid">
+    <div class="col-pro">
+      <h4>🟢 Physical Superiority (Compliance with Law of Kinematics)</h4>
+      <ul class="points"><li>Decouples persistent sensing from high-speed kinetic interception (UWE Law 3).</li><li>Turbojet variants close tail-chase speed deficit against 185+ km/h loitering munitions.</li></ul>
+    </div>
+    <div class="col-con">
+      <h4>🔴 Engineering Vulnerabilities & Cyber-Physical Limits</h4>
+      <ul class="points"><li>Electric variant (200 km/h) limited to head-on or slow targets.</li></ul>
+    </div>
+  </div>
+
+  <div class="lesson-box">
+    <strong>💡 Architectural Lesson for UWE:</strong> Cooperative ISR-to-interceptor cueing eliminates heavy onboard radar weight on expendable interceptors.
+  </div>
+
+  <div class="citation-box">
+    <div>
+      <strong>OSINT Source:</strong> <a href="https://www.facebook.com/reel/1161790319522033" target="_blank" rel="noopener">UST & TADTE ↗</a>
+    </div>
+    <div style="display:flex; align-items:center; gap:0.5rem;">
+      <span style="font-size:0.8rem; color:var(--text-muted);">Related Triad:</span>
+      <a href="../cases/23-lpp-jwi4000.html" class="badge badge-hal" style="margin-right:0.35rem;">🔗 Case #23</a><a href="../cases/70-raytheon-coyote.html" class="badge badge-hal" style="margin-right:0.35rem;">🔗 Case #70</a><a href="../cases/109-rannon-40mm-cuas.html" class="badge badge-hal" style="margin-right:0.35rem;">🔗 Case #109</a>
+      <a href="../cases/114-stellar-exploration-interceptor.html" class="badge" style="background:var(--accent); color:#fff;">Full Study →</a>
+    </div>
+  </div>
+</article>
+<article class="reddit-card case-item" data-domain="UAV" data-vendor="modini" id="case-115">
+  <div class="card-meta">
+    <span>Posted by <strong>Serhii Khylevych</strong> (Systems Architect)</span>
+    <span>•</span>
+    <span>2026-12-03</span>
+    <span>•</span>
+    <a href="../domains/uav.html" class="badge badge-uav">UAV</a>
+    <a href="../vendors/index.html#modini" class="badge badge-vendor">Modini</a>
+  </div>
+  <h2 class="card-title">
+    <a href="../cases/115-modini-dart250.html">Case #115: Dart 250 (Modini)</a>
+  </h2>
+
+  <div class="token-banner">
+    <div><strong>UWE Token:</strong> <code>UAV: AL-TK-DA</code></div>
+    <div style="font-size:0.82rem; color:var(--text-muted); margin-top:0.25rem;">UAV: Atmospheric Lift • C2 • Turbojet • Kinetic Strike • Deep Strike • Anti-Jam/Passive ARM</div>
+  </div>
+
+  <div class="hal-box">
+    <div class="hal-title">⚙️ Tested HAL Contract: <a href="../hal/index.html#ITerrainFollowingAntiRadiationDirector"><code>ITerrainFollowingAntiRadiationDirector</code></a></div>
+    <div><em>"Executes low-altitude terrain-following flight and passive anti-radiation homing against air-defense emitters."</em></div>
+  </div>
+
+  <div class="pros-cons-grid">
+    <div class="col-pro">
+      <h4>🟢 Physical Superiority (Compliance with Law of Kinematics)</h4>
+      <ul class="points"><li>UK-designed jet OWE (>250 km, >400 km/h, 25 kg payload).</li><li>Passive ARM EW seeker variant (Dart 250EW) suppresses SAM radars.</li></ul>
+    </div>
+    <div class="col-con">
+      <h4>🔴 Engineering Vulnerabilities & Cyber-Physical Limits</h4>
+      <ul class="points"><li>25 kg warhead limits effectiveness against hardened bunkers.</li></ul>
+    </div>
+  </div>
+
+  <div class="lesson-box">
+    <strong>💡 Architectural Lesson for UWE:</strong> Passive anti-radiation seekers turn enemy air-defense radars into terminal guidance beacons.
+  </div>
+
+  <div class="citation-box">
+    <div>
+      <strong>OSINT Source:</strong> <a href="https://www.hisutton.com" target="_blank" rel="noopener">Covert Shores ↗</a>
+    </div>
+    <div style="display:flex; align-items:center; gap:0.5rem;">
+      <span style="font-size:0.8rem; color:var(--text-muted);">Related Triad:</span>
+      <a href="../cases/116-nyan-jet.html" class="badge badge-hal" style="margin-right:0.35rem;">🔗 Case #116</a><a href="../cases/118-ukrjet-uj08-skyline300.html" class="badge badge-hal" style="margin-right:0.35rem;">🔗 Case #118</a><a href="../cases/119-peklo-missile-drone.html" class="badge badge-hal" style="margin-right:0.35rem;">🔗 Case #119</a>
+      <a href="../cases/115-modini-dart250.html" class="badge" style="background:var(--accent); color:#fff;">Full Study →</a>
+    </div>
+  </div>
+</article>
+<article class="reddit-card case-item" data-domain="UAV" data-vendor="ukrainian-defense-cluster" id="case-116">
+  <div class="card-meta">
+    <span>Posted by <strong>Serhii Khylevych</strong> (Systems Architect)</span>
+    <span>•</span>
+    <span>2026-12-03</span>
+    <span>•</span>
+    <a href="../domains/uav.html" class="badge badge-uav">UAV</a>
+    <a href="../vendors/index.html#ukrainian-defense-cluster" class="badge badge-vendor">Ukrainian Defense Cluster</a>
+  </div>
+  <h2 class="card-title">
+    <a href="../cases/116-nyan-jet.html">Case #116: Nyan Micro-Turbojet OWE</a>
+  </h2>
+
+  <div class="token-banner">
+    <div><strong>UWE Token:</strong> <code>UAV: AL-TK-DA</code></div>
+    <div style="font-size:0.82rem; color:var(--text-muted); margin-top:0.25rem;">UAV: Atmospheric Lift • C1 • Micro-Turbojet • Kinetic Strike • Deep Strike • Anti-Jam</div>
+  </div>
+
+  <div class="hal-box">
+    <div class="hal-title">⚙️ Tested HAL Contract: <a href="../hal/index.html#IMicroTurbojetStrikeDirector"><code>IMicroTurbojetStrikeDirector</code></a></div>
+    <div><em>"Manages high-speed micro-turbojet penetration profiles to compress SHORAD reaction windows."</em></div>
+  </div>
+
+  <div class="pros-cons-grid">
+    <div class="col-pro">
+      <h4>🟢 Physical Superiority (Compliance with Law of Kinematics)</h4>
+      <ul class="points"><li>Ultra-compact C1 jet-planer compressing SHORAD reaction time.</li><li>Low-cost attritable micro-turbojet propulsion.</li></ul>
+    </div>
+    <div class="col-con">
+      <h4>🔴 Engineering Vulnerabilities & Cyber-Physical Limits</h4>
+      <ul class="points"><li>High specific fuel consumption of micro-turbojets limits payload mass.</li></ul>
+    </div>
+  </div>
+
+  <div class="lesson-box">
+    <strong>💡 Architectural Lesson for UWE:</strong> C1 containerization paired with micro-turbojet speed bridges the gap between FPVs and cruise missiles.
+  </div>
+
+  <div class="citation-box">
+    <div>
+      <strong>OSINT Source:</strong> <a href="https://www.hisutton.com" target="_blank" rel="noopener">Covert Shores ↗</a>
+    </div>
+    <div style="display:flex; align-items:center; gap:0.5rem;">
+      <span style="font-size:0.8rem; color:var(--text-muted);">Related Triad:</span>
+      <a href="../cases/115-modini-dart250.html" class="badge badge-hal" style="margin-right:0.35rem;">🔗 Case #115</a><a href="../cases/118-ukrjet-uj08-skyline300.html" class="badge badge-hal" style="margin-right:0.35rem;">🔗 Case #118</a><a href="../cases/119-peklo-missile-drone.html" class="badge badge-hal" style="margin-right:0.35rem;">🔗 Case #119</a>
+      <a href="../cases/116-nyan-jet.html" class="badge" style="background:var(--accent); color:#fff;">Full Study →</a>
+    </div>
+  </div>
+</article>
+<article class="reddit-card case-item" data-domain="UAV" data-vendor="zone-5-technologies" id="case-117">
+  <div class="card-meta">
+    <span>Posted by <strong>Serhii Khylevych</strong> (Systems Architect)</span>
+    <span>•</span>
+    <span>2026-12-03</span>
+    <span>•</span>
+    <a href="../domains/uav.html" class="badge badge-uav">UAV</a>
+    <a href="../vendors/index.html#zone-5-technologies" class="badge badge-vendor">Zone 5 Technologies</a>
+  </div>
+  <h2 class="card-title">
+    <a href="../cases/117-zone5-rusty-dagger.html">Case #117: Rusty Dagger (AGM-188A ERAM)</a>
+  </h2>
+
+  <div class="token-banner">
+    <div><strong>UWE Token:</strong> <code>UAV: AM-TK-DA</code></div>
+    <div style="font-size:0.82rem; color:var(--text-muted); margin-top:0.25rem;">UAV: Atmospheric Medium • C2/C3 • Turbojet • Kinetic Strike • Deep Strike • Anti-Jam</div>
+  </div>
+
+  <div class="hal-box">
+    <div class="hal-title">⚙️ Tested HAL Contract: <a href="../hal/index.html#IEwResilientSubsonicStrikeDirector"><code>IEwResilientSubsonicStrikeDirector</code></a></div>
+    <div><em>"Governs high-subsonic EW-resilient deep strike navigation for 500-lb class air-launched/ground-launched effectors."</em></div>
+  </div>
+
+  <div class="pros-cons-grid">
+    <div class="col-pro">
+      <h4>🟢 Physical Superiority (Compliance with Law of Kinematics)</h4>
+      <ul class="points"><li>US/UA low-cost subsonic jet-planer (~227 kg / 500 lb class).</li><li>High-subsonic EW-resilient deep strike capability.</li></ul>
+    </div>
+    <div class="col-con">
+      <h4>🔴 Engineering Vulnerabilities & Cyber-Physical Limits</h4>
+      <ul class="points"><li>Requires standardized pylon or booster launch infrastructure.</li></ul>
+    </div>
+  </div>
+
+  <div class="lesson-box">
+    <strong>💡 Architectural Lesson for UWE:</strong> Standardizing 500-lb class effectors lowers unit cost by an order of magnitude vs legacy cruise missiles.
+  </div>
+
+  <div class="citation-box">
+    <div>
+      <strong>OSINT Source:</strong> <a href="https://www.hisutton.com" target="_blank" rel="noopener">Covert Shores ↗</a>
+    </div>
+    <div style="display:flex; align-items:center; gap:0.5rem;">
+      <span style="font-size:0.8rem; color:var(--text-muted);">Related Triad:</span>
+      <a href="../cases/112-rheinmetall-fv250.html" class="badge badge-hal" style="margin-right:0.35rem;">🔗 Case #112</a><a href="../cases/121-destinus-ruta-block1.html" class="badge badge-hal" style="margin-right:0.35rem;">🔗 Case #121</a><a href="../cases/123-firepoint-fp5-flamingo.html" class="badge badge-hal" style="margin-right:0.35rem;">🔗 Case #123</a>
+      <a href="../cases/117-zone5-rusty-dagger.html" class="badge" style="background:var(--accent); color:#fff;">Full Study →</a>
+    </div>
+  </div>
+</article>
+<article class="reddit-card case-item" data-domain="UAV" data-vendor="ukrjet" id="case-118">
+  <div class="card-meta">
+    <span>Posted by <strong>Serhii Khylevych</strong> (Systems Architect)</span>
+    <span>•</span>
+    <span>2026-12-03</span>
+    <span>•</span>
+    <a href="../domains/uav.html" class="badge badge-uav">UAV</a>
+    <a href="../vendors/index.html#ukrjet" class="badge badge-vendor">UkrJet</a>
+  </div>
+  <h2 class="card-title">
+    <a href="../cases/118-ukrjet-uj08-skyline300.html">Case #118: UJ-08 Skyline 300 (UkrJet)</a>
+  </h2>
+
+  <div class="token-banner">
+    <div><strong>UWE Token:</strong> <code>UAV: AL-TK-DA</code></div>
+    <div style="font-size:0.82rem; color:var(--text-muted); margin-top:0.25rem;">UAV: Atmospheric Lift • C2 • Turbojet • Kinetic Strike • Deep Strike • Anti-Jam</div>
+  </div>
+
+  <div class="hal-box">
+    <div class="hal-title">⚙️ Tested HAL Contract: <a href="../hal/index.html#IHighSubsonicDeepStrikeDirector"><code>IHighSubsonicDeepStrikeDirector</code></a></div>
+    <div><em>"Controls forward-swept wing and V-tail aerodynamics at 600-800 km/h high-subsonic cruise."</em></div>
+  </div>
+
+  <div class="pros-cons-grid">
+    <div class="col-pro">
+      <h4>🟢 Physical Superiority (Compliance with Law of Kinematics)</h4>
+      <ul class="points"><li>Forward-swept wing and V-tail turbojet OWE (600-800 km/h).</li><li>Derived from proven UJ-23 Topaz target drone airframe.</li></ul>
+    </div>
+    <div class="col-con">
+      <h4>🔴 Engineering Vulnerabilities & Cyber-Physical Limits</h4>
+      <ul class="points"><li>Forward-swept wings require stiff composite layups to prevent aeroelastic divergence.</li></ul>
+    </div>
+  </div>
+
+  <div class="lesson-box">
+    <strong>💡 Architectural Lesson for UWE:</strong> Converting target drone airframes into OWEs accelerates high-subsonic strike fielding.
+  </div>
+
+  <div class="citation-box">
+    <div>
+      <strong>OSINT Source:</strong> <a href="https://www.hisutton.com" target="_blank" rel="noopener">Covert Shores ↗</a>
+    </div>
+    <div style="display:flex; align-items:center; gap:0.5rem;">
+      <span style="font-size:0.8rem; color:var(--text-muted);">Related Triad:</span>
+      <a href="../cases/115-modini-dart250.html" class="badge badge-hal" style="margin-right:0.35rem;">🔗 Case #115</a><a href="../cases/116-nyan-jet.html" class="badge badge-hal" style="margin-right:0.35rem;">🔗 Case #116</a><a href="../cases/119-peklo-missile-drone.html" class="badge badge-hal" style="margin-right:0.35rem;">🔗 Case #119</a>
+      <a href="../cases/118-ukrjet-uj08-skyline300.html" class="badge" style="background:var(--accent); color:#fff;">Full Study →</a>
+    </div>
+  </div>
+</article>
+<article class="reddit-card case-item" data-domain="UAV" data-vendor="ukrainian-defense-industry" id="case-119">
+  <div class="card-meta">
+    <span>Posted by <strong>Serhii Khylevych</strong> (Systems Architect)</span>
+    <span>•</span>
+    <span>2026-12-03</span>
+    <span>•</span>
+    <a href="../domains/uav.html" class="badge badge-uav">UAV</a>
+    <a href="../vendors/index.html#ukrainian-defense-industry" class="badge badge-vendor">Ukrainian Defense Industry</a>
+  </div>
+  <h2 class="card-title">
+    <a href="../cases/119-peklo-missile-drone.html">Case #119: Peklo Missile-Drone</a>
+  </h2>
+
+  <div class="token-banner">
+    <div><strong>UWE Token:</strong> <code>UAV: AL-TK-DA</code></div>
+    <div style="font-size:0.82rem; color:var(--text-muted); margin-top:0.25rem;">UAV: Atmospheric Lift • C2 • Turbojet • Kinetic Strike • Deep Strike • Anti-Jam</div>
+  </div>
+
+  <div class="hal-box">
+    <div class="hal-title">⚙️ Tested HAL Contract: <a href="../hal/index.html#IBoosterAssistedTurbojetLaunchDirector"><code>IBoosterAssistedTurbojetLaunchDirector</code></a></div>
+    <div><em>"Coordinates solid-booster zero-length launch transition into 700 km/h turbojet cruise."</em></div>
+  </div>
+
+  <div class="pros-cons-grid">
+    <div class="col-pro">
+      <h4>🟢 Physical Superiority (Compliance with Law of Kinematics)</h4>
+      <ul class="points"><li>~700 km/h, ~700 km range, ~50 kg warhead with ~70% domestic parts.</li><li>Booster-launched for runway independence.</li></ul>
+    </div>
+    <div class="col-con">
+      <h4>🔴 Engineering Vulnerabilities & Cyber-Physical Limits</h4>
+      <ul class="points"><li>Booster launch imposes high initial axial G-load on avionics.</li></ul>
+    </div>
+  </div>
+
+  <div class="lesson-box">
+    <strong>💡 Architectural Lesson for UWE:</strong> High domestic component share (~70%) insulates deep-strike production from export bottlenecks.
+  </div>
+
+  <div class="citation-box">
+    <div>
+      <strong>OSINT Source:</strong> <a href="https://www.hisutton.com" target="_blank" rel="noopener">Covert Shores ↗</a>
+    </div>
+    <div style="display:flex; align-items:center; gap:0.5rem;">
+      <span style="font-size:0.8rem; color:var(--text-muted);">Related Triad:</span>
+      <a href="../cases/118-ukrjet-uj08-skyline300.html" class="badge badge-hal" style="margin-right:0.35rem;">🔗 Case #118</a><a href="../cases/120-bavovna-bars.html" class="badge badge-hal" style="margin-right:0.35rem;">🔗 Case #120</a><a href="../cases/123-firepoint-fp5-flamingo.html" class="badge badge-hal" style="margin-right:0.35rem;">🔗 Case #123</a>
+      <a href="../cases/119-peklo-missile-drone.html" class="badge" style="background:var(--accent); color:#fff;">Full Study →</a>
+    </div>
+  </div>
+</article>
+<article class="reddit-card case-item" data-domain="UAV" data-vendor="bavovna-ai" id="case-120">
+  <div class="card-meta">
+    <span>Posted by <strong>Serhii Khylevych</strong> (Systems Architect)</span>
+    <span>•</span>
+    <span>2026-12-03</span>
+    <span>•</span>
+    <a href="../domains/uav.html" class="badge badge-uav">UAV</a>
+    <a href="../vendors/index.html#bavovna-ai" class="badge badge-vendor">Bavovna.AI</a>
+  </div>
+  <h2 class="card-title">
+    <a href="../cases/120-bavovna-bars.html">Case #120: Bars (Bavovna.AI)</a>
+  </h2>
+
+  <div class="token-banner">
+    <div><strong>UWE Token:</strong> <code>UAV: AL-TK-DO</code></div>
+    <div style="font-size:0.82rem; color:var(--text-muted); margin-top:0.25rem;">UAV: Atmospheric Lift • C2 • Turbojet • Kinetic Strike • Dual-Role • Optical AI</div>
+  </div>
+
+  <div class="hal-box">
+    <div class="hal-title">⚙️ Tested HAL Contract: <a href="../hal/index.html#IDualRoleStrikeInterceptorDirector"><code>IDualRoleStrikeInterceptorDirector</code></a></div>
+    <div><em>"Manages modular jet UAV flight (450-700+ km/h) with AI optical terminal tracking for strike or interception."</em></div>
+  </div>
+
+  <div class="pros-cons-grid">
+    <div class="col-pro">
+      <h4>🟢 Physical Superiority (Compliance with Law of Kinematics)</h4>
+      <ul class="points"><li>Modular 22-105 kg payload across 700-1,000 km range.</li><li>AI optical terminal tracking immune to RF jamming.</li></ul>
+    </div>
+    <div class="col-con">
+      <h4>🔴 Engineering Vulnerabilities & Cyber-Physical Limits</h4>
+      <ul class="points"><li>Optical terminal seeker degraded by dense low-altitude cloud/fog.</li></ul>
+    </div>
+  </div>
+
+  <div class="lesson-box">
+    <strong>💡 Architectural Lesson for UWE:</strong> Modular payload bays allow a single jet airframe to serve as both deep-strike OWE and interceptor.
+  </div>
+
+  <div class="citation-box">
+    <div>
+      <strong>OSINT Source:</strong> <a href="https://www.hisutton.com" target="_blank" rel="noopener">Covert Shores ↗</a>
+    </div>
+    <div style="display:flex; align-items:center; gap:0.5rem;">
+      <span style="font-size:0.8rem; color:var(--text-muted);">Related Triad:</span>
+      <a href="../cases/119-peklo-missile-drone.html" class="badge badge-hal" style="margin-right:0.35rem;">🔗 Case #119</a><a href="../cases/121-destinus-ruta-block1.html" class="badge badge-hal" style="margin-right:0.35rem;">🔗 Case #121</a><a href="../cases/123-firepoint-fp5-flamingo.html" class="badge badge-hal" style="margin-right:0.35rem;">🔗 Case #123</a>
+      <a href="../cases/120-bavovna-bars.html" class="badge" style="background:var(--accent); color:#fff;">Full Study →</a>
+    </div>
+  </div>
+</article>
+<article class="reddit-card case-item" data-domain="UAV" data-vendor="destinus" id="case-121">
+  <div class="card-meta">
+    <span>Posted by <strong>Serhii Khylevych</strong> (Systems Architect)</span>
+    <span>•</span>
+    <span>2026-12-03</span>
+    <span>•</span>
+    <a href="../domains/uav.html" class="badge badge-uav">UAV</a>
+    <a href="../vendors/index.html#destinus" class="badge badge-vendor">Destinus</a>
+  </div>
+  <h2 class="card-title">
+    <a href="../cases/121-destinus-ruta-block1.html">Case #121: Ruta Block 1 (Destinus)</a>
+  </h2>
+
+  <div class="token-banner">
+    <div><strong>UWE Token:</strong> <code>UAV: AM-TK-DO</code></div>
+    <div style="font-size:0.82rem; color:var(--text-muted); margin-top:0.25rem;">UAV: Atmospheric Medium • C2 • Turbojet • Kinetic Strike • Deep Strike • Optical/TERCOM</div>
+  </div>
+
+  <div class="hal-box">
+    <div class="hal-title">⚙️ Tested HAL Contract: <a href="../hal/index.html#ITercomOpticalTerminalDirector"><code>ITercomOpticalTerminalDirector</code></a></div>
+    <div><em>"Fuses RATO launch, terrain-contour matching (TERCOM), and EO/IR terminal guidance at 500-800 km/h."</em></div>
+  </div>
+
+  <div class="pros-cons-grid">
+    <div class="col-pro">
+      <h4>🟢 Physical Superiority (Compliance with Law of Kinematics)</h4>
+      <ul class="points"><li>500-800 km/h, >300 km range, 150 kg warhead with RATO launch.</li><li>TERCOM + EO/IR operates in total GNSS-denied environments.</li></ul>
+    </div>
+    <div class="col-con">
+      <h4>🔴 Engineering Vulnerabilities & Cyber-Physical Limits</h4>
+      <ul class="points"><li>Requires up-to-date digital elevation models (DEM) for TERCOM.</li></ul>
+    </div>
+  </div>
+
+  <div class="lesson-box">
+    <strong>💡 Architectural Lesson for UWE:</strong> TERCOM + EO/IR provides cruise-missile accuracy without GNSS dependency.
+  </div>
+
+  <div class="citation-box">
+    <div>
+      <strong>OSINT Source:</strong> <a href="https://www.hisutton.com" target="_blank" rel="noopener">Covert Shores ↗</a>
+    </div>
+    <div style="display:flex; align-items:center; gap:0.5rem;">
+      <span style="font-size:0.8rem; color:var(--text-muted);">Related Triad:</span>
+      <a href="../cases/122-destinus-ruta-block2.html" class="badge badge-hal" style="margin-right:0.35rem;">🔗 Case #122</a><a href="../cases/120-bavovna-bars.html" class="badge badge-hal" style="margin-right:0.35rem;">🔗 Case #120</a><a href="../cases/117-zone5-rusty-dagger.html" class="badge badge-hal" style="margin-right:0.35rem;">🔗 Case #117</a>
+      <a href="../cases/121-destinus-ruta-block1.html" class="badge" style="background:var(--accent); color:#fff;">Full Study →</a>
+    </div>
+  </div>
+</article>
+<article class="reddit-card case-item" data-domain="UAV" data-vendor="destinus" id="case-122">
+  <div class="card-meta">
+    <span>Posted by <strong>Serhii Khylevych</strong> (Systems Architect)</span>
+    <span>•</span>
+    <span>2026-12-03</span>
+    <span>•</span>
+    <a href="../domains/uav.html" class="badge badge-uav">UAV</a>
+    <a href="../vendors/index.html#destinus" class="badge badge-vendor">Destinus</a>
+  </div>
+  <h2 class="card-title">
+    <a href="../cases/122-destinus-ruta-block2.html">Case #122: Ruta Block 2 (Destinus)</a>
+  </h2>
+
+  <div class="token-banner">
+    <div><strong>UWE Token:</strong> <code>UAV: AM-TK-DO</code></div>
+    <div style="font-size:0.82rem; color:var(--text-muted); margin-top:0.25rem;">UAV: Atmospheric Medium • C3 • Turbojet • Kinetic Strike • Deep Strike • Optical/TERCOM</div>
+  </div>
+
+  <div class="hal-box">
+    <div class="hal-title">⚙️ Tested HAL Contract: <a href="../hal/index.html#ILongRangeTercomOpticalDirector"><code>ILongRangeTercomOpticalDirector</code></a></div>
+    <div><em>"Scales TERCOM + EO/IR low-altitude GNSS-denied penetration to ~700 km range with 250 kg warhead."</em></div>
+  </div>
+
+  <div class="pros-cons-grid">
+    <div class="col-pro">
+      <h4>🟢 Physical Superiority (Compliance with Law of Kinematics)</h4>
+      <ul class="points"><li>~700 km range and 250 kg warhead for hardened targets.</li><li>Low-altitude GNSS-denied penetration.</li></ul>
+    </div>
+    <div class="col-con">
+      <h4>🔴 Engineering Vulnerabilities & Cyber-Physical Limits</h4>
+      <ul class="points"><li>Larger airframe increases RCS compared to Block 1.</li></ul>
+    </div>
+  </div>
+
+  <div class="lesson-box">
+    <strong>💡 Architectural Lesson for UWE:</strong> Scaling warhead mass to 250 kg bridges tactical OWEs and heavy strategic cruise missiles.
+  </div>
+
+  <div class="citation-box">
+    <div>
+      <strong>OSINT Source:</strong> <a href="https://www.hisutton.com" target="_blank" rel="noopener">Covert Shores ↗</a>
+    </div>
+    <div style="display:flex; align-items:center; gap:0.5rem;">
+      <span style="font-size:0.8rem; color:var(--text-muted);">Related Triad:</span>
+      <a href="../cases/121-destinus-ruta-block1.html" class="badge badge-hal" style="margin-right:0.35rem;">🔗 Case #121</a><a href="../cases/123-firepoint-fp5-flamingo.html" class="badge badge-hal" style="margin-right:0.35rem;">🔗 Case #123</a><a href="../cases/117-zone5-rusty-dagger.html" class="badge badge-hal" style="margin-right:0.35rem;">🔗 Case #117</a>
+      <a href="../cases/122-destinus-ruta-block2.html" class="badge" style="background:var(--accent); color:#fff;">Full Study →</a>
+    </div>
+  </div>
+</article>
+<article class="reddit-card case-item" data-domain="UAV" data-vendor="fire-point" id="case-123">
+  <div class="card-meta">
+    <span>Posted by <strong>Serhii Khylevych</strong> (Systems Architect)</span>
+    <span>•</span>
+    <span>2026-12-03</span>
+    <span>•</span>
+    <a href="../domains/uav.html" class="badge badge-uav">UAV</a>
+    <a href="../vendors/index.html#fire-point" class="badge badge-vendor">Fire Point</a>
+  </div>
+  <h2 class="card-title">
+    <a href="../cases/123-firepoint-fp5-flamingo.html">Case #123: FP-5 Flamingo (Fire Point)</a>
+  </h2>
+
+  <div class="token-banner">
+    <div><strong>UWE Token:</strong> <code>UAV: AH-TK-DR</code></div>
+    <div style="font-size:0.82rem; color:var(--text-muted); margin-top:0.25rem;">UAV: Atmospheric Heavy • C4 • Turbofan • Kinetic Strike • Deep Strike • Redundant Mesh OITL</div>
+  </div>
+
+  <div class="hal-box">
+    <div class="hal-title">⚙️ Tested HAL Contract: <a href="../hal/index.html#IStrategicTurbofanHeavyStrikeDirector"><code>IStrategicTurbofanHeavyStrikeDirector</code></a></div>
+    <div><em>"Governs 6t strategic jet-planer (AI-25TL turbofan, 850-950 km/h, 3,000 km) with mesh OITL telemetry."</em></div>
+  </div>
+
+  <div class="pros-cons-grid">
+    <div class="col-pro">
+      <h4>🟢 Physical Superiority (Compliance with Law of Kinematics)</h4>
+      <ul class="points"><li>1,150 kg warhead and 3,000 km range at 850-950 km/h.</li><li>Uses proven AI-25TL turbofan.</li></ul>
+    </div>
+    <div class="col-con">
+      <h4>🔴 Engineering Vulnerabilities & Cyber-Physical Limits</h4>
+      <ul class="points"><li>6t MTOW and 12-14m span require C4 launch infrastructure.</li></ul>
+    </div>
+  </div>
+
+  <div class="lesson-box">
+    <strong>💡 Architectural Lesson for UWE:</strong> Repurposing legacy trainer turbofans (AI-25TL) unlocks 3,000 km strategic strike mass.
+  </div>
+
+  <div class="citation-box">
+    <div>
+      <strong>OSINT Source:</strong> <a href="https://www.hisutton.com" target="_blank" rel="noopener">Covert Shores ↗</a>
+    </div>
+    <div style="display:flex; align-items:center; gap:0.5rem;">
+      <span style="font-size:0.8rem; color:var(--text-muted);">Related Triad:</span>
+      <a href="../cases/119-peklo-missile-drone.html" class="badge badge-hal" style="margin-right:0.35rem;">🔗 Case #119</a><a href="../cases/122-destinus-ruta-block2.html" class="badge badge-hal" style="margin-right:0.35rem;">🔗 Case #122</a><a href="../cases/117-zone5-rusty-dagger.html" class="badge badge-hal" style="margin-right:0.35rem;">🔗 Case #117</a>
+      <a href="../cases/123-firepoint-fp5-flamingo.html" class="badge" style="background:var(--accent); color:#fff;">Full Study →</a>
+    </div>
+  </div>
+</article>
+<article class="reddit-card case-item" data-domain="UAV" data-vendor="russian-defense-industry" id="case-124">
+  <div class="card-meta">
+    <span>Posted by <strong>Serhii Khylevych</strong> (Systems Architect)</span>
+    <span>•</span>
+    <span>2026-12-03</span>
+    <span>•</span>
+    <a href="../domains/uav.html" class="badge badge-uav">UAV</a>
+    <a href="../vendors/index.html#russian-defense-industry" class="badge badge-vendor">Russian Defense Industry</a>
+  </div>
+  <h2 class="card-title">
+    <a href="../cases/124-geran4-jet.html">Case #124: Geran-4 Jet OWE</a>
+  </h2>
+
+  <div class="token-banner">
+    <div><strong>UWE Token:</strong> <code>UAV: AM-TK-DO</code></div>
+    <div style="font-size:0.82rem; color:var(--text-muted); margin-top:0.25rem;">UAV: Atmospheric Medium • C2 • Turbojet • Kinetic Strike • Deep Strike • Optical AI</div>
+  </div>
+
+  <div class="hal-box">
+    <div class="hal-title">⚙️ Tested HAL Contract: <a href="../hal/index.html#ICompositeAirframeOpticalStrikeDirector"><code>ICompositeAirframeOpticalStrikeDirector</code></a></div>
+    <div><em>"Controls composite jet OWE (300-400+ km/h, Telefly turbojet) with optical/AI terminal seeker."</em></div>
+  </div>
+
+  <div class="pros-cons-grid">
+    <div class="col-pro">
+      <h4>🟢 Physical Superiority (Compliance with Law of Kinematics)</h4>
+      <ul class="points"><li>300-400+ km/h speed evades slow piston/propeller C-UAS interceptors.</li><li>Optical/AI terminal seeker.</li></ul>
+    </div>
+    <div class="col-con">
+      <h4>🔴 Engineering Vulnerabilities & Cyber-Physical Limits</h4>
+      <ul class="points"><li>High thermal signature from exposed Telefly turbojet.</li></ul>
+    </div>
+  </div>
+
+  <div class="lesson-box">
+    <strong>💡 Architectural Lesson for UWE:</strong> Adversary shift from piston to turbojet OWEs forces defender C-UAS to adopt jet interceptors.
+  </div>
+
+  <div class="citation-box">
+    <div>
+      <strong>OSINT Source:</strong> <a href="https://www.hisutton.com" target="_blank" rel="noopener">Covert Shores ↗</a>
+    </div>
+    <div style="display:flex; align-items:center; gap:0.5rem;">
+      <span style="font-size:0.8rem; color:var(--text-muted);">Related Triad:</span>
+      <a href="../cases/125-molniya-filin.html" class="badge badge-hal" style="margin-right:0.35rem;">🔗 Case #125</a><a href="../cases/127-geran5-jet.html" class="badge badge-hal" style="margin-right:0.35rem;">🔗 Case #127</a><a href="../cases/114-stellar-exploration-interceptor.html" class="badge badge-hal" style="margin-right:0.35rem;">🔗 Case #114</a>
+      <a href="../cases/124-geran4-jet.html" class="badge" style="background:var(--accent); color:#fff;">Full Study →</a>
+    </div>
+  </div>
+</article>
+<article class="reddit-card case-item" data-domain="UAV" data-vendor="npo-molniya" id="case-125">
+  <div class="card-meta">
+    <span>Posted by <strong>Serhii Khylevych</strong> (Systems Architect)</span>
+    <span>•</span>
+    <span>2026-12-03</span>
+    <span>•</span>
+    <a href="../domains/uav.html" class="badge badge-uav">UAV</a>
+    <a href="../vendors/index.html#npo-molniya" class="badge badge-vendor">NPO Molniya</a>
+  </div>
+  <h2 class="card-title">
+    <a href="../cases/125-molniya-filin.html">Case #125: Filin (NPO Molniya)</a>
+  </h2>
+
+  <div class="token-banner">
+    <div><strong>UWE Token:</strong> <code>UAV: AM-TK-DA</code></div>
+    <div style="font-size:0.82rem; color:var(--text-muted); margin-top:0.25rem;">UAV: Atmospheric Medium • C2 • Turbojet • Kinetic Strike • Deep Strike • Anti-Jam</div>
+  </div>
+
+  <div class="hal-box">
+    <div class="hal-title">⚙️ Tested HAL Contract: <a href="../hal/index.html#ILowCostCompositeTurbojetDirector"><code>ILowCostCompositeTurbojetDirector</code></a></div>
+    <div><em>"Manages low-cost fiberglass/3D-printed jet-planer up to 800 km/h and 1,200 km range."</em></div>
+  </div>
+
+  <div class="pros-cons-grid">
+    <div class="col-pro">
+      <h4>🟢 Physical Superiority (Compliance with Law of Kinematics)</h4>
+      <ul class="points"><li>Low-cost fiberglass/3D-printed airframe (50-100 kg warhead).</li><li>Up to 800 km/h dash speed.</li></ul>
+    </div>
+    <div class="col-con">
+      <h4>🔴 Engineering Vulnerabilities & Cyber-Physical Limits</h4>
+      <ul class="points"><li>3D-printed/fiberglass airframe limits high-G evasive maneuvering.</li></ul>
+    </div>
+  </div>
+
+  <div class="lesson-box">
+    <strong>💡 Architectural Lesson for UWE:</strong> Additive manufacturing lowers unit cost of 800 km/h jet-planers for saturation attacks.
+  </div>
+
+  <div class="citation-box">
+    <div>
+      <strong>OSINT Source:</strong> <a href="https://www.hisutton.com" target="_blank" rel="noopener">Covert Shores ↗</a>
+    </div>
+    <div style="display:flex; align-items:center; gap:0.5rem;">
+      <span style="font-size:0.8rem; color:var(--text-muted);">Related Triad:</span>
+      <a href="../cases/124-geran4-jet.html" class="badge badge-hal" style="margin-right:0.35rem;">🔗 Case #124</a><a href="../cases/126-kronshtadt-banderol.html" class="badge badge-hal" style="margin-right:0.35rem;">🔗 Case #126</a><a href="../cases/127-geran5-jet.html" class="badge badge-hal" style="margin-right:0.35rem;">🔗 Case #127</a>
+      <a href="../cases/125-molniya-filin.html" class="badge" style="background:var(--accent); color:#fff;">Full Study →</a>
+    </div>
+  </div>
+</article>
+<article class="reddit-card case-item" data-domain="UAV" data-vendor="kronshtadt" id="case-126">
+  <div class="card-meta">
+    <span>Posted by <strong>Serhii Khylevych</strong> (Systems Architect)</span>
+    <span>•</span>
+    <span>2026-12-03</span>
+    <span>•</span>
+    <a href="../domains/uav.html" class="badge badge-uav">UAV</a>
+    <a href="../vendors/index.html#kronshtadt" class="badge badge-vendor">Kronshtadt</a>
+  </div>
+  <h2 class="card-title">
+    <a href="../cases/126-kronshtadt-banderol.html">Case #126: Banderol (S8000, Kronshtadt)</a>
+  </h2>
+
+  <div class="token-banner">
+    <div><strong>UWE Token:</strong> <code>UAV: AM-TK-DR</code></div>
+    <div style="font-size:0.82rem; color:var(--text-muted); margin-top:0.25rem;">UAV: Atmospheric Medium • C3 • Turbojet • Kinetic Strike • Deep Strike • Relay/SATCOM</div>
+  </div>
+
+  <div class="hal-box">
+    <div class="hal-title">⚙️ Tested HAL Contract: <a href="../hal/index.html#IAirLaunchedModularCruiseDirector"><code>IAirLaunchedModularCruiseDirector</code></a></div>
+    <div><em>"Executes air-launched modular cruise (~700 km/h, ~500 km range, 150 kg warhead) with relay/SATCOM."</em></div>
+  </div>
+
+  <div class="pros-cons-grid">
+    <div class="col-pro">
+      <h4>🟢 Physical Superiority (Compliance with Law of Kinematics)</h4>
+      <ul class="points"><li>Air-launched standoff release extends effective range.</li><li>150 kg warhead with SW800Pro turbojet.</li></ul>
+    </div>
+    <div class="col-con">
+      <h4>🔴 Engineering Vulnerabilities & Cyber-Physical Limits</h4>
+      <ul class="points"><li>Relay/SATCOM link susceptible to directional jamming.</li></ul>
+    </div>
+  </div>
+
+  <div class="lesson-box">
+    <strong>💡 Architectural Lesson for UWE:</strong> Air-launched low-cost jet-planers multiply tactical aviation standoff strike capacity.
+  </div>
+
+  <div class="citation-box">
+    <div>
+      <strong>OSINT Source:</strong> <a href="https://www.hisutton.com" target="_blank" rel="noopener">Covert Shores ↗</a>
+    </div>
+    <div style="display:flex; align-items:center; gap:0.5rem;">
+      <span style="font-size:0.8rem; color:var(--text-muted);">Related Triad:</span>
+      <a href="../cases/125-molniya-filin.html" class="badge badge-hal" style="margin-right:0.35rem;">🔗 Case #125</a><a href="../cases/127-geran5-jet.html" class="badge badge-hal" style="margin-right:0.35rem;">🔗 Case #127</a><a href="../cases/128-geran5-k5k.html" class="badge badge-hal" style="margin-right:0.35rem;">🔗 Case #128</a>
+      <a href="../cases/126-kronshtadt-banderol.html" class="badge" style="background:var(--accent); color:#fff;">Full Study →</a>
+    </div>
+  </div>
+</article>
+<article class="reddit-card case-item" data-domain="UAV" data-vendor="russian-defense-industry" id="case-127">
+  <div class="card-meta">
+    <span>Posted by <strong>Serhii Khylevych</strong> (Systems Architect)</span>
+    <span>•</span>
+    <span>2026-12-03</span>
+    <span>•</span>
+    <a href="../domains/uav.html" class="badge badge-uav">UAV</a>
+    <a href="../vendors/index.html#russian-defense-industry" class="badge badge-vendor">Russian Defense Industry</a>
+  </div>
+  <h2 class="card-title">
+    <a href="../cases/127-geran5-jet.html">Case #127: Geran-5 Jet OWE</a>
+  </h2>
+
+  <div class="token-banner">
+    <div><strong>UWE Token:</strong> <code>UAV: AM-TK-DA</code></div>
+    <div style="font-size:0.82rem; color:var(--text-muted); margin-top:0.25rem;">UAV: Atmospheric Medium • C3 • Turbojet • Kinetic Strike • Deep Strike • Anti-Jam</div>
+  </div>
+
+  <div class="hal-box">
+    <div class="hal-title">⚙️ Tested HAL Contract: <a href="../hal/index.html#IScaledTurbojetAirframeDirector"><code>IScaledTurbojetAirframeDirector</code></a></div>
+    <div><em>"Controls scaled jet-powered OWE airframe for deep-strike saturation beyond propeller interception envelopes."</em></div>
+  </div>
+
+  <div class="pros-cons-grid">
+    <div class="col-pro">
+      <h4>🟢 Physical Superiority (Compliance with Law of Kinematics)</h4>
+      <ul class="points"><li>Bypasses propeller-driven C-UAS interception envelopes.</li><li>Scaled payload and range for saturation.</li></ul>
+    </div>
+    <div class="col-con">
+      <h4>🔴 Engineering Vulnerabilities & Cyber-Physical Limits</h4>
+      <ul class="points"><li>Higher cost and logistics footprint than Geran-2.</li></ul>
+    </div>
+  </div>
+
+  <div class="lesson-box">
+    <strong>💡 Architectural Lesson for UWE:</strong> Deep-strike saturation is migrating to high-subsonic jet airframes.
+  </div>
+
+  <div class="citation-box">
+    <div>
+      <strong>OSINT Source:</strong> <a href="https://www.hisutton.com" target="_blank" rel="noopener">Covert Shores ↗</a>
+    </div>
+    <div style="display:flex; align-items:center; gap:0.5rem;">
+      <span style="font-size:0.8rem; color:var(--text-muted);">Related Triad:</span>
+      <a href="../cases/124-geran4-jet.html" class="badge badge-hal" style="margin-right:0.35rem;">🔗 Case #124</a><a href="../cases/128-geran5-k5k.html" class="badge badge-hal" style="margin-right:0.35rem;">🔗 Case #128</a><a href="../cases/125-molniya-filin.html" class="badge badge-hal" style="margin-right:0.35rem;">🔗 Case #125</a>
+      <a href="../cases/127-geran5-jet.html" class="badge" style="background:var(--accent); color:#fff;">Full Study →</a>
+    </div>
+  </div>
+</article>
+<article class="reddit-card case-item" data-domain="UAV" data-vendor="russian-defense-industry" id="case-128">
+  <div class="card-meta">
+    <span>Posted by <strong>Serhii Khylevych</strong> (Systems Architect)</span>
+    <span>•</span>
+    <span>2026-12-03</span>
+    <span>•</span>
+    <a href="../domains/uav.html" class="badge badge-uav">UAV</a>
+    <a href="../vendors/index.html#russian-defense-industry" class="badge badge-vendor">Russian Defense Industry</a>
+  </div>
+  <h2 class="card-title">
+    <a href="../cases/128-geran5-k5k.html">Case #128: Geran-5 K5-K</a>
+  </h2>
+
+  <div class="token-banner">
+    <div><strong>UWE Token:</strong> <code>UAV: AM-TK-DA</code></div>
+    <div style="font-size:0.82rem; color:var(--text-muted); margin-top:0.25rem;">UAV: Atmospheric Medium • C2 • Turbojet TRD-200 • Kinetic Strike • Deep Strike • Anti-Jam</div>
+  </div>
+
+  <div class="hal-box">
+    <div class="hal-title">⚙️ Tested HAL Contract: <a href="../hal/index.html#IHighAltitudeSprintStrikeDirector"><code>IHighAltitudeSprintStrikeDirector</code></a></div>
+    <div><em>"Manages shortened Geran-5 (~4m, TRD-200, 450-1,000 km/h, 6 km ceiling) with 90 kg thermobaric warhead."</em></div>
+  </div>
+
+  <div class="pros-cons-grid">
+    <div class="col-pro">
+      <h4>🟢 Physical Superiority (Compliance with Law of Kinematics)</h4>
+      <ul class="points"><li>450-1,000 km/h sprint speed and 6 km ceiling.</li><li>90 kg thermobaric warhead.</li></ul>
+    </div>
+    <div class="col-con">
+      <h4>🔴 Engineering Vulnerabilities & Cyber-Physical Limits</h4>
+      <ul class="points"><li>Shortened airframe reduces fuel volume and range.</li></ul>
+    </div>
+  </div>
+
+  <div class="lesson-box">
+    <strong>💡 Architectural Lesson for UWE:</strong> High-altitude 1,000 km/h sprint profiles force defenders to expend expensive SAMs.
+  </div>
+
+  <div class="citation-box">
+    <div>
+      <strong>OSINT Source:</strong> <a href="https://www.hisutton.com" target="_blank" rel="noopener">Covert Shores ↗</a>
+    </div>
+    <div style="display:flex; align-items:center; gap:0.5rem;">
+      <span style="font-size:0.8rem; color:var(--text-muted);">Related Triad:</span>
+      <a href="../cases/127-geran5-jet.html" class="badge badge-hal" style="margin-right:0.35rem;">🔗 Case #127</a><a href="../cases/124-geran4-jet.html" class="badge badge-hal" style="margin-right:0.35rem;">🔗 Case #124</a><a href="../cases/126-kronshtadt-banderol.html" class="badge badge-hal" style="margin-right:0.35rem;">🔗 Case #126</a>
+      <a href="../cases/128-geran5-k5k.html" class="badge" style="background:var(--accent); color:#fff;">Full Study →</a>
+    </div>
+  </div>
+</article>
+<article class="reddit-card case-item" data-domain="UAV" data-vendor="kbp-international" id="case-129">
+  <div class="card-meta">
+    <span>Posted by <strong>Serhii Khylevych</strong> (Systems Architect)</span>
+    <span>•</span>
+    <span>2026-12-04</span>
+    <span>•</span>
+    <a href="../domains/uav.html" class="badge badge-uav">UAV</a>
+    <a href="../vendors/index.html#kbp-international" class="badge badge-vendor">KBP International</a>
+  </div>
+  <h2 class="card-title">
+    <a href="../cases/129-kbp-gryf-mothership.html">Case #129: KBP International GRYF (C-UAS Mothership)</a>
+  </h2>
+
+  <div class="token-banner">
+    <div><strong>UWE Token:</strong> <code>UAV: AM-PC-PR</code></div>
+    <div style="font-size:0.82rem; color:var(--text-muted); margin-top:0.25rem;">UAV: Atmospheric Medium • C2 • Piston Pusher • Carrier • Patrol/C-UAS • Redundant RF</div>
+  </div>
+
+  <div class="hal-box">
+    <div class="hal-title">⚙️ Tested HAL Contract: <a href="../hal/index.html#IParasiteInterceptorReleaseDirector"><code>IParasiteInterceptorReleaseDirector</code></a></div>
+    <div><em>"Decouples 12h piston loiter (150 km/h, 500 km range) from high-C terminal interceptor sprint across 4 hardpoints."</em></div>
+  </div>
+
+  <div class="pros-cons-grid">
+    <div class="col-pro">
+      <h4>🟢 Physical Superiority (Compliance with Law of Kinematics)</h4>
+      <ul class="points"><li>12h piston endurance carrying 50 kg across 4 hardpoints (Odin interceptors).</li><li>Decouples persistent loiter from high-C terminal sprint (UWE Law 3).</li></ul>
+    </div>
+    <div class="col-con">
+      <h4>🔴 Engineering Vulnerabilities & Cyber-Physical Limits</h4>
+      <ul class="points"><li>150 km/h carrier speed vulnerable if enemy fighters enter patrol zone.</li></ul>
+    </div>
+  </div>
+
+  <div class="lesson-box">
+    <strong>💡 Architectural Lesson for UWE:</strong> Airborne motherships solve the battery endurance bottleneck of C-UAS interceptors.
+  </div>
+
+  <div class="citation-box">
+    <div>
+      <strong>OSINT Source:</strong> <a href="https://lnkd.in/p/eu93yyCh" target="_blank" rel="noopener">Future Forces Forum ↗</a>
+    </div>
+    <div style="display:flex; align-items:center; gap:0.5rem;">
+      <span style="font-size:0.8rem; color:var(--text-muted);">Related Triad:</span>
+      <a href="../cases/19-petrel-aero-sky.html" class="badge badge-hal" style="margin-right:0.35rem;">🔗 Case #19</a><a href="../cases/114-stellar-exploration-interceptor.html" class="badge badge-hal" style="margin-right:0.35rem;">🔗 Case #114</a><a href="../cases/109-rannon-40mm-cuas.html" class="badge badge-hal" style="margin-right:0.35rem;">🔗 Case #109</a>
+      <a href="../cases/129-kbp-gryf-mothership.html" class="badge" style="background:var(--accent); color:#fff;">Full Study →</a>
+    </div>
+  </div>
+</article>
+<article class="reddit-card case-item" data-domain="UAV" data-vendor="nuaa-hkust" id="case-130">
+  <div class="card-meta">
+    <span>Posted by <strong>Serhii Khylevych</strong> (Systems Architect)</span>
+    <span>•</span>
+    <span>2026-12-05</span>
+    <span>•</span>
+    <a href="../domains/uav.html" class="badge badge-uav">UAV</a>
+    <a href="../vendors/index.html#nuaa-hkust" class="badge badge-vendor">NUAA & HKUST</a>
+  </div>
+  <h2 class="card-title">
+    <a href="../cases/130-nuaa-hkust-a2a-uav.html">Case #130: NUAA & HKUST A2A-UAV Multimodal Platform</a>
+  </h2>
+
+  <div class="token-banner">
+    <div><strong>UWE Token:</strong> <code>UAV: AM-PS-PR</code></div>
+    <div style="font-size:0.82rem; color:var(--text-muted); margin-top:0.25rem;">UAV: Atmospheric Medium • C2 • Piston/Hybrid • Sensor Fusion • Patrol • Redundant Mesh</div>
+  </div>
+
+  <div class="hal-box">
+    <div class="hal-title">⚙️ Tested HAL Contract: <a href="../hal/index.html#IHardwareTriggerTimeSyncGovernor"><code>IHardwareTriggerTimeSyncGovernor</code></a></div>
+    <div><em>"Enforces PPS-synced FP4 ROI/STFT onboard triage and elastic compute offload down 300 km mesh to ground nodes."</em></div>
+  </div>
+
+  <div class="pros-cons-grid">
+    <div class="col-pro">
+      <h4>🟢 Physical Superiority (Compliance with Law of Kinematics)</h4>
+      <ul class="points"><li>5-modality A2A dataset (105,294 samples; RF IQ, 77 GHz radar, RGB/LWIR, 5.7K Pano).</li><li>PPS hardware sync eliminates 20-60m spatial smear at combat closure speeds.</li></ul>
+    </div>
+    <div class="col-con">
+      <h4>🔴 Engineering Vulnerabilities & Cyber-Physical Limits</h4>
+      <ul class="points"><li>Naive FP32 pipeline (~397 TFLOPS @ 30 fps) exceeds airborne SWaP-C without FP4 triage.</li></ul>
+    </div>
+  </div>
+
+  <div class="lesson-box">
+    <strong>💡 Architectural Lesson for UWE:</strong> Composite airborne relay + elastic C4 compute offload solves multimodal A2A sensor SWaP-C.
+  </div>
+
+  <div class="citation-box">
+    <div>
+      <strong>OSINT Source:</strong> <a href="https://github.com/lht-research/A2A-UAV" target="_blank" rel="noopener">arXiv:2611.21311v1 ↗</a>
+    </div>
+    <div style="display:flex; align-items:center; gap:0.5rem;">
+      <span style="font-size:0.8rem; color:var(--text-muted);">Related Triad:</span>
+      <a href="../cases/114-stellar-exploration-interceptor.html" class="badge badge-hal" style="margin-right:0.35rem;">🔗 Case #114</a>
+      <a href="../cases/130-nuaa-hkust-a2a-uav.html" class="badge" style="background:var(--accent); color:#fff;">Full Study →</a>
+    </div>
+  </div>
+</article>
+<article class="reddit-card case-item" data-domain="UAV" data-vendor="cht7-aerospace" id="case-163">
+  <div class="card-meta">
+    <span>Posted by <strong>Serhii Khylevych</strong> (Systems Architect)</span>
+    <span>•</span>
+    <span>2026-12-14</span>
+    <span>•</span>
+    <a href="../domains/uav.html" class="badge badge-uav">UAV</a>
+    <a href="../vendors/index.html#cht7-aerospace" class="badge badge-vendor">CHT-7 Aerospace</a>
+  </div>
+  <h2 class="card-title">
+    <a href="../cases/163-cht7-solar-haps.html">Case #163: CHT-7 Stratospheric Solar HAPS (20 km / 48 m)</a>
+  </h2>
+
+  <div class="token-banner">
+    <div><strong>UWE Token:</strong> <code>UAV: AS-EI-SR</code></div>
+    <div style="font-size:0.82rem; color:var(--text-muted); margin-top:0.25rem;">UAV: Atmospheric Stratospheric • C4 • Electric Solar • ISR • Strategic • Redundant</div>
+  </div>
+
+  <div class="hal-box">
+    <div class="hal-title">⚙️ Tested HAL Contract: <a href="../hal/index.html#IStratosphericEnergyContinuity"><code>IStratosphericEnergyContinuity</code></a></div>
+    <div><em>"Orchestrates cross-domain UOV <-> UAV <-> USV/UGV handoffs to overcome nocturnal/altitude solar HAPS limits."</em></div>
+  </div>
+
+  <div class="pros-cons-grid">
+    <div class="col-pro">
+      <h4>🟢 Physical Superiority (Compliance with Law of Kinematics)</h4>
+      <ul class="points"><li>Persistent stratospheric recon at 20 km altitude with 48 m wingspan.</li><li>Zero fuel consumption during sunlit loiter.</li></ul>
+    </div>
+    <div class="col-con">
+      <h4>🔴 Engineering Vulnerabilities & Cyber-Physical Limits</h4>
+      <ul class="points"><li>Hard dependency on >10,000 m altitude and Earth sunlit side; unsuitable for direct combat.</li></ul>
+    </div>
+  </div>
+
+  <div class="lesson-box">
+    <strong>💡 Architectural Lesson for UWE:</strong> Solar HAPS requires cross-domain UWE orchestration to deliver operational-strategic continuity.
+  </div>
+
+  <div class="citation-box">
+    <div>
+      <strong>OSINT Source:</strong> <a href="https://sshill.github.io/UWE-concept-proof/" target="_blank" rel="noopener">DroneWars / Local Case ↗</a>
+    </div>
+    <div style="display:flex; align-items:center; gap:0.5rem;">
+      <span style="font-size:0.8rem; color:var(--text-muted);">Related Triad:</span>
+      <a href="../cases/16-rq81-diana.html" class="badge badge-hal" style="margin-right:0.35rem;">🔗 Case #16</a><a href="../cases/162-iceye-tactical-access.html" class="badge badge-hal" style="margin-right:0.35rem;">🔗 Case #162</a><a href="../cases/167-space-war-uov-constellations.html" class="badge badge-hal" style="margin-right:0.35rem;">🔗 Case #167</a>
+      <a href="../cases/163-cht7-solar-haps.html" class="badge" style="background:var(--accent); color:#fff;">Full Study →</a>
     </div>
   </div>
 </article>
