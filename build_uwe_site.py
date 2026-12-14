@@ -2411,7 +2411,7 @@ def render_case_card(case, depth=0):
     rel = "../" * depth
     pros_li = "".join(f"<li>{p}</li>" for p in case["advantages"])
     cons_li = "".join(f"<li>{c}</li>" for c in case["vulnerabilities"])
-    related_badges = "".join(f'<a href="{rel}cases/{r}.html" class="badge badge-hal" style="margin-right:0.35rem;">🔗 Case #{r[:2]}</a>' for r in case.get("related", []))
+    related_badges = "".join(f'<a href="{rel}cases/{r}.html" class="badge badge-hal" style="margin-right:0.35rem;">🔗 Case #{r.split('-')[0]}</a>' for r in case.get("related", []))
     
     return f"""<article class="reddit-card case-item" data-domain="{case['domain']}" data-vendor="{case['vendor_slug']}" id="case-{case['id']}">
   <div class="card-meta">
@@ -2718,7 +2718,7 @@ def build_case_pages():
     for case in CASES_DATA:
         pros_li = "".join(f"<li>{p}</li>" for p in case["advantages"])
         cons_li = "".join(f"<li>{c}</li>" for c in case["vulnerabilities"])
-        related_links = "".join(f'<p style="margin:0.25rem 0;"><a href="{r}.html" class="badge badge-hal">Case #{r[:2]} Study →</a></p>' for r in case.get("related", []))
+        related_links = "".join(f'<p style="margin:0.25rem 0;"><a href="{r}.html" class="badge badge-hal">Case #{r.split('-')[0]} Study →</a></p>' for r in case.get("related", []))
         c2_notice = ""
         if case["domain"] == "C4":
             c2_notice = f"""<div class="lesson-box">
@@ -5026,7 +5026,6 @@ ALLOWED_COLLISIONS = {
     "UAV: AL-TK-DA": {"115-modini-dart250", "116-nyan-jet", "118-ukrjet-uj08-skyline300", "119-peklo-missile-drone"},
     "UAV: AM-TK-DA": {"117-zone5-rusty-dagger", "125-molniya-filin", "127-geran5-jet", "128-geran5-k5k"},
     "UAV: AM-TK-DO": {"121-destinus-ruta-block1", "122-destinus-ruta-block2", "124-geran4-jet"},
-    "UAV: AM-TK-DR": {"126-kronshtadt-banderol"},
     "UOV: LM-CA-HR": {"10-orbital-guardian", "31-spm-kondratyuk", "162-iceye-tactical-access", "167-space-war-uov-constellations"},
     "USV: SL-PA-DR": {"06-exail-usv", "159-baltic-gnss-spoofing"},
     "USV: PM-DE-AR": {"28-south-china-reef", "166-hanwha-containerized-law2"},
@@ -5037,6 +5036,8 @@ ALLOWED_COLLISIONS = {
 def validate_uwe_integrity(cases, vendors, domains, docs_root):
     if len(cases) != 144:
         raise ValueError(f"Expected 144 cases, found {len(cases)}")
+    if len({c["id"] for c in cases}) != 144:
+        raise ValueError("Duplicate case ID detected")
     if len({c["slug"] for c in cases}) != 144:
         raise ValueError("Duplicate case slug detected")
     if len(vendors) != len({v["slug"] for v in vendors}):
@@ -5106,8 +5107,8 @@ def validate_uwe_integrity(cases, vendors, domains, docs_root):
 
     cases_dir = (Path(docs_root) / "cases").resolve()
     generated_case_files = list(cases_dir.glob("[0-9][0-9]*-*.html"))
-    if len(generated_case_files) != 144:
-        raise ValueError(f"Expected 144 generated case files, found {len(generated_case_files)}")
+    if len(generated_case_files) != 144 or {p.stem for p in generated_case_files} != {c["slug"] for c in cases}:
+        raise ValueError(f"Generated case files mismatch: found {len(generated_case_files)}")
     for rel_path in ("c4/index.html", C4_ARTICLE_PATH, C4_JOINT_OP_PATH, C4_OFFICER_PATH):
         if not (Path(docs_root) / rel_path).is_file():
             raise ValueError(f"Missing C2/C4 article page: {rel_path}")
