@@ -16,7 +16,7 @@
   <nav class="nav-links">
     <a href="../index.html" class="">Hub</a>
     <a href="../domains/index.html" class="active">Taxonomy & Domains</a>
-    <a href="../cases/index.html" class="">110 Benchmarks</a>
+    <a href="../cases/index.html" class="">144 Benchmarks</a>
 <a href="../c4/index.html" class="">C4 Architecture &amp; Articles</a>
     <a href="../vendors/index.html" class="">Vendors & OEMs</a>
 <a href="../hal/index.html" class="">HAL Registry</a>
@@ -157,7 +157,7 @@
 
 
     <div style="margin-top:2.5rem; border-top:2px solid var(--border); padding-top:1.5rem;">
-      <h2 style="font-size:1.35rem; margin-bottom:1rem;">🔬 Empirical Benchmarks in USV (8 Cases)</h2>
+      <h2 style="font-size:1.35rem; margin-bottom:1rem;">🔬 Empirical Benchmarks in USV (10 Cases)</h2>
       <p style="color:var(--text-muted); font-size:0.9rem; margin-bottom:1rem;">Empirical validation of platforms operating within the USV physical envelope:</p>
       <div>
         <article class="reddit-card case-item" data-domain="USV" data-vendor="exail" id="case-06">
@@ -549,6 +549,104 @@
       <span style="font-size:0.8rem; color:var(--text-muted);">Related Triad:</span>
       <a href="../cases/01-honda-evtol.html" class="badge badge-hal" style="margin-right:0.35rem;">🔗 Case #01</a><a href="../cases/02-slimak-ugv.html" class="badge badge-hal" style="margin-right:0.35rem;">🔗 Case #02</a><a href="../cases/07-ghostshark-auv.html" class="badge badge-hal" style="margin-right:0.35rem;">🔗 Case #07</a>
       <a href="../cases/108-saildrone-surveyor-sd3001.html" class="badge" style="background:var(--accent); color:#fff;">Full Study →</a>
+    </div>
+  </div>
+</article>
+<article class="reddit-card case-item" data-domain="USV" data-vendor="baltic-maritime-defense" id="case-159">
+  <div class="card-meta">
+    <span>Posted by <strong>Serhii Khylevych</strong> (Systems Architect)</span>
+    <span>•</span>
+    <span>2026-12-14</span>
+    <span>•</span>
+    <a href="../domains/usv.html" class="badge badge-usv">USV</a>
+    <a href="../vendors/index.html#baltic-maritime-defense" class="badge badge-vendor">Baltic Maritime Defense</a>
+  </div>
+  <h2 class="card-title">
+    <a href="../cases/159-baltic-gnss-spoofing.html">Case #159: Baltic GNSS Spoofing & Maritime Illusion</a>
+  </h2>
+
+  <div class="token-banner">
+    <div><strong>UWE Token:</strong> <code>USV: SL-PA-DR</code></div>
+    <div style="font-size:0.82rem; color:var(--text-muted); margin-top:0.25rem;">USV: Surface • C2 • Propulsion • Anti-Spoof • Defense • Redundant INS/DVL</div>
+  </div>
+
+  <div class="hal-box">
+    <div class="hal-title">⚙️ Tested HAL Contract: <a href="../hal/index.html#IGnssDeniedNavFusion"><code>IGnssDeniedNavFusion</code></a></div>
+    <div><em>"Fuses INS, DVL, optical/radar horizon matching, and bathymetric dead-reckoning with IAisSpoofAnomalyFilter."</em></div>
+  </div>
+
+  <div class="pros-cons-grid">
+    <div class="col-pro">
+      <h4>🟢 Physical Superiority (Compliance with Law of Kinematics)</h4>
+      <ul class="points"><li>Rejects forged GNSS coordinates, phantom convoys, and impossible position jumps.</li><li>Cross-correlates AIS against radar and EO/IR.</li></ul>
+    </div>
+    <div class="col-con">
+      <h4>🔴 Engineering Vulnerabilities & Cyber-Physical Limits</h4>
+      <ul class="points"><li>Treating GNSS as a single source of truth blinds bridge displays.</li></ul>
+    </div>
+  </div>
+
+  <div class="lesson-box">
+    <strong>💡 Architectural Lesson for UWE:</strong> Spoofing only blinds systems that treat GNSS as a single source of truth.
+  </div>
+
+  <div class="citation-box">
+    <div>
+      <strong>OSINT Source:</strong> <a href="https://sshill.github.io/UWE-concept-proof/" target="_blank" rel="noopener">Rendezvous / Local Case ↗</a>
+    </div>
+    <div style="display:flex; align-items:center; gap:0.5rem;">
+      <span style="font-size:0.8rem; color:var(--text-muted);">Related Triad:</span>
+      <a href="../cases/06-exail-usv.html" class="badge badge-hal" style="margin-right:0.35rem;">🔗 Case #06</a><a href="../cases/29-fitburg-sentinel.html" class="badge badge-hal" style="margin-right:0.35rem;">🔗 Case #29</a><a href="../cases/161-lavansari-baltic-shield.html" class="badge badge-hal" style="margin-right:0.35rem;">🔗 Case #161</a>
+      <a href="../cases/159-baltic-gnss-spoofing.html" class="badge" style="background:var(--accent); color:#fff;">Full Study →</a>
+    </div>
+  </div>
+</article>
+<article class="reddit-card case-item" data-domain="USV" data-vendor="hanwha-aerospace" id="case-166">
+  <div class="card-meta">
+    <span>Posted by <strong>Serhii Khylevych</strong> (Systems Architect)</span>
+    <span>•</span>
+    <span>2026-12-14</span>
+    <span>•</span>
+    <a href="../domains/usv.html" class="badge badge-usv">USV</a>
+    <a href="../vendors/index.html#hanwha-aerospace" class="badge badge-vendor">Hanwha Aerospace</a>
+  </div>
+  <h2 class="card-title">
+    <a href="../cases/166-hanwha-containerized-law2.html">Case #166: Hanwha Containerized K239 & H38 USV (LAW-2)</a>
+  </h2>
+
+  <div class="token-banner">
+    <div><strong>UWE Token:</strong> <code>USV: PM-DE-AR</code></div>
+    <div style="font-size:0.82rem; color:var(--text-muted); margin-top:0.25rem;">USV: Planing/Modular • Medium • Diesel-Electric • Strike • Autonomous • Redundant</div>
+  </div>
+
+  <div class="hal-box">
+    <div class="hal-title">⚙️ Tested HAL Contract: <a href="../hal/index.html#IContainerizedPayloadBay"><code>IContainerizedPayloadBay</code></a></div>
+    <div><em>"Standardizes invariant C3/C4 ISO payload modules (K239 Chunmoo, CVLS-I/II) decoupled from carrier hulls."</em></div>
+  </div>
+
+  <div class="pros-cons-grid">
+    <div class="col-pro">
+      <h4>🟢 Physical Superiority (Compliance with Law of Kinematics)</h4>
+      <ul class="points"><li>Validates Law 2 (Hierarchical Containerization C0-C4) on Hanwha H38 USV.</li><li>Decouples launcher lethality from carrier platform.</li></ul>
+    </div>
+    <div class="col-con">
+      <h4>🔴 Engineering Vulnerabilities & Cyber-Physical Limits</h4>
+      <ul class="points"><li>C3/C4 ISO modules require deck-load and blast-deflection engineering.</li></ul>
+    </div>
+  </div>
+
+  <div class="lesson-box">
+    <strong>💡 Architectural Lesson for UWE:</strong> Invariant C3/C4 containerized payload bays turn standard hulls into multi-role strike platforms.
+  </div>
+
+  <div class="citation-box">
+    <div>
+      <strong>OSINT Source:</strong> <a href="https://sshill.github.io/UWE-concept-proof/" target="_blank" rel="noopener">Mason / Local Case ↗</a>
+    </div>
+    <div style="display:flex; align-items:center; gap:0.5rem;">
+      <span style="font-size:0.8rem; color:var(--text-muted);">Related Triad:</span>
+      <a href="../cases/35-hopaero-rook.html" class="badge badge-hal" style="margin-right:0.35rem;">🔗 Case #35</a><a href="../cases/107-aquadrone-cargo-whale.html" class="badge badge-hal" style="margin-right:0.35rem;">🔗 Case #107</a><a href="../cases/108-saildrone-surveyor-sd3001.html" class="badge badge-hal" style="margin-right:0.35rem;">🔗 Case #108</a>
+      <a href="../cases/166-hanwha-containerized-law2.html" class="badge" style="background:var(--accent); color:#fff;">Full Study →</a>
     </div>
   </div>
 </article>
