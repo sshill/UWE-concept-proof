@@ -69,13 +69,25 @@ class TestSiteBuild(unittest.TestCase):
         self.assertIn(f"{site.BASE_URL}/{site.C4_JOINT_OP_PATH}", sitemap)
 
     def test_c4_is_not_rendered_as_a_physical_taxonomy(self):
-        index = self.pages[self.docs / "domains" / "index.html"]
+        index_path = self.docs / "domains" / "index.html"
+        index = self.pages[index_path]
+        index_html = index_path.read_text(encoding="utf-8")
+        c4_links = {
+            f"../cases/{case['slug']}.html"
+            for case in site.CASES_DATA if case["domain"] == "C4"
+        }
         self.assertNotIn("c4.html", index.links)
         self.assertIn("../c4/index.html", index.links)
         self.assertFalse((self.docs / "domains" / "c4.html").exists())
-        for domain in site.DOMAINS_DATA:
-            for slug in domain["cases"]:
-                self.assertIn(f"../cases/{slug}.html", index.links)
+        case_labels = dict(re.findall(r'href="(\.\./cases/[^"]+)"[^>]*>Case #(\d+)</a>', index_html))
+        expected_labels = {
+            f"../cases/{case['slug']}.html": case["id"]
+            for case in site.CASES_DATA if case["domain"] != "C4"
+        }
+        self.assertEqual(case_labels, expected_labels)
+        for path in (self.docs / "domains").glob("*.html"):
+            with self.subTest(page=path.name):
+                self.assertTrue(c4_links.isdisjoint(self.pages[path].links))
         case = self.pages[self.docs / "cases" / "32-izzy-fried-c4.html"]
         self.assertIn("../c4/index.html", case.links)
         self.assertIn(f"../{site.C4_JOINT_OP_PATH}", case.links)
@@ -119,6 +131,17 @@ class TestSiteBuild(unittest.TestCase):
                 case = next(case for case in cases if case["domain"] == domain)
                 case["token"] = token
                 with self.assertRaisesRegex(ValueError, "malformed token"):
+                    site.validate_uwe_integrity(cases, site.VENDORS_DATA, site.DOMAINS_DATA, self.docs)
+
+    def test_validator_rejects_empty_benchmark_metadata(self):
+        cases = copy.deepcopy(site.CASES_DATA)
+        case = next(case for case in cases if case["id"] == "112")
+        for field, invalid in (
+            ("hal", " "), ("hal_def", ""), ("lesson", ""),
+            ("advantages", []), ("vulnerabilities", [" "]),
+        ):
+            with self.subTest(field=field), mock.patch.dict(case, {field: invalid}):
+                with self.assertRaisesRegex(ValueError, f"requires non-empty {field}"):
                     site.validate_uwe_integrity(cases, site.VENDORS_DATA, site.DOMAINS_DATA, self.docs)
 
     def test_validator_rejects_wrong_physical_domain_assignment(self):

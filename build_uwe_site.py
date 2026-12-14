@@ -2407,11 +2407,14 @@ def classification_path(code):
     return "c4/index.html" if code == "C4" else f"domains/{code.lower()}.html"
 
 
-def render_case_card(case, depth=0):
+def render_case_card(case, depth=0, *, excluded_related=()):
     rel = "../" * depth
     pros_li = "".join(f"<li>{p}</li>" for p in case["advantages"])
     cons_li = "".join(f"<li>{c}</li>" for c in case["vulnerabilities"])
-    related_badges = "".join(f'<a href="{rel}cases/{r}.html" class="badge badge-hal" style="margin-right:0.35rem;">🔗 Case #{r.split('-')[0]}</a>' for r in case.get("related", []))
+    related_badges = "".join(
+        f'<a href="{rel}cases/{r}.html" class="badge badge-hal" style="margin-right:0.35rem;">🔗 Case #{r.split("-", 1)[0]}</a>'
+        for r in case.get("related", ()) if r not in excluded_related
+    )
     
     return f"""<article class="reddit-card case-item" data-domain="{case['domain']}" data-vendor="{case['vendor_slug']}" id="case-{case['id']}">
   <div class="card-meta">
@@ -3212,7 +3215,7 @@ def build_domains():
     # 1. Domains Master Index
     domains_cards = ""
     for d in DOMAINS_DATA:
-        case_pills = "".join(f'<a href="../cases/{c}.html" class="badge badge-{d["code"].lower()}" style="margin-right:0.35rem; margin-bottom:0.35rem;">Case #{c[:2]}</a>' for c in d["cases"])
+        case_pills = "".join(f'<a href="../cases/{c}.html" class="badge badge-{d["code"].lower()}" style="margin-right:0.35rem; margin-bottom:0.35rem;">Case #{c.split("-", 1)[0]}</a>' for c in d["cases"])
         domains_cards += f"""<div class="reddit-card">
   <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.75rem;">
     <h2 style="margin:0;"><a href="{d['code'].lower()}.html">{d['name']}</a></h2>
@@ -3261,9 +3264,12 @@ def build_domains():
     write_file("domains/index.html", index_html)
 
     # 2. Individual Domain Pages
+    c4_slugs = {case["slug"] for case in CASES_DATA if case["domain"] == "C4"}
     for d in DOMAINS_DATA:
         dom_cases = [c for c in CASES_DATA if c["slug"] in d["cases"]]
-        dom_cases_cards = "\n".join(render_case_card(c, depth=1) for c in dom_cases)
+        dom_cases_cards = "\n".join(
+            render_case_card(c, depth=1, excluded_related=c4_slugs) for c in dom_cases
+        )
         deep_content = render_domain_taxonomy_section(d['code'])
 
         dom_page = f"""<!doctype html>
@@ -5006,7 +5012,6 @@ ALLOWED_TYPES = {
 ALLOWED_DOMAINS = {"UAV", "UCV", "UGV", "USV", "UUV", "UOV", "C4"}
 ALLOWED_COLLISIONS = {
     "UAV: AI-CP-HL": {"04-waverider-corvus", "05-sickle-wing"},
-    "UOV: LM-CA-HR": {"10-orbital-guardian", "31-spm-kondratyuk"},
     "UUV: CV-IS-HQ": {"11-lockheed-lamprey", "29-fitburg-sentinel"},
     "UGV: GL-DC-DR": {"14-knds-centurio", "24-lurtz-kill-zone"},
     "UGV: GL-EM-DR": {"17-frodo-ugv", "27-rusi-rasputitsa"},
@@ -5056,10 +5061,23 @@ def validate_uwe_integrity(cases, vendors, domains, docs_root):
         if any(case_domains[slug] != d["code"] for slug in d["cases"]):
             raise ValueError(f"Incorrect case assignment in domain {d['code']}")
 
+    def nonblank(value):
+        return isinstance(value, str) and bool(value.strip())
+
     for c in cases:
         prefix = f"{c['id']}-"
         if not c["slug"].startswith(prefix):
             raise ValueError(f"""Case {c["slug"]} does not start with ID prefix {prefix}""")
+
+        # Some records in the original 110-case catalog omit the lesson.
+        text_fields = ("hal", "hal_def", "lesson") if int(c["id"]) >= 112 else ("hal", "hal_def")
+        for field in text_fields:
+            if not nonblank(c.get(field)):
+                raise ValueError(f"Case {c['slug']} requires non-empty {field}")
+        for field in ("advantages", "vulnerabilities"):
+            values = c.get(field)
+            if not isinstance(values, list) or not values or not all(map(nonblank, values)):
+                raise ValueError(f"Case {c['slug']} requires non-empty {field}")
 
     vendor_slugs = {v["slug"] for v in vendors}
     for v in vendors:
