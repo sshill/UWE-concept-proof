@@ -150,6 +150,18 @@ Every entry records the physical medium, UWE Token, tested HAL contract, and arc
 | 131 | **European Defence T&E Autonomy & U.S. DOT&E Oversight (`GAO-15-503` / Tim De Zitter)** | [LinkedIn](https://lnkd.in/p/de4wtt-Z) (`ugcPost-7534522873319698432`) & `GAO-15-503` | `C4: 12-BT-MC`<br>*(SDTS precedent: `USV: DF-PK-MR`)* | `ISovereignTelemetryTapGateway` & `IOperationalTaxonomyPassport` | Belgian MoD lifecycle analysis contrasting European DTEB (>400 ranges without wartime priority access) and post-fielding OEM black-box data lock-in against U.S. DOT&E oversight (vindicated in 10/10 GAO-15-503 disputes: DDG-51 SDTS, F-35 $491M EWIIP, G/ATOR GaAs->GaN, Paladin PIM); validates UWE's vendor-independent 6-character taxonomy bridging acquisition acceptance and plug-and-play national/coalition combat employment without owning physical ranges. | 2026-12-06 |
 | 132 | **NATO AUWB-MN ("Underwater Internet" / Saab MANGROVE Consortium)** | [LinkedIn](https://lnkd.in/p/dHECxy8A) & [Defence Network](https://defence-network.com/auwb-mn-nato-test-unterwasser-internet/) | `USV: WV-HS-PR` + `C4: 12-MT-LA`<br>$\Longleftrightarrow$ `UUV: CD-EB-DR` | `ISubseaJanusTokenCodec` & `ICrossMediumAcousticRfGateway` | 12-nation NATO subsea C2 architecture (Phase 1 completed Nov 2026 by Saab-led MANGROVE; live demo at Task Force X – Arctic July 2027); codifies active NATO stack (`Digital Ocean`, `FMN`, `STANAG 4748 / ANEP-87 JANUS` 64-bit acoustic signaling at 900 Hz–60 kHz, `STANAG 4817 / CATL` multi-domain MUS C2 + `STANAG 4586/4677`, `ANEP-99`, `AEDP-19`); proves why UWE's 36–48 bit 6-char token inside a single 64-bit JANUS burst + Zero-Emission Benthic Sleep (`UUV: CD-EB-DR`) outperforms chatty IP/XML schemas across 1,500 m/s acoustic channels. | 2026-12-06 |
 | 133 | **Enterprise AI Oversight (8 Modes) vs. UWE C4 Battlefield Command (Matthew Coombs)** | [LinkedIn](https://lnkd.in/p/dMPstdZx) (`activity-7535670329961242625`) | `C4: 23-MC-SE` | `ICognitiveBifurcationGate` & `IBiometricConsciousnessFailSafe` | Benchmarks corporate 8-mode AI governance (HITL, HOTL, HIC, Approval Gate, Escalation, Audit, Sampling, Override) against frontline C4 UWE; exposes 3 peacetime blind spots—(1) simultaneous `300–400 APM` non-lethal HOTL maneuvering decoupled from `2–3 CPM` `ED25519`-signed lethal Approval Gates, (2) hardware pre-signed bounds under EW link blackout where `#5 Escalation` fails, and (3) `STDFUA` multimodal biometric reverse-override locking out `CPM` if blast trauma incapacitates the commander. | 2026-12-07 |
+| 155 | **Volyn Amphibious UGV (6-Month Build)** | [Yigal Levin / Comments](comments/155_YigalLevin_VolynAmphibiousUGV_EN.md) | `UGV: CL-EA-MR` | `IAmphibiousTractionSwitch` | Van-portable ($C_2$) electric amphibious logistics UGV with sealed boat hull; `IAmphibiousTractionSwitch` shifts torque between snow/mud traction and buoyant water transit for ammo/supply resupply. | 2026-12-14 |
+| 156 | **GUR UGV Field MRO & Diagnostics Workshop** | [DroneWars / Comments](comments/156_DroneWars_GUR_UGV_Workshop_EN.md) | `UGV: CL-EW-CR`<br>`UGV: CM-EW-DR` | `IBatteryHealthDiagnostics` & `IModularChassisMRO` | UGV combat readiness is won in field MRO (65.90V battery pack bench diagnostics, lugged-tire running gear servicing, tactical RF tuning) rather than brochures; standardizes armed/flatbed and compact 4x4 field sustainment. | 2026-12-14 |
+| 158 | **Klyn Swarm (429th Achilles Brigade) & C4 Bifurcation** | [Tim De Zitter / Comments](comments/158_TimDeZitter_KlynSwarm_UWE_C4_EN.md) | `UCV: CQ-HE-SA` | `ICognitiveBifurcationGate` | Separates 1-to-N kinematic supervision (HOTL transit, formation, EW-degraded navigation) from lethal decision monopoly (HIC / cryptographically signed Approval Gate); swarm maturity is measured by isolating autonomous kinematics from human accountability. | 2026-12-14 |
+| 159 | **Baltic GNSS Spoofing & Maritime Illusion** | [Rendezvous / Comments](comments/159_Rendezvous_BalticGnssSpoofing_UWE_EN.md) | `USV` / `UUV` / `C4` | `IGnssDeniedNavFusion` & `IAisSpoofAnomalyFilter` | GNSS spoofing feeds forged coordinates ("phantom" convoys, geometric fans, impossible position jumps); enforced at HAL layer by fusing INS, DVL, optical/radar horizon matching, and bathymetric dead-reckoning with kinematic AIS anomaly filtering. | 2026-12-14 |
+| 160 | **MoD Ukraine A1 Centre SPECTR vs. UWE Operations** | [MoD A1 / Comments](comments/160_MoD_A1_SPECTR_vs_UWE_Operations_EN.md) | `C4` (Cross-Domain) | `IUnmannedMissionPlanner` & `IAirGappedOperationalCore` | Distinguishes staff-level offline analytical copilot (SPECTR) from execution-grade fleet OS (UWE); translates operational intent into deterministic 6-char missions across UAV/UCV/UGV/USV/UUV while preserving HIC lethal authority. | 2026-12-14 |
+| 161 | **Lavansari Island Militarization & Baltic Shield** | [Vladyslav Klochkov / Comments](comments/161_VladyslavKlochkov_Lavansari_UWE_BalticShield_EN.md) | `UUV: CD-EB-DR`<br>`USV: PM-DE-AR` | `IStraitsInterdictionShield` & `IGnssDeniedNavFusion` | Asymmetric response to hybrid coastal radar/SIGINT cover in Gulf of Finland: distributed seabed sentinels + littoral interceptors seal chokepoints with GNSS-denied navigation and zero information leakage on capture. | 2026-12-14 |
+| 162 | **ICEYE Tactical Access (Single-Pass Sovereign LEO SAR)** | [ICEYE / Comments](comments/162_ICEYE_TacticalAccess_UOV_UAV_UGV_EN.md) | `UOV: LM-CA-HR` | `ICrossDomainOrbitalCueing` | Orbital SAR cueing flows directly from sovereign EDGE processor into aerial (`UAV`) and ground (`UGV`) unmanned fleets, enabling deterministic orbital-to-tactical execution inside UWE C4. | 2026-12-14 |
+| 163 | **CHT-7 Solar HAPS (Stratospheric 20 km / 48 m)** | [DroneWars / Comments](comments/163_DroneWars_CHT7_SolarHAPS_UWE_EN.md) | `UAV: AS-EI-SR` | `IStratosphericEnergyContinuity` | Solar HAPS works for long-term recon but is constrained above 10,000 m and to Earth's sunlit side; UWE solves combat continuity via cross-domain orchestration (`UOV <-> UAV <-> USV/UGV`). | 2026-12-14 |
+| 164 | **Elbit C-UAS (Iron Hawk & 30×173 mm Skyburst) vs. Fast Reload** | [NexDef / Comments](comments/164_NexDef_ElbitCUAS_FastReload_UWE_EN.md) | `UCV: HQ-TE-IR` | `IFastAutoReloadStation` | Expendable interceptors and finite magazines saturate rapidly under massed swarm waves; UWE focuses on fast automatic reload for UGV & UAV (batteries, ordnance, interceptors) to sustain continuous interception tempo. | 2026-12-14 |
+| 165 | **IAI ELTA C2 Links vs. Fiber-Optic Primary** | [IsraelMilitaryC / Comments](comments/165_IsraelMilitaryC_IAI_ELTA_FiberOptic_UWE_EN.md) | `UCV: LQ-HE-AF` | `IFiberOpticSpoolManager` | LOS, SATCOM, and 5G RF links are secondary in UWE; guaranteeing real-time controllability under dense EW requires fiber-optic tether as primary link (zero RF signature, total EW immunity). | 2026-12-14 |
+| 166 | **Hanwha Containerized K239 Chunmoo & CVLS-I/II (H38 USV)** | [Mason / Comments](comments/166_Mason_Hanwha_Containerized_LAW2_EN.md) | `LAW-2` (`C3`/`C4`) | `IContainerizedPayloadBay` | Validates Law 2 (Law of Hierarchical Containerization $C_0\text{--}C_4$): invariant $C_3/C_4$ ISO payload modules decoupled from carrier platforms (including Hanwha H38 USV). | 2026-12-14 |
+| 167 | **Space War Escalation & UOV Distributed Constellations** | [NewSpaceEconomy / Comments](comments/167_NewSpaceEconomy_SpaceWar_UWE_UOV_EN.md) | `UOV: LM-CA-HR` | `IOrbitalManeuverDeltaVController` & `IDistributedNodalMeshGateway` | Monolithic satellites create fragility and attribution crises; distributed LEO mesh + autonomous <100 ms Kessler evasion + hardware-isolated telemetry + GNSS-denied DDIL fallback (`UOV <-> UAV <-> USV/UGV`) eliminate single points of failure. | 2026-12-14 |
 
 ---
 
@@ -2753,3 +2765,166 @@ When processing a new link via `/exprt <URL>`, append the findings using this fo
   * **Interfaces:** `IPropulsionDrive` & `IPowerEnergy::HybridBusManager`
   * **One-Sentence Definition:** *"Legacy propulsion guides conflate `UAV` fixed-wing and `UCV` multirotor envelopes; UWE resolves this via 6-character domain/powerplant tokenization (`E`/`P`/`T`/`H`) and `IPropulsionDrive` / `IPowerEnergy::HybridBusManager` contracts that abstract ESCs, ICEs, and hybrid buses behind a deterministic piecewise energy budget."*
 * **Architectural Lesson for UWE:** Confirms that generic "UAV / UCV / Payload" marketing checklists fail to separate aerodynamic domains from powerplant physics; UWE taxonomy + HAL decouples flight autonomy from vendor propulsion hardware.
+
+---
+
+### Case #155: Interview Scope (Kōda / @laopai1990) — C4 Cyber-Officer OSINT & Multimodal Telemetry Validation
+* **Date:** `2026-12-13`
+* **Source:** [X Post (`2131687938073522417`)](https://x.com/laopai1990/status/2131687938073522417) — *«Interview Scope | Should AI companies merge?»* (Dario Amodei / *TIME* interview telemetry demo).
+* **Domain / Scope:** `CYB` / `C4` (Cyber-Officer OSINT, Cognitive Security & Multimodal Telemetry).
+* **UWE 6-Character Token:** `CYB: OS-MM-IN`
+* **Hardware Abstraction Layer (HAL) Contract:**
+  * **Interfaces:** `IBiometricProsodySensor` & `IVeracityArbiter`
+  * **One-Sentence Definition:** *"For a UWE cyber-officer, multimodal facial and prosody telemetry (`Head tilt +7°`, `221 Hz` peak pitch, `-53 dBFS`) is strictly an auxiliary cognitive-load cue that always returns `Inconclusive` without factual cross-validation and never authorizes a deception verdict."*
+* **Architectural Lesson for UWE (C4 Section):** Demonstrates the critical separation between surface biometric/prosodic telemetry and semantic fact-checking. The viral post falsely frames an explicit `TRUTHFULNESS: • Inconclusive` UI (*"These cues cannot tell us if he lied"*) as an "AI lie detector," proving why UWE C4ISR pipelines must enforce strict HAL decoupling between `IBiometricProsodySensor` and `IVeracityArbiter`.
+
+---
+
+### Case #155: Volyn Amphibious Logistics UGV (Yigal Levin / 5 Kanal)
+* **Date:** `2026-12-13`
+* **Source:** [X Post (`2132051205937336498`)](https://x.com/YigalLevin/status/2132051205937336498)
+* **UWE 6-Character Token:** `UGV: CL-EA-MR` (strictly `UGV`, no dual-domain `UGV/USV`).
+* **HAL Contract:** `IAmphibiousTractionSwitch` — transitions torque allocation and steering kinematics between wheeled ground traction (snow/mud) and buoyant boat-hull water transit.
+* **Architectural Lesson:** Confirms $C_2$ van-transportable amphibious `UGV`s solve contested river/marsh resupply without crossing into dedicated `USV` maritime doctrine.
+
+---
+
+### Case #156: GUR UGV Maintenance & Preparation Workshop (Drone Wars / DIUkraine)
+* **Date:** `2026-12-13`
+* **Source:** [X Post (`2132072920348344755`)](https://x.com/Drone_Wars_/status/2132072920348344755) (citing GUR `t.me/DIUkraine/10167`).
+* **UWE 6-Character Tokens:** `UGV: CL-EW-CR` (armed/flatbed 4x4) & `UGV: CM-EW-DR` (compact 4x4).
+* **HAL Contracts:** `IBatteryHealthDiagnostics` & `IModularChassisMRO` — standardizes 65.9V battery-bus bench testing, running-gear overhaul, and modular RWS/comms servicing.
+* **Architectural Lesson:** Proves field MRO (Maintenance, Repair, Overhaul) is the true bottleneck of attrition UGV fleets; UWE HAL contracts turn bespoke workshop repairs into repeatable logistics.
+
+---
+
+### Case #157: 414th Brigade "Magyar's Birds" Underground C4 "Killroom" (De Volkskrant)
+* **Date:** `2026-12-13`
+* **Source:** [X Post (`2132107184829759870`)](https://x.com/414magyarbirds/status/2132107184829759870) (featuring *De Volkskrant* 2026-12-12 spread *"Het geheime wapen is dodelijke efficiëntie"*).
+* **UWE Classification:** `C4: 23-MC-SE` (Underground Multi-Tier C4 Command Center).
+* **HAL Contracts:** `IBdaAutoIngest` & `ILogisticsSupplyChainTracker` — automated BDA strike-clip ingestion onto central killboard (`73,702` cumulative, `+29/hr`) and direct-to-brigade €1B procurement without intermediaries.
+* **Architectural Lesson:** Empirical proof of UWE C4 force-multiplication: `2.5%` of personnel operating via software-defined C4 walls and direct logistics deliver `33%` of enemy losses.
+
+---
+
+### Case #158: Tim De Zitter — Klyn Swarm ("One operator, multiple drones. But how much autonomy?")
+* **Date:** `2026-12-13`
+* **Source:** [LinkedIn Post (`7537782369517322240`)](https://lnkd.in/p/dYK7JY4T)
+* **UWE Classification:** `UCV: CQ-HE-SA` + `C4: 23-MC-SE` (1-to-N swarm supervision).
+* **HAL Contract:** `ICognitiveBifurcationGate` — isolates 1-to-N `HOTL` kinematic/EW-resilient flight supervision from cryptographically signed `HIC` lethal `Approval Gate`.
+* **Architectural Lesson:** Confirms that drones-per-operator (`1-to-N`) is a kinematic scaling metric, not a measure of lethal autonomy delegation; UWE C4 enforces explicit bifurcation between flight autonomy and human accountability.
+
+---
+
+### Case #159: Rendezvous — Baltic Sea GNSS Spoofing & AIS Illusions vs. UWE GNSS-Denied Navigation
+* **Date:** `2026-12-13`
+* **Source:** [LinkedIn Post (`7537583396517048322`)](https://lnkd.in/p/dyMSmfJH) — *«Russian electronic warfare in action?»* (eastern Gulf of Finland AIS anomalies).
+* **UWE Classification:** `USV` / `UUV` / `C4` (GNSS-Denied Maritime Navigation & Situational Awareness).
+* **HAL Contracts:** `IGnssDeniedNavFusion` & `IAisSpoofAnomalyFilter` — fuses INS/DVL/radar/bathymetric navigation without GNSS and filters physically impossible AIS spoofed tracks against radar/EO/IR.
+* **Architectural Lesson:** Exposes the bridge-display illusion of GNSS spoofing (phantom convoys, geometric fans, impossible jump-vectors); just as Kyiv drivers ignore GPS when "Lima" EW activates, UWE maritime fleets treat GNSS as untrusted and enforce multi-sensor kinematic truth.
+
+---
+
+### Case #160: MoD Ukraine A1 Centre "SPECTR" vs. UWE Unmanned Operations & Planning System
+* **Date:** `2026-12-14`
+* **Sources:** Official MoD Ukraine (`mod.gov.ua`), Army FM (`armyfm.com.ua`), *The Times* / `bukvy.org` (`2026-12-14`).
+* **UWE Classification:** `C4: 23-MC-SE` (Air-Gapped Sovereign Unmanned Operations & Planning).
+* **HAL Contracts:** `IUnmannedMissionPlanner` & `IAirGappedOperationalCore` — compiles offline staff-level operational intent into hardware-abstracted, piecewise energy-budgeted cross-domain missions (`UAV`/`UCV`/`UGV`/`USV`/`UUV`) with mandatory `HIC` lethal gates.
+* **Architectural Lesson:** Establishes the clean division of labor between **SPECTR** (macro staff intelligence & planning copilot) and **UWE** (unmanned operations, fleet planning, and HAL execution).
+
+---
+
+### Case #161: Maj. Gen. Vladyslav Klochkov — Lavansari Island Buildup vs. UWE Baltic Containment Shield
+* **Date:** `2026-12-14`
+* **Source:** [LinkedIn Post (`7538124799710076928`)](https://lnkd.in/p/dt5jG5Cn) — *«Russians are building military facilities on an island 30 km from Finnish waters»*.
+* **UWE Classification:** `UUV: CD-EB-DR` + `USV: PM-DE-AR` + `C4` (Baltic Straits Automated Interdiction).
+* **HAL Contracts:** `IStraitsInterdictionShield` & `IGnssDeniedNavFusion` — coordinates seabed `UUV` sentinels and littoral `USV` interceptors under GNSS-denied navigation, with zero information leakage upon platform capture.
+* **Architectural Lesson:** Unlike manned vessels (where crew capture risks intelligence compromise), hardware-isolated UWE platforms provide an asymmetric, zero-leakage containment response to Russian hybrid/A2AD buildup in the Gulf of Finland.
+
+---
+
+### Case #162: ICEYE Tactical Access — Single-Pass Sovereign SAR vs. UWE UOV-UAV-UGV Interaction
+* **Date:** `2026-12-14`
+* **Source:** [X Post (`2132385607661883578`)](https://x.com/iceye_global/status/2132385607661883578) — *«ICEYE announces upgrade to Tactical Access»*.
+* **UWE Classification:** `UOV: LM-CA-HR` (Single-Pass Sovereign LEO SAR).
+* **HAL Contract:** `ICrossDomainOrbitalCueing` — couples sovereign single-pass SAR downlink directly into automated `UOV -> UAV -> UGV` cross-domain execution.
+* **Architectural Lesson:** Closing the ISR loop to a ground dish is only the baseline; UWE extends single-pass orbital SAR into direct `UOV -> UAV -> UGV` fleet cueing.
+
+---
+
+### Case #163: China CHT-7 Solar Stratospheric UAV (Drone Wars)
+* **Date:** `2026-12-14`
+* **Source:** [X Post (`2132186754920726886`)](https://x.com/Drone_Wars_/status/2132186754920726886) — *«China has unveiled the CHT-7, a solar-powered stratospheric UAV with a wingspan of 48 meters»*.
+* **UWE Classification:** `UAV: AS-EI-SR` (Stratospheric HAPS `20 km`, $C_4$ 48 m wingspan, Solar-Electric).
+* **HAL Contract:** `IStratosphericEnergyContinuity` — mitigates solar HAPS constraints (`> 10,000 m` above-cloud ceiling and sunlit-side dependency) via UWE cross-domain operational-strategic orchestration (`UOV <-> UAV <-> USV/UGV`).
+* **Architectural Lesson:** Solar HAPS is effective for persistent recon, but cannot stand alone as an operational-strategic platform due to altitude/daylight physics; UWE resolves this at the system-of-systems level.
+
+---
+
+### Case #164: Elbit Systems Layered C-UAS (Iron Hawk & 30×173 mm Skyburst) vs. UWE Fast Automatic Reload
+* **Date:** `2026-12-14`
+* **Source:** [X Post (`2132020045274620016`)](https://x.com/nex_def/status/2132020045274620016) — *«ELBIT COUNTER-DRONE LAYERED DEFENCE»*.
+* **UWE Classification:** `UCV: HQ-TE-IR` (Iron Hawk) + `C-UAS` Layered Defense.
+* **HAL Contract:** `IFastAutoReloadStation` — autonomous fast-reload loop for `UGV` and `UAV` (swapping batteries, ordnance, and interceptors) to prevent magazine/fleet exhaustion under saturation waves.
+* **Architectural Lesson:** Layered C-UAS effectors work against isolated threats, but remain vulnerable to attrition; sustaining defense against massed swarms requires **fast automatic reload** for both `UGV` and `UAV`.
+
+---
+
+### Case #165: IAI-ELTA Modular Comms (ELK-1882T & ELK-1888) vs. UWE Primary Fiber-Optic Control
+* **Date:** `2026-12-14`
+* **Source:** [X Post (`2132103665389572402`)](https://x.com/IsraelMilitaryC/status/2132103665389572402) — *«IAI-ELTA Systems showcases its modular communications suite... via LOS, SATCOM, and 5G»*.
+* **UWE Classification:** `UCV: LQ-HE-AF` (Fiber-Optic Primary) vs. `LOS / SATCOM / 5G` (Secondary RF).
+* **HAL Contract:** `IFiberOpticSpoolManager` — enforces fiber-optic tether as the primary real-time control link under dense EW, relegating RF/SATCOM/5G suites to secondary/fallback status.
+* **Architectural Lesson:** In contested EW environments, RF links (LOS, SATCOM, 5G) are secondary; guaranteed real-time controllability requires fiber-optic communication.
+
+---
+
+### Case #166: Hanwha Containerized K239 Chunmoo & CVLS-I/II vs. UWE LAW-2 (C0–C4)
+* **Date:** `2026-12-14`
+* **Source:** [X Post (`2132062613140082848`)](https://x.com/mason_8718/status/2132062613140082848) — *«The containerized K239 Chunmoo covert missile system... CVLS-I and CVLS-II»*.
+* **UWE Principle:** **⚖️ LAW-2: Law of Hierarchical Containerization (C0–C4)** (`https://sshill.github.io/UWE-concept-proof/index.html`).
+* **HAL Contract:** `IContainerizedPayloadBay` — standardizes $C_3$/$C_4$ ISO-containerized missile/strike pods across ground and maritime (`H38` USV) carriers.
+* **Architectural Lesson:** Confirms payload containerization as a primary invariant law of modern strike architectures.
+
+---
+
+### Case #167: New Space Economy — "How a War in Space Could Start" vs. UWE UOV Architecture
+* **Date:** `2026-12-14`
+* **Source:** [LinkedIn Post (`7537897163603841024`)](https://lnkd.in/p/dYWpugRh) — *«HOW A WAR IN SPACE COULD START»*.
+* **UWE Classification:** `UOV: LM-CA-HR` + `UOV <-> UAV <-> USV/UGV` cross-domain resilience.
+* **HAL Contracts:** `IOrbitalManeuverDeltaVController` & `IDistributedNodalMeshGateway` — `< 100 ms` edge evasion against Kessler/ASAT threats, hardware-isolated attribution telemetry, and automatic `DDIL` fallback for lower domains.
+* **Architectural Lesson:** Distributed `UOV` constellations eliminate single-satellite C2 fragility and attribution-driven escalation, while `DDIL`-capable lower domains prevent orbital degradation from paralyzing Earth-surface operations.
+
+
+---
+
+## Case Study #168: Steadicopter Golden Eagle Mothership (Rotary Carrier-Parasite Hub)
+
+* **Target Source:** [X / @IsraelMilitaryC](https://x.com/IsraelMilitaryC/status/2132493964200776082?a=lc-mmPLJzRaolAi9tgI&s=20)
+* **Date Analyzed:** 2026-12-14
+* **UWE 6-Character Token:** `UAV: TL-PM-HR` (Carrier) + `UCV: SH-EM-OR` (Parasite Drones)
+* **Hardware Abstraction Layer (HAL) Contract:**
+  * Interfaces: `IRotaryCarrier::HoverRelease` + `IParasiteReleaseRack::Detach` + `IAirborneRelay::BridgeC2`
+  * One-Sentence Definition: *"The Golden Eagle Mothership enforces a decoupled carrier-parasite control law where `IRotaryCarrier` stabilizes stand-off hover and EO/IR target lock while `IParasiteReleaseRack` and `IAirborneRelay` execute sequential electric UCV detachment and airborne C2 bridging without exposing the carrier to terminal engagement."*
+* **Physical Advantages (🟢):**
+  * **Carrier-Parasite Energy Decoupling:** Offloads long-range transit and loiter to a 50 kg MTOW, 120 cc liquid-cooled piston rotary-wing carrier (12–15 kg payload), preserving 100% of the electric parasite UCVs' battery capacity for terminal strike/ISR.
+  * **Stand-Off Pinpoint Release & Relay:** Hover capability + mast-mounted EO/IR + laser rangefinder (`RNG 127 M`) enables precise aerial deployment and elevated RF C2 relaying outside short-range air defense envelopes.
+* **Architectural Lesson for UWE:**
+  * Validates the **Carrier-Parasite** dual-token pattern (`UAV` rotary carrier + `UCV` expendable effectors) as the optimal energy-budget solution for tactical stand-off multirotor employment.
+
+
+---
+
+## Case Study #169: Ray Systems RayDrive UUV & NelsonOS (NATO DIANA)
+
+* **Target Source:** [X / @Defence_blog](https://x.com/Defence_blog/status/2132032480803008928?a=HsAefJUhhfWvazVpDtI&s=20)
+* **Date Analyzed:** 2026-12-14
+* **UWE 6-Character Token:** `UUV: CB-EA-IQ`
+* **Hardware Abstraction Layer (HAL) Contract:**
+  * Interfaces: `IBiomimeticFinDrive::OscillatePhase` + `IGnssDeniedNav::NelsonOS_DeadReckon`
+  * One-Sentence Definition: *"RayDrive enforces a biomimetic propulsion-autonomy contract where `IBiomimeticFinDrive` modulates fin oscillation phase to eliminate acoustic cavitation while `IGnssDeniedNav` (NelsonOS) executes GNSS-denied dead-reckoning and cross-domain state synchronization."*
+* **Physical Advantages (🟢):**
+  * **30-Day Endurance & Acoustic Stealth:** Manta-ray fin propulsion eliminates high-frequency propeller cavitation, lowering both acoustic detectability and hydrodynamic drag.
+  * **Decoupled Autonomy Stack (NelsonOS):** Selected for NATO DIANA 2027 *Multidomain Autonomy Challenge* to port GNSS-denied navigation across heterogeneous allied uncrewed fleets.
+* **Architectural Lesson for UWE:**
+  * Validates **Hardware Abstraction Layer (HAL)** portability: decoupling the `NelsonOS` autonomy kernel from the `RayDrive` biomimetic hull enables cross-fleet software reuse without rewriting low-level actuator drivers.

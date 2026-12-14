@@ -1563,8 +1563,15 @@ DOMAINS_DATA = [
             "81-shieldai-xbat", "82-thor-rotor-wing", "84-orb-nomad-boxwing", "86-ga-fq42-vengeance",
             "87-quantum-systems-reliant", "88-airbus-bird-of-prey", "89-bell-hsvtol-sprint",
             "91-xdown-stud", "99-skyways-v3-cargo", "100-ga-mq9a-reaper", "101-ng-rq4-global-hawk",
-            "102-baykar-tb2", "103-baykar-akinci", "104-tai-anka", "105-ch5-wingloong2",
-            "109-rannon-40mm-cuas", "110-stark-virtus-helsing-hx2", "111-kai-aap150"
+"102-baykar-tb2", "103-baykar-akinci", "104-tai-anka", "105-ch5-wingloong2",
+            "109-rannon-40mm-cuas", "110-stark-virtus-helsing-hx2", "111-kai-aap150",
+            "112-rheinmetall-fv250", "114-stellar-exploration-interceptor", "115-modini-dart250",
+            "116-nyan-jet", "117-zone5-rusty-dagger", "118-ukrjet-uj08-skyline300",
+            "119-peklo-missile-drone", "120-bavovna-bars", "121-destinus-ruta-block1",
+            "122-destinus-ruta-block2", "123-firepoint-fp5-flamingo", "124-geran4-jet",
+            "125-molniya-filin", "126-kronshtadt-banderol", "127-geran5-jet",
+            "128-geran5-k5k", "129-kbp-gryf-mothership", "130-nuaa-hkust-a2a-uav",
+            "163-cht7-solar-haps"
         ]
     },
     {
@@ -1578,8 +1585,9 @@ DOMAINS_DATA = [
             "33-neuronautics-toroidal", "36-avidrone-tandem", "43-avilus-grille", "44-ziyan-greywhale-g1",
             "50-vyriy-slavic", "59-aero-sentinel-g2", "65-honeywell-thawk", "71-saab-skeldar-v200",
             "73-teledyne-black-hornet4", "74-echoblue-heavy-octocopter", "75-bonv-airorca",
-            "78-firestorm250-multirotor", "83-fusionflight-jetquad", "98-darkhive-obelisk",
-            "106-shenzhen-uav3-folding"
+"78-firestorm250-multirotor", "83-fusionflight-jetquad", "98-darkhive-obelisk",
+            "106-shenzhen-uav3-folding", "158-klyn-swarm-c4", "164-elbit-cuas-fast-reload",
+            "165-iai-elta-fiber-optic"
         ]
     },
     {
@@ -1592,7 +1600,8 @@ DOMAINS_DATA = [
             "02-slimak-ugv", "08-unex-artillery", "14-knds-centurio", "17-frodo-ugv",
             "22-stratonex-varan", "24-lurtz-kill-zone", "27-rusi-rasputitsa",
             "45-tencore-mat1lda", "46-nodrics-mat1lda", "52-rovertech-zmiy", "55-bair-arkhan",
-            "62-gdls-mutt", "85-spider-excavator", "92-howe-scorpion-rs2", "97-single-wheel-gyro-ugv"
+"62-gdls-mutt", "85-spider-excavator", "92-howe-scorpion-rs2", "97-single-wheel-gyro-ugv",
+            "155-volyn-amphibious-ugv", "156-gur-ugv-mro-workshop"
         ]
     },
     {
@@ -1603,7 +1612,7 @@ DOMAINS_DATA = [
         "legacy_trap": "Classifying submersibles by geometric hull form factors (torpedo vs box) rather than physical Depth Horizons (D0 to D5) and acoustic signatures.",
         "cases": [
             "07-ghostshark-auv", "11-lockheed-lamprey", "29-fitburg-sentinel", "47-navalgroup-ucuv",
-            "79-nato-undersea-cui", "93-gd-knifefish-smcm"
+"79-nato-undersea-cui", "93-gd-knifefish-smcm", "161-lavansari-baltic-shield"
         ]
     },
     {
@@ -1615,7 +1624,8 @@ DOMAINS_DATA = [
         "cases": [
             "06-exail-usv", "28-south-china-reef", "30-philippine-carrier",
             "34-regent-seaglider", "37-oshen-cstar",
-            "94-splash-typhoon-usv", "107-aquadrone-cargo-whale", "108-saildrone-surveyor-sd3001"
+"94-splash-typhoon-usv", "107-aquadrone-cargo-whale", "108-saildrone-surveyor-sd3001",
+            "159-baltic-gnss-spoofing", "166-hanwha-containerized-law2"
         ]
     },
     {
@@ -1624,7 +1634,7 @@ DOMAINS_DATA = [
         "medium": "Low Earth Orbit & Cislunar Space (160 to 36,000 km)",
         "governing_laws": "Keplerian two-body celestial mechanics, Clohessy-Wiltshire relative equations, Tsiolkovsky rocket equation ΔV limits, solar radiation pressure.",
         "legacy_trap": "Sci-fi free-flight orbital tropes: changing orbital inclination by 15° at LEO costs ~2,000 m/s ΔV, locking chemical hunters into narrow co-planar targets.",
-        "cases": ["10-orbital-guardian", "31-spm-kondratyuk", "40-solaris-one"],
+"cases": ["10-orbital-guardian", "31-spm-kondratyuk", "40-solaris-one", "162-iceye-tactical-access", "167-space-war-uov-constellations"],
         "axis_legend": {
             "octet_1": "Orbital Regime & Container Tier (L: Low Earth Orbit / M: Medium Tactical / S: Sun-Synchronous / G: Geostationary Orbit)",
             "octet_2": "Propulsion & Mission (C: Chemical Reaction Thruster / S: Solar Photovoltaic / A: Active Debris Removal / RPO)",
@@ -5012,13 +5022,22 @@ ALLOWED_COLLISIONS = {
     "UCV: CQ-EB-AR": {"59-aero-sentinel-g2", "73-teledyne-black-hornet4"},
     "UCV: CL-EB-MS": {"74-echoblue-heavy-octocopter", "75-bonv-airorca"},
     "UAV: AL-TK-WR": {"49-xq45-fibertailor", "61-bae-taranis"},
-    "UAV: AL-TC-DR": {"13-fury-ghostbat", "111-kai-aap150"},
+"UAV: AL-TC-DR": {"13-fury-ghostbat", "111-kai-aap150"},
+    "UAV: AL-TK-DA": {"115-modini-dart250", "116-nyan-jet", "118-ukrjet-uj08-skyline300", "119-peklo-missile-drone"},
+    "UAV: AM-TK-DA": {"117-zone5-rusty-dagger", "125-molniya-filin", "127-geran5-jet", "128-geran5-k5k"},
+    "UAV: AM-TK-DO": {"121-destinus-ruta-block1", "122-destinus-ruta-block2", "124-geran4-jet"},
+    "UAV: AM-TK-DR": {"126-kronshtadt-banderol"},
+    "UOV: LM-CA-HR": {"10-orbital-guardian", "31-spm-kondratyuk", "162-iceye-tactical-access", "167-space-war-uov-constellations"},
+    "USV: SL-PA-DR": {"06-exail-usv", "159-baltic-gnss-spoofing"},
+    "USV: PM-DE-AR": {"28-south-china-reef", "166-hanwha-containerized-law2"},
+"UUV: CD-EB-DR": {"79-nato-undersea-cui", "161-lavansari-baltic-shield"},
+    "UCV: HQ-TE-IR": {"21-tactical-ucv-spectrum", "164-elbit-cuas-fast-reload"},
 }
 
 def validate_uwe_integrity(cases, vendors, domains, docs_root):
-    if len(cases) != 110:
-        raise ValueError(f"Expected 110 cases, found {len(cases)}")
-    if len({c["slug"] for c in cases}) != 110:
+    if len(cases) != 144:
+        raise ValueError(f"Expected 144 cases, found {len(cases)}")
+    if len({c["slug"] for c in cases}) != 144:
         raise ValueError("Duplicate case slug detected")
     if len(vendors) != len({v["slug"] for v in vendors}):
         raise ValueError(f"Duplicate vendor slug detected: {len(vendors)} vs {len({v['slug'] for v in vendors})}")
@@ -5087,8 +5106,8 @@ def validate_uwe_integrity(cases, vendors, domains, docs_root):
 
     cases_dir = (Path(docs_root) / "cases").resolve()
     generated_case_files = list(cases_dir.glob("[0-9][0-9]*-*.html"))
-    if len(generated_case_files) != 110:
-        raise ValueError(f"Expected 110 generated case files, found {len(generated_case_files)}")
+    if len(generated_case_files) != 144:
+        raise ValueError(f"Expected 144 generated case files, found {len(generated_case_files)}")
     for rel_path in ("c4/index.html", C4_ARTICLE_PATH, C4_JOINT_OP_PATH, C4_OFFICER_PATH):
         if not (Path(docs_root) / rel_path).is_file():
             raise ValueError(f"Missing C2/C4 article page: {rel_path}")
@@ -5112,7 +5131,7 @@ def validate_uwe_integrity(cases, vendors, domains, docs_root):
             snippet = content[max(0, idx - 20):min(len(content), idx + 40)].replace("\n", " ")
             raise ValueError(f"Workspace path leak in {p}: ...{snippet}...")
 
-    print("🛡️ [INTEGRITY CHECK PASSED] All 110 cases, 92+ vendors, 6 physical domains, C4 architecture and docs/ validated with zero leaks.")
+print("🛡️ [INTEGRITY CHECK PASSED] All 144 cases, 120+ vendors, 6 physical domains, C4 architecture and docs/ validated with zero leaks.")
 
 def main():
     print("=" * 65)

@@ -1,0 +1,418 @@
+0:14 - Невизначений Спікер
+Hello, good afternoon.
+
+0:17 - S.Khyelvych
+Hello. How are you? Still alive. Still in Eve, yeah.
+
+0:24 - Carlton Grant Bey
+Considering the time difference, afternoon for me, evening for you, let me just get my camera on. I'm coming back in from a nice little jog today, trying to stay fit, you know. How are you?
+
+0:44 - S.Khyelvych
+Now the funny day today in Kyiv. Yeah? Tell me a little bit about the missiles hyped to city.
+
+0:54 - Carlton Grant Bey
+Ah, got you.
+
+0:59 - Carlton Grant Bey
+Let me pull up my notes here. It's a pleasure to meet you and pleasure to have some time to speak with you.
+
+1:09 - Carlton Grant Bey
+Let me make sure. I'm just going to switch my camera off for one second. I just want to pull up some notes here.
+
+1:22 - Carlton Grant Bey
+And once again, I appreciate you shifting your time to meet with me today. Oh, Carlton, five projects in the United States from east to west coast.
+
+1:36 - S.Khyelvych
+They're shifting for me, it's usual practice. Outstanding. I appreciate that. And high honors to you for that as well.
+
+1:47 - Carlton Grant Bey
+I just want to circle back to your breakdown of separating the physical actuators from the transit relays. You know, letting physics and compute gradients dictate architecture instead of marketing buzzwords. That really resonated with me. And it was one sharpest system pieces I read on LinkedIn in quite some time. So I want to give you your flowers and give you high honors there with that.
+
+2:16 - S.Khyelvych
+How to say, actually, the actuators, it's only one of part our joint solution, which I see from Architectural Purpose. Okay. Okay. Tell me a little bit more. Because really, my UVA architecture have globally five phase. Okay. And actuators is only last phase.
+
+2:48 - Carlton Grant Bey
+It's interesting interesting phase.
+
+2:53 - S.Khyelvych
+But I have to understand. Uh you currently has a prototype only Linux based, correct? I'm sorry, the last the last word you said was um was that relating only Linux ba Linux based correct Linux based correct Linux ring ring zero Linux uh architecture it's means near Core Closest closest to Corey It's like for me, from my point of view, is governance as natural architectural force multiplier for UEV, acting as deterministic golden thread.
+
+ Okay, correct. And it means Right now, I consider your solution for first five MVP, which I have to discuss with some of American partners.
+
+4:06 - Carlton Grant Bey
+Understood. And your solution have to.
+
+4:14 - S.Khyelvych
+So uh prove one uh uh one strict point. The my UV model is strongly determini deterministic. Understood, understood, I concur.
+
+4:32 - Carlton Grant Bey
+And uh the solution which I use uh right now is not really satisfy me.
+
+4:39 - S.Khyelvych
+me. Okay. Especially they cannot satisfy mission critical condition. Understood. Okay. I appreciate that honesty.
+
+4:48 - Carlton Grant Bey
+That humility goes a long way, and I appreciate that as I try to be transparent as well with our capabilities.
+
+4:58 - Невизначений Спікер
+Absolutely. Please continue.
+
+5:01 - S.Khyelvych
+And in this case, I Read AI box from MNDA first, okay? Because currently we are strictly follows your position. We look our system as two black boxes. Okay, I don't really. Need your code as and solution. I just have sees the architectural point of integrations which allows to move move forward with HS1 POC. Okay.
+
+5:53 - S.Khyelvych
+That makes sense.
+
+5:56 - S.Khyelvych
+But we have to solve what is uh our business purpose in this space.
+
+6:08 - Carlton Grant Bey
+Indeed, indeed, but uh they have to understand uh I say it honestly.
+
+6:21 - S.Khyelvych
+I signed of NDA during my experience and but never say NDA under United States governance, only for private companies. Okay.
+
+6:43 - S.Khyelvych
+And expect your lead. Leading in this process, as I expect you have experienced with the United States governance sphere. Absolutely, absolutely.
+
+7:07 - Carlton Grant Bey
+We strictly pride ourselves on NDAs, MNDAs as well. And that would be standard, absolutely, to protect both parties. Okay. It's a good opportunity for me become becomes as right player in United States market.
+
+7:30 - S.Khyelvych
+Outstanding.
+
+7:35 - S.Khyelvych
+The UV developed us people safe environment, exactly. The main principle is droners kill drones.
+
+7:50 - Carlton Grant Bey
+Correct.
+
+7:55 - S.Khyelvych
+And this opportunity has a point of touch for civilians, but for Ukraine especially, its key target is military application.
+
+8:13 - Carlton Grant Bey
+Understood. Okay.
+
+8:20 - S.Khyelvych
+And but trying to understand the Ukrainian military market, it's totally nightmare.
+
+8:31 - Carlton Grant Bey
+In this case, I'm looking at the UV as a pass model for existing.
+
+8:40 - S.Khyelvych
+uh existing uh Ukrainian uh military grade uh services. Understood.
+
+8:48 - Невизначений Спікер
+Okay.
+
+8:50 - S.Khyelvych
+And this is a really good point for warfire proofing.
+
+8:58 - Carlton Grant Bey
+I concur, but but really worse for uh point for for business.
+
+9:06 - S.Khyelvych
+Okay.
+
+9:11 - S.Khyelvych
+That makes sense.
+
+9:12 - Carlton Grant Bey
+And in this situation I tries to build activities in United States because only United States situation currently is so critical to get to the get best efforts.
+
+9:40 - S.Khyelvych
+to the is this to and our efforts have the way to best benefit for United States security with UVA indeed I concur now for short example do you know uh how long uh China from uh uh west coast of United States over the Pacific Ocean? I don't know the exact distance, but I'd imagine it's very short, frighteningly, frighteningly speaking.
+
+10:20 - Carlton Grant Bey
+It's a really big distance in miles.
+
+10:24 - S.Khyelvych
+Okay. But a really short distance for times.
+
+10:32 - Carlton Grant Bey
+Tell me a little bit more about that. That's very interesting.
+
+10:35 - S.Khyelvych
+Yes, it's my military.
+
+10:40 - S.Khyelvych
+It's one of my military case, which I and your technology, and as I say, is critically important for that. Thank you. Thank you.
+
+10:53 - Carlton Grant Bey
+We're ready to do our part in any way we can to help. Yes.
+
+11:00 - Невизначений Спікер
+This is important.
+
+11:03 - Carlton Grant Bey
+You bring up a lot of great points, and you couldn't be more spot-on about the timing of this critical issue.
+
+11:15 - Невизначений Спікер
+Let me ask you.
+
+11:19 - Carlton Grant Bey
+Let me pull up my notes here because you brought up a great point that made me want to circle back to my notes here to ask you that question. Please. Thank you.
+
+11:34 - S.Khyelvych
+So, okay, here it is. So, Grant Global Associates, our company is 100% U.S.
+
+11:40 - Carlton Grant Bey
+owned, FOCI clean, commercial governance firm. And so, speaking more about our call today, that we have, I love that we're keeping everything strictly at the unclassified commercial dual use.
+
+11:59 - Невизначений Спікер
+architecture and open interface level.
+
+12:03 - Carlton Grant Bey
+That way, we don't have any restricted defense or technical or kinetic effect or specifics that would halt our working together. So, let me see. This is the question I wanted to circle back to. So, at the commercial systems layer specifically, I'd love to hear how you're structuring the HAL contracts and the hybrid IDE governance hooks for those US and allied dual-use autonomous platforms right now.
+
+
+
+12:43 - Carlton Grant Bey
+Actually, hybrid IDE, it's mine Tirefoo prototype. Excellent.
+
+12:50 - S.Khyelvych
+Excellent.
+
+12:54 - S.Khyelvych
+Actually, the hybrid ID allows me to process right now the UV proof base. It means I cannot declare is it phase one ready until I film my case. Case collection and processing for base UV learning. Understood. It means I have to finish as minimum 100 more cases to the finish enough enough examples to the to be ready. Uh that OVA can uh understand all physical models uh unnamed uh uh unnamed vehicles and uh c four constructions uh to the ready to the phase one as uh prototype uh and uh becomes as uh a m M V A Okay.
+
+ That makes sense.
+
+14:21 - Carlton Grant Bey
+What is the current progress there?
+
+14:26 - Carlton Grant Bey
+About 25%, 50%, 75%.
+
+14:32 - Carlton Grant Bey
+Out of those total use cases that they require you to use cases, as I say, it's 110.
+
+14:40 - S.Khyelvych
+It's a half of required. Okay. Makes sense. Excellent.
+
+14:51 - Carlton Grant Bey
+Now let's see.
+
+14:56 - Невизначений Спікер
+That map's close. Go ahead.
+
+14:59 - S.Khyelvych
+Yes, and my plans finish it as soon as possible, but unfortunately. The situation current and exactly enough resources I cannot promise nothing definitely. Understood. Understood. That makes sense.
+
+15:24 - Невизначений Спікер
+Yeah. Don't want to get it. It's simple. Right. Right.
+
+15:29 - S.Khyelvych
+To d to uh today there uh missile elements uh drop downs uh from one hundred meter from my house.
+
+15:50 - Carlton Grant Bey
+And uh try to understand Ukrainians uh not leave tomorrow.
+
+15:57 - S.Khyelvych
+They happy that uh that that can sleep uh today.
+
+16:03 - S.Khyelvych
+Makes sense. In this case, I see the two future steps for cooperations. It's the after MNDA sign of partners' contract and put U US market together. With your technology, my expertise, my profitability for product management, my ability to see the problems, my ability to solve the problems, and my ability works on any level or hit actor from embedded system up to general. General, general. Absolutely.
+
+ I agree with that 100%. I like that format and framework.
+
+17:07 - Carlton Grant Bey
+If you see my C4 architectural, it's not general level.
+
+17:18 - Carlton Grant Bey
+It's only one of two easy to understand.
+
+17:26 - S.Khyelvych
+How what I would like to ask you, how did you understand and get it to useful for him for himself?
+
+17:44 - S.Khyelvych
+Outstanding indeed.
+
+17:46 - Carlton Grant Bey
+for our technology specifically or getting into personal only. Well, we, if I'm if I understand your question correctly, you're you're requesting, I guess, kind of like insight on how we kind of got into this or kind of how we. We got in this, I guess, in this space initially, and to this, to this point. Is that, am I interpreting correctly? I just don't want to give off any incorrect information.
+
+ I just want to interpret your question correctly and accurately. Please, free make free for interpretation because.
+
+18:38 - S.Khyelvych
+after five years of sleepless light, I have some cognitive misfunction. Okay. It's sometimes really hard to me to speak and remember the words. It's If I have the sleep in a peaceful environment, maybe months, I will be become as a normal conversation partner. But right now it's a little bit complicated. I totally understand with the effects of the war that's been going on for years.
+
+19:34 - Carlton Grant Bey
+I totally understand and resonate with you, my brother. And my prayers and thoughts go out for you and your people.
+
+19:42 - S.Khyelvych
+In this case, you can explain any kind of your expression about UV because, like, for me, I exactly tried to build contact with US military experts and institutions and have some conversation on pass articles in some media.
+
+20:14 - S.Khyelvych
+But first of all, for me, it's understand how to understand me, the technical guys like you. Right. I agree. I agree. And you're doing the right thing.
+
+20:30 - Carlton Grant Bey
+Trust me, brother. You're doing everything correct. You're taking the proper steps, the proper processes and protocol. You're doing it, brother. You're in the trenches for real.
+
+20:47 - Невизначений Спікер
+I'm excited. Let me circle back to my notes. I don't want to. Oh, let me answer that question before we even continue.
+
+20:56 - Carlton Grant Bey
+So I started out, I'll give you the short version. I started out in behavioral health initially because behavioral health is the absolute stress test of enterprise compliance. It's high volume, highly complex ecosystem with the intricate kit, clinical documentation, you name it. And then, not to include the, not to mention the relentless regulatory scrutiny as the Department of Justice. Has been sweeping down and hitting these enterprises with multi-billion dollar lawsuits, right?
+
+ So early on, I realized that behavioral health organizations were suffering from massive governance lag. Specifically, they were relying on post-event clinical documentation integrity reviews. Retroactive audits, you name it. So the problem with that is by the time, let's just say for finance, we'll shift back to defense in a moment. But let's speaking for finance and EBITDA, by the time a billing anomaly was caught, the claim had already serialized into the revenue cycle and it was gone.
+
+ Right. So I realized that if we could solve Sub-microsecond prospective runtime enforcement in the most volatile, unstructured clinical environments like behavioral health, we could surely secure any enterprise ecosystem in the world from health systems, financial ledgers, and now in defense in the defense space. So to answer your question on the technical side, I view architecture through an AI-native lens.
+
+ My role as the enterprise infrastructure architect is systems topology, deterministic boundary design, and fail-closed policy logic. And to translate those high-level compliance policies into raw execution, I leverage an advanced AI-native compilation and development pipeline. So we synthesize our policy frameworks directly into lightweight sub-microsecond API proxy gates and hardware level enforcement modules.
+
+ So instead of hand-coding static rules that become obsolete in a few months, our AI synthesized engine. Compiles complex human clinical and statutory policies, defense policies as well, into deterministic zero-trust runtime gates. So we designed the architectural vision. Me specifically, I designed the architectural vision and policy intent and our advanced neural execution stack in addition to our.
+
+ One to two full-time employee human developers, handles the sub-microsecond compilation. So that's kind of where our journey has been.
+
+24:27 - Carlton Grant Bey
+Okay.
+
+24:29 - S.Khyelvych
+Not good at all, but yes, I see the picture. Yeah, I'll put together a simple outline.
+
+24:39 - Carlton Grant Bey
+post our call today that'll kind of reiterate everything we spoke about, that'll kind of explain everything a little bit in better detail, just so we're all on the same page and in alignment. I'm very excited for what can take place here today between us.
+
+24:58 - S.Khyelvych
+Okay, so if I can help you in this area. It's no problem because some of my activity in UVA is you can see articles the cyber physical officer where the biometric cases is really are really important for operational. And if you see some perspective to area which you have the point, I will help uh without problem because, uh, as uh 10 years telecom architect, I already have uh operational this not a micro but millisecond systems a lot.
+
+ Okay, as you As you know, the understanding is that cellular network protocols is a lot of hierarchy. And my voice to analysis works this hierarchy over end-to-end co uh call flow from s uh from cell phonet to service edge. And milliseconds analysis of functional especially through China. Oh, it was a hard but good experience. Indeed.
+
+26:52 - Carlton Grant Bey
+I'm thrilled with. With that pledge of support, and I really appreciate that. And I, in return, extend my hand for whatever you need as well in this collaboration. Let me ask you before we close out the call: are you open to co-publication on LinkedIn as well to kind of get the kind of the ball rolling for our objectives here in the United States together? I think that will definitely. Hold its weight in gold.
+
+
+
+27:28 - Невизначений Спікер
+Sorry, the sound is unstable.
+
+27:33 - S.Khyelvych
+Okay, open to call together, correct? Right. In a simple white paper publication, joining the ideas of our work.
+
+27:45 - S.Khyelvych
+I've co-published all. I've co-authored.
+
+27:50 - S.Khyelvych
+I try to understand. Currently, I act as independent developer and entrepreneur. Okay? Absolutely.
+
+28:09 - Carlton Grant Bey
+Developer, inter inventor, and entrepreneur.
+
+28:16 - S.Khyelvych
+If you vote.
+
+28:19 - S.Khyelvych
+make the joint reclamation any public activities, I would like to sign the MND first and design clearly our agreement. That's standard.
+
+28:44 - Невизначений Спікер
+Of course. I would expect nothing.
+
+28:47 - S.Khyelvych
+Of course, I try to understand as ex-Soviet, now the Ukraine military officer in Signal Corps, I really hard to see the public relation. Understood. I understood. Yeah, if you want to be discreet, off the radar.
+
+29:14 - Carlton Grant Bey
+I have a training in Israel.
+
+29:16 - S.Khyelvych
+I get good points for my public in the conference, in the presentations, in the with customers on site. It's not a problem at all. But I have to clearly understand what is the I'm sorry.
+
+29:42 - Невизначений Спікер
+Objective, yes.
+
+29:43 - S.Khyelvych
+And especially treats for me from Kyiv's side. Absolutely. I want you to be safe.
+
+29:50 - Невизначений Спікер
+I don't want any repercussions coming down on you.
+
+29:54 - Carlton Grant Bey
+I want I totally get it. I get it.
+
+29:59 - S.Khyelvych
+And because, as you know, the some person from Ukrainian, maybe you hear the Fyodor who has a conversation with Ilon Musk. Inside Ukraine is a totally they build totally how to say, okay, say totally hard public environment. And even you, make the public activities outside their sphere, you become as blacklist, first Okay.
+
+30:52 - Carlton Grant Bey
+It's like Hollywood.
+
+30:53 - S.Khyelvych
+If any actors say it's says something against Hollywood bosses. No movers at all, right? I get it. It's Ukrainian military sphere is the same.
+
+31:11 - Carlton Grant Bey
+Okay, but we will be very careful and strategic in anything that we do moving forward to protect everybody. I can act as public.
+
+31:23 - S.Khyelvych
+You can see my activities is LinkedIn is a big. But I'm strictly uh try to avoid spheres and areas with uh uh Fyodorov and Brey Van makes activities. Makes sense.
+
+31:45 - Невизначений Спікер
+Understood.
+
+31:46 - Carlton Grant Bey
+I I'm just doesn't come to their field. Okay. And my UVA is so high flight.
+
+31:58 - S.Khyelvych
+I'm I can build the simple system. Right. As I say, from embedded to the, but I'm definitely ask in such levels that they did understand, didn't touch, and we have no and no one interception with their interest.
+
+32:20 - Carlton Grant Bey
+Okay.
+
+32:22 - S.Khyelvych
+It's my information security closely related by my physical security until I'm in Ukraine. Okay. Makes sense. All right.
+
+32:41 - Carlton Grant Bey
+I'll send over that MNDA to you and the memorandum of understanding for your review. If there's any other documentation you'd like me to send over, just shoot me a DM in LinkedIn and I'll have that to you by the end of the day today for your review. And I'm excited to move forward. Okay, no problem.
+
+33:05 - S.Khyelvych
+Just one qualification.
+
+33:09 - S.Khyelvych
+Can I sign your MDA over Ukrainian CryptoKit?
+
+33:19 - S.Khyelvych
+uh processed by Ukrainian gear is that um referring to an encryption level yes it's crypto key for sign of documents that that should be fine especially with with your um region in the world that you're you're yes because I have ukrainian profit uh crypto key uh which allows me sign All government service documents. Perfect. That should be fine. Is it right for USA? I don't know. It should be compliant.
+
+ Well, I'll ask my advisors today as well.
+
+34:04 - Carlton Grant Bey
+Put that request in the LinkedIn DM and I'll get that over to my advisors and I'll send over the documentation for you today, those two documents.
+
+34:15 - Невизначений Спікер
+Oh, feel free to use email or LinkedIn. Okay. LinkedIn. Perfect.
+
+34:22 - S.Khyelvych
+Yeah, if you'd like, put your, I believe you gave me your email on LinkedIn already.
+
+34:27 - Carlton Grant Bey
+If you haven't, put the DMs as well. And I'll send you the NDA and the MOU via LinkedIn and email for professional redundancy. Okay.
+
+34:42 - Невизначений Спікер
+I will send my email over LinkedIn. No. Perfect.
+
+34:48 - S.Khyelvych
+But BK is Gmail email. That's fine. I still have a Gmail as well.
+
+34:56 - Невизначений Спікер
+But I have the Gmail.
+
+35:01 - S.Khyelvych
+It they the Google the Gmail just runs. Yeah, everybody's gonna have a Gmail to the end of time. It's the best.
+
+35:09 - Carlton Grant Bey
+If you don't have a professional website email, then it's yep, Google is number one or number two. Yep.
+
+35:16 - S.Khyelvych
+In this case, my name is short symbols, no dots, no digits. Perfect. Excellent. Yeah. Shoot me that email on LinkedIn DM.
+
+35:26 - Carlton Grant Bey
+The Zoom looks like it's about to time out for our call today. I had a wonderful time. Great energy, great insight. I'm going to craft those two documents over and send them right over to you. You, okay. Thank you for productive time.
+
+35:41 - S.Khyelvych
+Likewise, likewise. Looking forward to it, I really appreciate it for that. Likewise, likewise.
+
+35:46 - Carlton Grant Bey
+Yeah, after um, we execute all the documents, we'll uh set up a follow-up call to get started. Outstanding, okay, all right. Thank you, be in touch. Let me put my camera back on if I can before they kick me out.
+
+36:02 - S.Khyelvych
+They're not letting me. I'll uh. I'll speak to you soon.
+
+36:06 - Carlton Grant Bey
+Let me send all those documents out to you right away. It's great chatting with you, my brother. Okay. Excellent. You as well. Be safe out there. Thank you.
