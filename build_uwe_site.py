@@ -2644,12 +2644,12 @@ def build_index():
     <!-- B2B Advisory Callout Banner -->
     <section class="advisory-callout" style="border:1px solid rgba(88, 166, 255, 0.3); background:rgba(13, 17, 23, 0.8); border-radius:8px; padding:1.25rem 1.5rem; margin-bottom:2rem; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:1rem;">
       <div style="max-width:720px;">
-        <span class="badge badge-uav" style="font-size:0.75rem; margin-bottom:0.4rem;">ENGINEERING ADVISORY &amp; ARCHITECTURE AUDIT</span>
+        <span class="badge badge-uav" style="font-size:0.75rem; margin-bottom:0.4rem;">ENGINEERING ADVISORY, ARCHITECTURE AUDIT &amp; TECHNICAL DUE DILIGENCE</span>
         <h3 style="margin:0.25rem 0 0.4rem 0; font-size:1.15rem; color:#fff;">
-          Developing an Autonomous Platform or Scaling Production?
+          Developing an Autonomous Platform, Scaling Production, or Evaluating DefenseTech Investments?
         </h3>
         <p style="margin:0; font-size:0.9rem; color:var(--text-muted); line-height:1.5;">
-          Get independent systems architecture review, Hardware Abstraction Layer (HAL) design, and cyber-physical stress-testing under strict NDA.
+          Get independent technical due diligence, real-case verified design ({len(CASES_DATA)}+ empirical benchmarks), Hardware Abstraction Layer (HAL) architecture, and cyber-physical stress-testing under strict NDA—backed by original UWE-native platform concepts already in preliminary engineering design.
         </p>
       </div>
       <div>
@@ -3448,6 +3448,7 @@ def build_general_page():
   <main class="container">
     <div class="hero-box">
       <h1 class="hero-title">UWE General</h1>
+      <p class="hero-subtitle" style="margin:0.35rem 0 1rem 0; font-size:0.95rem; font-weight:700; letter-spacing:0.06em; text-transform:uppercase; color:#58a6ff;">UNIFIED UNDER MDO: CROSS-DOMAIN C4ISR &amp; CYBER-PHYSICAL DOCTRINE FOR AUTONOMOUS WARFARE</p>
       <img src="../{cover}" alt="UWE C4 architecture overview showing MDO-EAL, 4 Invariant Laws, 6 Operational Postulates, 6-character taxonomy, and HAL contracts" width="1180" height="832" style="display:block; width:100%; height:auto; margin:1rem 0; border-radius:8px;">
       <p>The Unmanned Warfare Engine (UWE) portal documents a common vocabulary for unmanned systems across physical domains.</p>
     </div>
