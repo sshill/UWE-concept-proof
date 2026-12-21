@@ -2704,8 +2704,8 @@ def build_index():
       {postulates_html}
     </section>
 
-<!-- Empirical Case Studies Section -->
-    <div id="benchmarks" style="margin-bottom:2rem;">
+<!-- Empirical Case Studies Section moved to cases/index.html -->
+    <div id="benchmarks" style="display:none;">
       <div style="display:flex; justify-content:space-between; align-items:baseline; border-bottom:1px solid var(--border); padding-bottom:0.5rem; margin-bottom:1rem;">
         <h2 style="font-size:1.4rem; margin:0;">
           🔬 {len(CASES_DATA)} Empirical Platform Benchmarks & Architectural Mapping
