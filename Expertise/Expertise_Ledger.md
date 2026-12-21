@@ -2928,3 +2928,127 @@ When processing a new link via `/exprt <URL>`, append the findings using this fo
   * **Decoupled Autonomy Stack (NelsonOS):** Selected for NATO DIANA 2027 *Multidomain Autonomy Challenge* to port GNSS-denied navigation across heterogeneous allied uncrewed fleets.
 * **Architectural Lesson for UWE:**
   * Validates **Hardware Abstraction Layer (HAL)** portability: decoupling the `NelsonOS` autonomy kernel from the `RayDrive` biomimetic hull enables cross-fleet software reuse without rewriting low-level actuator drivers.
+
+
+---
+
+## Case Study #170: USAF Massed Modular Aircraft (MMA) & MOSA
+
+* **Target Source:** [LinkedIn / KJ "INVICTUS" Choo, Ph.D.](https://www.linkedin.com/posts/kjchoo_mma-cca-mosa-share-7537549945487155200-yq-M/)
+* **Date Analyzed:** 2026-12-14
+* **UWE 6-Character Token:** `UAV: MH-TM-MR`
+* **Hardware Abstraction Layer (HAL) Contract:**
+  * Interfaces: `IMosaPayloadBus::HotSwapModule` + `IAttritableFleet::ReallocateTask`
+  * One-Sentence Definition: *"USAF's MMA program operationalizes UWE's Law of Decoupled Lethality via `IMosaPayloadBus`, separating an invariant ~$10M airframe from 1,270 kg mission kits so `IAttritableFleet` can absorb 25%+ combat attrition without losing mission capability."*
+* **Physical Advantages (🟢):**
+  * **Attrition-Resilient Mass:** 500 units by 2032 at ~$10M unit cost (excluding mission equipment) directly addresses the ~25% MQ-9 fleet loss in the 2026 Iran conflict.
+  * **MOSA Openness:** Decouples airframe production (7 selected vendors: Anduril, CHAOS Industries, General Atomics, Grid Aero, Otto Aerospace, Shield AI, Swarm Aero) from rapid mission-system upgrades.
+* **Architectural Lesson for UWE:**
+  * Validates UWE's **Rejection of "Wunderwaffen"** and **Law of Decoupled Lethality**: standardized, modular, mass-producible carriers replace bespoke high-cost MALE platforms in contested airspace.
+
+
+---
+
+## Case Study #171: Textron Systems TSUNAMI USV (USCG / Brunswick)
+
+* **Target Source:** [LinkedIn / Naval Today](https://www.linkedin.com/posts/usv-coastguard-share-7536740464167661568-NasQ/) | [Naval Today Article](https://www.navaltoday.com/2026/12/10/us-coast-guard-to-evaluate-textrons-tsunami-unmanned-surface-vessel)
+* **Date Analyzed:** 2026-12-14
+* **UWE 6-Character Token:** `USV: LB-GM-DR`
+* **Hardware Abstraction Layer (HAL) Contract:**
+  * Interfaces: `IMaritimeHull::SeaState4Envelope` + `ICusvAutonomy::OpenPayloadBus`
+  * One-Sentence Definition: *"TSUNAMI enforces a commercial-hull autonomy contract where `IMaritimeHull` bounds planing kinematics within Sea State 4 hydrodynamic limits while `ICusvAutonomy` abstracts modular MDA sensors and contested fuel-logistics payloads over an open bus."*
+* **Physical Advantages (🟢):**
+  * **High-Volume Commercial Hulls:** 24-, 25-, and 28-ft Brunswick hulls (Sea State 4, 600–1,000+ NM range, 453.6 kg payload) bypass bespoke naval shipyard bottlenecks.
+  * **Decoupled Mission Bus:** Same CUSV-governed hull serves USCG Maritime Domain Awareness (Simrad radar) and US Army autonomous fuel distribution (Neya Systems).
+* **Architectural Lesson for UWE:**
+  * Validates **Commercial-to-Military Containerization**: pairing mass-produced commercial hulls with an open-architecture autonomy kernel (`ICusvAutonomy`) achieves immediate naval scalability.
+
+
+---
+
+## Case Study #172: Korean Air ‘X-Map’ BMS & Modular Stealth UAV (K-DEX)
+
+* **Target Source:** [X / @JanesINTEL](https://x.com/JanesINTEL/status/2132438456081019004?a=Q_Z-JOpaxxyElYO3gaA&s=20)
+* **Date Analyzed:** 2026-12-14
+* **UWE 6-Character Token:** `UAV: SH-JM-OR` (Airframe) + `C4: BM-SW-OR` (X-Map BMS)
+* **Hardware Abstraction Layer (HAL) Contract:**
+  * Interfaces: `IBattleManagement::XMapOrchestrate` + `IModularNosecone::BindPayload`
+  * One-Sentence Definition: *"Korean Air's X-Map BMS + modular stealth airframe enforces UWE's Law of Decoupled Lethality: `IBattleManagement` orchestrates multi-platform missions while `IModularNosecone` hot-swaps between `IR EMITTER` decoy and `WARHEAD` kinetic roles on an invariant hull."*
+* **Physical Advantages (🟢):**
+  * **Swappable Nosecone Lethality:** One low-observable airframe converts between `IR EMITTER` (decoy/EW) and `WARHEAD` (kinetic strike) without airframe redesign.
+  * **Unified Battlespace C4 (X-Map BMS):** Coordinates heterogeneous uncrewed missions across the battlespace.
+* **Architectural Lesson for UWE:**
+  * Validates **Law of Decoupled Lethality** at the nosecone-interface level (`IModularNosecone`) paired with centralized/distributed C4 orchestration (`X-Map`).
+
+
+---
+
+## Case Study #173: Quantum Systems Vector AI (Poland) vs. Reliant Echeloning
+
+* **Target Source:** [X / @DylanMalyasov](https://x.com/DylanMalyasov/status/2132420003487961156)
+* **Date Analyzed:** 2026-12-14
+* **UWE 6-Character Token:** `UAV: VL-ET-IR` (Vector AI) vs. `UAV: TM-HT-IR` (Reliant)
+* **Hardware Abstraction Layer (HAL) Contract:**
+  * Interfaces: `IVtolTransitionDrive::Crossfade` + `IMosaicUxs::AssignEchelon`
+  * One-Sentence Definition: *"Vector AI (`UAV: VL-ET-IR`) satisfies border-guard ISR envelopes, whereas high-intensity AFU operations require Reliant (`UAV: TM-HT-IR`) assigned at the battalion echelon rather than the manufacturer's claimed brigade tier."*
+* **Doctrinal & Echelon Verdict:**
+  * Poland's Armament Agency signed for Quantum Systems **Vector AI** sets with MOSAIC UXS.
+  * Vector AI is well-suited for border guard/security, whereas the AFU requires **Quantum Systems Reliant** at the **battalion** level (not brigade level as claimed by the OEM).
+
+
+---
+
+## Case Study #174: Efix Aviation EFIX300 (Hybrid-Electric VTOL Rotorcraft)
+
+* **Target Source:** [X / @IsraelMilitaryC](https://x.com/IsraelMilitaryC/status/2132847644888437047?a=fFfN5rJgmuMLBGqn6Dg&s=20)
+* **Date Analyzed:** 2026-12-16
+* **UWE 6-Character Token:** `UCV: TH-HM-LR`
+* **Hardware Abstraction Layer (HAL) Contract:**
+  * Interfaces: `IPowerEnergy::HybridBusManager` + `IAutorotationController::EngageGlide`
+  * One-Sentence Definition: *"EFIX300 enforces a hybrid-electric rotorcraft contract where `IPowerEnergy::HybridBusManager` balances generator output against 90-knot cruise and 50-knot wind gust loads while `IAutorotationController` guarantees safe kinetic energy recovery via full autorotation."*
+* **Physical Advantages (🟢):**
+  * **Hybrid-Electric Heavy-Lift:** 136 kg payload over 500 km (or up to 15 hours endurance) at 90 knots cruise, overcoming battery-only `UCV` range limits.
+  * **All-Weather & Autorotation Safety:** 50-knot wind stability + full autorotation capability for runway-free cargo, ISR, and maritime missions.
+* **Architectural Lesson for UWE:**
+  * Validates **Hybrid-Electric `UCV` Scaling**: pairing a hybrid generator bus with autorotation-capable rotor kinematics unlocks tactical fixed-wing-like range without requiring runways.
+
+
+---
+
+## Case Study #175: Cognitive Electronic Warfare (CEW) & Controlled Adaptation Doctrine vs. UWE C4
+
+* **Target Source:** [LinkedIn / Umut Baran H. (Raven's EW)](https://www.linkedin.com/feed/update/urn:li:activity:7533741394335719424) | [Armada International EW Special Issue 4 (Dec 2026)](https://www.armadainternational.com/2026/12/special-electronic-warfare-2026-issue-4/)
+* **Date Analyzed:** 2026-12-21
+* **UWE 6-Character Token:** `C4: EW-CA-SM` (Cognitive EW / Controlled Adaptation + Sovereign Mesh)
+* **Hardware Abstraction Layer (HAL) Contract:**
+  * Interfaces: `ICognitiveEw::ClosedLoopEsmEcm` + `IRoeGuardrail::EnforceSpectrumLimits`
+  * One-Sentence Definition: *"Controlled Adaptation in CEW operationalizes UWE C4's digital guardrail principle: `ICognitiveEw` executes machine-speed closed-loop ESM-to-ECM synthesis while `IRoeGuardrail` hard-enforces ROE, peak-power, and fratricide-prevention constraints directly in software."*
+* **Similarities (CEW Doctrine ↔ UWE C4):**
+  * **Embedded Software Guardrails:** Encoding ROEs and spectrum constraints directly into software architecture rather than leaving doctrine on paper.
+  * **Human-on-the-Loop / Cognitive Filtering:** Machine-speed RF/ML processing paired with human command responsibility.
+  * **Death of Static Threat Libraries:** Weekly ECCM/frequency-hopping evolution requires *Electromagnetic Manoeuvre*, LPI/LPD MANET, and `ISovereignTacticalMesh`.
+  * **Edge + Combat Cloud Elasticity:** Offloading unknown waveform classification to distributed combat cloud nodes.
+* **Differences & UWE C4 Extensions:**
+  * **Scope:** CEW (NATO AJP-3.6 / JP 3-85) focuses solely on EMSO; UWE C4 is a cross-domain cyber-physical OS unifying kinematics, energy ($\int P(t)\,dt$), payload, and EW/comms in one 6-character token.
+  * **Standardization Speed:** NATO's 32-nation consensus bottleneck vs. UWE's dual-read 6-character token.
+  * **Data Poisoning & Atrophy:** UWE C4 pairs CEW's SIGINT integrity concerns with the dedicated Cyber Officer loop (`CYB: OS-MM-IN`) blocking unverified autonomous verdicts.
+* **Architectural Lesson for UWE:**
+  * **Controlled Adaptation** (stable doctrinal core + agile TTPs + embedded software guardrails) provides the exact doctrinal justification for UWE's separation of invariant HAL contracts from dynamic mission modules.
+
+
+---
+
+## Case Study #176: Iranian Multi-Type OWM UAV Arsenal in Iraq (Echelon & C4 Gap Analysis)
+
+* **Target Source:** [LinkedIn / Eran Salmon](https://www.linkedin.com/feed/update/urn:li:groupPost:9822116-7539709413767512064/)
+* **Date Analyzed:** 2026-12-21
+* **UWE 6-Character Token:** `UAV: VL-PO-IN` (Shahed-101/Meraj-532) + `UAV: TH-JO-IN` (Hadid-110) + `UAV: SH-PO-IN` (Shahed-136)
+* **Hardware Abstraction Layer (HAL) Contract:**
+  * Interface: `IOwmSalvoScheduler::LaunchWave [GAP: NO_ISR_RELAY / NO_C4_MESH]`
+  * One-Sentence Definition: *"The inventory enables mixed-speed OWM salvo scheduling across tactical-to-strategic ranges, but lacks `IIsrRelay` and `ISovereignTacticalMesh` contracts, reducing 181+ UAVs to blind INS/GNSS flight."*
+* **Echelon Gaps Identified (🔴):**
+  * **No ISR / Airborne Relay Layer:** Zero reusable reconnaissance or C2-relay UAVs for real-time BDA or dynamic retargeting.
+  * **C4 Bottleneck:** Only 3 launch-dedicated GCS for 181+ UAVs, precluding real-time swarm orchestration.
+  * **No Reusable Invariant Carriers:** 100% expendable OWM airframes; no Carrier-Parasite decoupling.
+* **Architectural Lesson for UWE:**
+  * Proves that **multi-type OWM stockpiles ≠ multi-echelon warfare**: without ISR, airborne relay, and sovereign C4 mesh, mixed-speed drones remain blind aerial artillery.

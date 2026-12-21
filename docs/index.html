@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Unmanned Warfare Engine (UWE) — Cyber-Physical Robotics Standard</title>
-  <meta name="description" content="Autonomous warfare doctrine, 6-character cyber-physical matrix, and 144 empirical platform benchmarks replacing legacy STANAG 4670. Authored by Serhii Khylevych.">
+  <meta name="description" content="Autonomous warfare doctrine, 6-character cyber-physical matrix, and 151 empirical platform benchmarks replacing legacy STANAG 4670. Authored by Serhii Khylevych.">
   <link rel="canonical" href="https://sshill.github.io/UWE-concept-proof/index.html">
   <link rel="stylesheet" href="assets/css/style.css">
   <script type="application/ld+json">
@@ -12,7 +12,7 @@
   "@context": "https://schema.org",
   "@type": "TechArticle",
   "headline": "Unmanned Warfare Engine (UWE) \u2014 Cyber-Physical Matrix & Autonomous Defense Standard",
-  "description": "Standardizing autonomous robotic fleets across air, copter, ground, subsea, surface, and orbital domains. Replaces obsolete STANAG 4670 with 4 Invariant Laws and Hardware Abstraction Layer (HAL).",
+  "description": "Standardizing autonomous robotic fleets across air, copter, ground, subsea, surface, and orbital domains. Replaces obsolete STANAG 4670 with 4 invariant laws, 6 operational postulates, and a Hardware Abstraction Layer (HAL).",
   "author": {
     "@type": "Person",
     "name": "Serhii Khylevych",
@@ -36,8 +36,9 @@
   </div>
   <nav class="nav-links">
     <a href="index.html" class="active">Hub</a>
+    <a href="general/index.html" class="">UWE General</a>
     <a href="domains/index.html" class="">Taxonomy & Domains</a>
-    <a href="cases/index.html" class="">144 Benchmarks</a>
+    <a href="cases/index.html" class="">151 Benchmarks</a>
 <a href="c4/index.html" class="">C4 Architecture &amp; Articles</a>
     <a href="vendors/index.html" class="">Vendors & OEMs</a>
 <a href="hal/index.html" class="">HAL Registry</a>
@@ -79,7 +80,7 @@
     <!-- Top Telemetry KPI Counters Ribbon -->
     <div class="kpi-grid">
       <div class="kpi-card">
-        <div class="kpi-num">144</div>
+        <div class="kpi-num">151</div>
         <div class="kpi-label">Empirical Benchmarks</div>
         <div class="kpi-sub">Flight & field tests analyzed</div>
       </div>
@@ -89,28 +90,28 @@
         <div class="kpi-sub">Air, Copter, Ground, Sea, Subsea, Orbit</div>
       </div>
       <div class="kpi-card">
-        <div class="kpi-num">127</div>
+        <div class="kpi-num">134</div>
         <div class="kpi-label">Defense Primes & Labs</div>
         <div class="kpi-sub">Western OEMs & frontline developers</div>
       </div>
       <div class="kpi-card highlight">
-        <div class="kpi-num">100%</div>
+        <div class="kpi-num">90%</div>
         <div class="kpi-label">Concept Validation</div>
-        <div class="kpi-sub">9 of 9 Laws & Postulates Confirmed</div>
+        <div class="kpi-sub">9 of 10 Laws &amp; Postulates Confirmed</div>
       </div>
     </div>
 
     <!-- Cross-Domain Operational Spectrum Bar -->
     <div class="spectrum-wrap">
       <div class="spectrum-head">
-        <strong style="font-size:0.95rem; color:#fff;">📊 Cross-Domain Operational Spectrum (144 Empirical Benchmarks)</strong>
+        <strong style="font-size:0.95rem; color:#fff;">📊 Cross-Domain Operational Spectrum (151 Empirical Benchmarks)</strong>
         <span style="font-size:0.8rem; color:var(--text-muted);">Click bar segment to filter cases</span>
       </div>
       <div class="spectrum-bar">
-        <div class="spec-seg" data-domain-filter="UAV" style="width:50%; background:#3fb950;" title="UAV Air: 72 cases (50.0%)"></div><div class="spec-seg" data-domain-filter="UCV" style="width:15%; background:#d29922;" title="UCV Copter: 21 cases (14.6%)"></div><div class="spec-seg" data-domain-filter="UGV" style="width:12%; background:#bc8cff;" title="UGV Ground: 17 cases (11.8%)"></div><div class="spec-seg" data-domain-filter="UUV" style="width:5%; background:#58a6ff;" title="UUV Subsea: 7 cases (4.9%)"></div><div class="spec-seg" data-domain-filter="USV" style="width:7%; background:#38bdf8;" title="USV Surface: 10 cases (6.9%)"></div><div class="spec-seg" data-domain-filter="UOV" style="width:3%; background:#ff7b72;" title="UOV Orbital: 5 cases (3.5%)"></div><div class="spec-seg" data-domain-filter="C4" style="width:8%; background:#ec4899;" title="C4 C4 Command: 12 cases (8.3%)"></div>
+        <div class="spec-seg" data-domain-filter="UAV" style="width:50%; background:#3fb950;" title="UAV Air: 76 cases (50.3%)"></div><div class="spec-seg" data-domain-filter="UCV" style="width:15%; background:#d29922;" title="UCV Copter: 22 cases (14.6%)"></div><div class="spec-seg" data-domain-filter="UGV" style="width:11%; background:#bc8cff;" title="UGV Ground: 17 cases (11.3%)"></div><div class="spec-seg" data-domain-filter="UUV" style="width:5%; background:#58a6ff;" title="UUV Subsea: 7 cases (4.6%)"></div><div class="spec-seg" data-domain-filter="USV" style="width:7%; background:#38bdf8;" title="USV Surface: 11 cases (7.3%)"></div><div class="spec-seg" data-domain-filter="UOV" style="width:3%; background:#ff7b72;" title="UOV Orbital: 5 cases (3.3%)"></div><div class="spec-seg" data-domain-filter="C4" style="width:9%; background:#ec4899;" title="C4 C4 Command: 13 cases (8.6%)"></div>
       </div>
       <div class="spectrum-legend">
-        <span class="legend-item"><span class="legend-dot" style="background:#3fb950;"></span> UAV Air (50.0%)</span><span class="legend-item"><span class="legend-dot" style="background:#d29922;"></span> UCV Copter (14.6%)</span><span class="legend-item"><span class="legend-dot" style="background:#bc8cff;"></span> UGV Ground (11.8%)</span><span class="legend-item"><span class="legend-dot" style="background:#58a6ff;"></span> UUV Subsea (4.9%)</span><span class="legend-item"><span class="legend-dot" style="background:#38bdf8;"></span> USV Surface (6.9%)</span><span class="legend-item"><span class="legend-dot" style="background:#ff7b72;"></span> UOV Orbital (3.5%)</span><span class="legend-item"><span class="legend-dot" style="background:#ec4899;"></span> C4 C4 Command (8.3%)</span>
+        <span class="legend-item"><span class="legend-dot" style="background:#3fb950;"></span> UAV Air (50.3%)</span><span class="legend-item"><span class="legend-dot" style="background:#d29922;"></span> UCV Copter (14.6%)</span><span class="legend-item"><span class="legend-dot" style="background:#bc8cff;"></span> UGV Ground (11.3%)</span><span class="legend-item"><span class="legend-dot" style="background:#58a6ff;"></span> UUV Subsea (4.6%)</span><span class="legend-item"><span class="legend-dot" style="background:#38bdf8;"></span> USV Surface (7.3%)</span><span class="legend-item"><span class="legend-dot" style="background:#ff7b72;"></span> UOV Orbital (3.3%)</span><span class="legend-item"><span class="legend-dot" style="background:#ec4899;"></span> C4 C4 Command (8.6%)</span>
       </div>
     </div>
 
@@ -160,26 +161,26 @@
           </p>
         </div>
         <div class="badge" style="background:#122616; border-color:#2ea043; color:#3fb950; font-size:0.85rem; padding:0.4rem 0.8rem;">
-          STATUS: ALL 9 AXIOMS CONFIRMED (100%)
+          STATUS: 9 OF 10 AXIOMS CONFIRMED (90%)
         </div>
       </div>
 
       <div class="progress-meter">
         <div class="progress-labels">
           <span style="color:#58a6ff; font-weight:700;">EMPIRICAL VALIDATION PROGRESS</span>
-          <span style="color:#3fb950; font-weight:700;">9 OF 9 VERIFIED (100.0%)</span>
+          <span style="color:#3fb950; font-weight:700;">9 OF 10 VERIFIED (90.0%)</span>
         </div>
         <div class="progress-track">
-          <div class="progress-fill" style="width: 100%;"></div>
+          <div class="progress-fill" style="width: 90%;"></div>
         </div>
         <div style="display:flex; justify-content:space-between; margin-top:0.5rem; font-size:0.78rem; color:var(--text-muted);">
-          <span>4 Invariant Physical Laws: 4/4 Verified (100%)</span>
-          <span>5 Operational Postulates: 5/5 Verified (100%)</span>
+          <span>4 Invariant Physical Laws: 4/4 Verified</span>
+          <span>6 Operational Postulates: 5/6 Verified</span>
         </div>
       </div>
 
       <h3 style="font-size:1.1rem; color:#58a6ff; margin:1.5rem 0 0.75rem 0; text-transform:uppercase; letter-spacing:0.5px;">
-        ⚖️ Part 1: The Four Invariant Laws of UWE (4/4 Confirmed)
+        ⚖️ Part 1: 4 Invariant Laws of UWE (4/4 Confirmed)
       </h3>
       <div class="val-card law">
   <div class="val-card-header">
@@ -224,7 +225,7 @@
 </div>
 
       <h3 style="font-size:1.1rem; color:#38bdf8; margin:1.5rem 0 0.75rem 0; text-transform:uppercase; letter-spacing:0.5px;">
-        🛡️ Part 2: The Five Operational Postulates of Autonomous Warfare (5/5 Confirmed)
+        🛡️ Part 2: 6 Operational Postulates of UWE (5/6 Confirmed)
       </h3>
       <div class="val-card postulate">
   <div class="val-card-header">
@@ -276,6 +277,13 @@
     <div style="font-size:0.8rem; font-weight:700; color:var(--text-muted); margin-bottom:0.4rem;">EMPIRICAL PROOF PLATFORMS (2 Cases):</div>
     <div><a href="cases/12-mq25-stingray.html" class="proof-tag"><span>Case #12 (MQ-25 Stingray)</span><span style="color:var(--text-muted);">• Standardized turbofan airframe relieves 25% of costly manned fighter sorties.</span></a><a href="cases/13-fury-ghostbat.html" class="proof-tag"><span>Case #13 (Anduril Fury (CCA))</span><span style="color:var(--text-muted);">• Commercial FJ44 engine + carbon monocoque yields mass-producible 9G dogfighters.</span></a></div>
   </div>
+</div><div class="val-card postulate">
+  <div class="val-card-header">
+    <div class="val-card-title">🛡️ POSTULATE-6: Human-Machine Symbiosis (APM/CPM)</div>
+    <span class="badge" style="font-size:0.75rem;">NOT ASSESSED</span>
+  </div>
+  <p class="val-card-statement">"Autonomous warfare does not eliminate human command; it strictly separates high-frequency motor execution (300–400 APM via precision mechanical manipulators) from low-cadence sovereign lethal authorization (2–3 CPM via ED25519 cryptographic gates). Protected by real-time multimodal biometric fail-safes (STDFUA), the Cyber-Physical Officer drives the Kill Web with zero translation latency ('I Shoot As I Think')."</p>
+
 </div>
     </section>
 
@@ -283,24 +291,24 @@
     <div id="benchmarks" style="margin-bottom:2rem;">
       <div style="display:flex; justify-content:space-between; align-items:baseline; border-bottom:1px solid var(--border); padding-bottom:0.5rem; margin-bottom:1rem;">
         <h2 style="font-size:1.4rem; margin:0;">
-          🔬 144 Empirical Platform Benchmarks & Architectural Mapping
+          🔬 151 Empirical Platform Benchmarks & Architectural Mapping
         </h2>
-        <span style="font-size:0.85rem; color:var(--text-muted);">Showing <strong id="visible-count" style="color:#fff;">144</strong> of 144 platforms</span>
+        <span style="font-size:0.85rem; color:var(--text-muted);">Showing <strong id="visible-count" style="color:#fff;">151</strong> of 151 platforms</span>
       </div>
       <p style="color:var(--text-muted); font-size:0.95rem; margin-bottom:1.25rem;">
         Scientific-practical stress-testing of western OEMs, Ukrainian frontline prototypes, and global aerospace systems against the 4 Invariant Laws of UWE.
       </p>
 
-      <input type="text" id="case-search" class="search-bar" placeholder="Search 144 benchmarks by platform, token, HAL contract, or vendor (e.g., 'Anduril', 'coaxial', 'MQ-25', 'IVtol')...">
+      <input type="text" id="case-search" class="search-bar" placeholder="Search 151 benchmarks by platform, token, HAL contract, or vendor (e.g., 'Anduril', 'coaxial', 'MQ-25', 'IVtol')...">
 
       <div class="filter-group-label">Filter by Physical Medium Domain:</div>
       <div class="filter-pills">
-        <span class="filter-pill domain-pill active" data-domain-filter="ALL">All Categories (144)</span><span class="filter-pill domain-pill" data-domain-filter="UAV">UAV Air (72)</span><span class="filter-pill domain-pill" data-domain-filter="UCV">UCV Copter (21)</span><span class="filter-pill domain-pill" data-domain-filter="UGV">UGV Ground (17)</span><span class="filter-pill domain-pill" data-domain-filter="UUV">UUV Subsea (7)</span><span class="filter-pill domain-pill" data-domain-filter="USV">USV Surface (10)</span><span class="filter-pill domain-pill" data-domain-filter="UOV">UOV Orbital (5)</span><span class="filter-pill domain-pill" data-domain-filter="C4">C4 C4 Command (12)</span>
+        <span class="filter-pill domain-pill active" data-domain-filter="ALL">All Categories (151)</span><span class="filter-pill domain-pill" data-domain-filter="UAV">UAV Air (76)</span><span class="filter-pill domain-pill" data-domain-filter="UCV">UCV Copter (22)</span><span class="filter-pill domain-pill" data-domain-filter="UGV">UGV Ground (17)</span><span class="filter-pill domain-pill" data-domain-filter="UUV">UUV Subsea (7)</span><span class="filter-pill domain-pill" data-domain-filter="USV">USV Surface (11)</span><span class="filter-pill domain-pill" data-domain-filter="UOV">UOV Orbital (5)</span><span class="filter-pill domain-pill" data-domain-filter="C4">C4 C4 Command (13)</span>
       </div>
 
       <div class="filter-group-label">Filter by Defense-Tech OEM / Developer:</div>
       <div class="filter-pills">
-        <span class="filter-pill vendor-pill active" data-vendor-filter="ALL">All Vendors (127)</span><span class="filter-pill vendor-pill" data-vendor-filter="anduril">Anduril Industries (2)</span><span class="filter-pill vendor-pill" data-vendor-filter="boeing">Boeing Defense, Space & Security (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="lockheed-martin">Lockheed Martin (Skunk Works) (2)</span><span class="filter-pill vendor-pill" data-vendor-filter="exail">Exail Marine (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="bae-falconworks">BAE Systems & Certo Aerospace (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="unex">UNEX Automation (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="honda">Honda Aircraft Company (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="frontline-ua">Ukrainian Frontline Defense-Tech & Robotics (2)</span><span class="filter-pill vendor-pill" data-vendor-filter="knds">KNDS France & Germany (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="tekever">TEKEVER (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="haps-consortium">Stratospheric Defense & HAPS Aerospace (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="nextgen-arsenal">NextGen Arsenal (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="darpa">DARPA & Skunk Works Experimental (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="global-aerospace">Defense Aerospace Research (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="hypersonic-consortium">Next-Gen Hypersonic Consortium (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="vantage-aerospace">Vantage Aerospace / Northrop Grumman Legacy (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="petrel-tech">Petrel Technologies & Sustainable Skylines (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="tusas-aselsan">Turkish Aerospace (TUSAŞ) & ASELSAN (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="defpulse-coalition">Ukrainian Drone Coalition & DefPulse (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="stratonex">Stratonex Robotics (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="lpp-praha">LPP Praha (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="lurtz-hmt">Patrick Lurtz / European MilTech Architecture (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="stat-caylus">French Army STAT & Caylus Urban Combat Center (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="kashmir-sentinel">Choudhary Tactical / Border Surveillance Consortium (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="rusi-analysis">RUSI & Frontline Operational Analysis (2)</span><span class="filter-pill vendor-pill" data-vendor-filter="south-china-reef">PLAN / Indo-Pacific Strategic Analysis (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="fitburg">Fitburg Marine & Subsea Infrastructure Defense (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="philippine-carrier">Philippine Armed Forces / Littoral Defense (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="spm-group">SPM Group & Ukrainian Space Cluster (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="fox2sierra">Fox2Sierra & Tactical Edge Command (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="regent-craft">REGENT Craft (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="hop-aero">Hop Aero (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="avidrone-aerospace">Avidrone Aerospace (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="oshen-ltd">Oshen Ltd (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="preneu">PRENEU (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="airbus-aerovel">Airbus & Aerovel (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="world-titan-forces">World Titan Forces Research (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="chaklun-aviation">Chaklun Aviation Frontline Cluster (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="intelligent-energy">Intelligent Energy (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="avilus-gmbh">Avilus GmbH (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="ziyan-technology">ZIYAN Technology (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="tencore">TENCORE (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="nodrics">NODRICS (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="naval-group">Naval Group (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="nextgen-airpower">US NextGen Airpower Research (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="dassault-aviation">Dassault Aviation & French Air Force (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="vyriy-industries">Vyriy Industries Frontline Cluster (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="energy-book">Energy Book Tactical Systems (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="rovertech">RoverTech Frontline Cluster (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="nebesa-aerospace">Nebesa Aerospace (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="changsha-nighthawk">Changsha Nighthawk Technology (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="bair-miltech">BAIR MilTech Architecture (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="neuronautics">Neuronautics AI & Ukrainian Aeroacoustic Cluster (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="delta-c4isr">Center for Innovation and Defense Technologies (DELTA) (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="sipri-consortium">SIPRI & European Defense Architecture Consortium (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="aero-sentinel">Aero Sol Tactical (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="airbus-defence">Airbus Defence and Space (2)</span><span class="filter-pill vendor-pill" data-vendor-filter="bae-systems">BAE Systems (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="general-dynamics">General Dynamics Land Systems & Mission Systems (2)</span><span class="filter-pill vendor-pill" data-vendor-filter="general-atomics">General Atomics Aeronautical Systems (3)</span><span class="filter-pill vendor-pill" data-vendor-filter="elbit-systems">Elbit Systems (2)</span><span class="filter-pill vendor-pill" data-vendor-filter="honeywell">Honeywell Aerospace (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="iai">Israel Aerospace Industries (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="l3harris">L3Harris Technologies (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="northrop-grumman">Northrop Grumman (2)</span><span class="filter-pill vendor-pill" data-vendor-filter="raytheon">Raytheon / RTX (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="saab">Saab AB / UMS Skeldar (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="bell-textron">Bell Textron (2)</span><span class="filter-pill vendor-pill" data-vendor-filter="teledyne-flir">Teledyne FLIR (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="echoblue">EchoBlue Systems (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="bonv-aero">BonV Aero (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="aerovironment">AeroVironment (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="sidec-briefing">SIDEC Strategic Briefing & 3rd Army Corps (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="sig-sauer-iai">SIG Sauer & IAI Task Group (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="nato-cui-consortium">NATO Undersea Warfare & CUI Task Force (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="baykar">Baykar Technologies (3)</span><span class="filter-pill vendor-pill" data-vendor-filter="shield-ai">Shield AI (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="thor-rotorwing">THOR Aerospace & Transformable Flight Lab (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="fusion-flight">FusionFlight (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="orb-aerospace">Orb Aerospace (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="menzi-muck">Menzi Muck & Iron Mantis Robotics (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="quantum-systems">Quantum-Systems (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="xdown-robotics">XDOWN Technologies (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="howe-howe">Howe & Howe Technologies (Textron) (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="splash-industries">Splash Industries (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="defense-acquisition-cluster">Defense Acquisition & Strategic Markets Analysis (2)</span><span class="filter-pill vendor-pill" data-vendor-filter="syber-monday">Syber Monday Robotics (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="darkhive">Darkhive Inc. (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="skyways">Skyways Unmanned (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="tai">Turkish Aerospace Industries (TUSAŞ) (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="chinese-aviation-cluster">AVIC & CASC Consortium (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="shenzhen-uav3">Shenzhen Number Three (uav3.com) (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="aquadrone">Aquadrone Marine Systems (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="saildrone">Saildrone Inc. (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="rannon-cuas">Rannon Technologies & ARTEX (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="stark-helsing">STARK Defense & Helsing AI (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="kai">Korea Aerospace Industries (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="rheinmetall">Rheinmetall (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="nato-hq-sact">NATO HQ SACT Cyberspace Branch (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="stellar-exploration">Stellar Exploration (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="modini">Modini (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="ukrainian-defense-cluster">Ukrainian Defense Cluster (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="zone-5-technologies">Zone 5 Technologies (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="ukrjet">UkrJet (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="ukrainian-defense-industry">Ukrainian Defense Industry (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="bavovna-ai">Bavovna.AI (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="destinus">Destinus (2)</span><span class="filter-pill vendor-pill" data-vendor-filter="fire-point">Fire Point (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="russian-defense-industry">Russian Defense Industry (3)</span><span class="filter-pill vendor-pill" data-vendor-filter="npo-molniya">NPO Molniya (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="kronshtadt">Kronshtadt (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="kbp-international">KBP International (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="nuaa-hkust">NUAA & HKUST (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="belgian-mod-dote">Belgian MoD / U.S. GAO-15-503 (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="saab-mangrove">Saab MANGROVE Consortium (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="uwe-c4-doctrine">UWE C4 Doctrine (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="volyn-engineers">Volyn Engineers (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="gur-ugv-workshop">GUR UGV Workshop (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="429th-achilles-klyn">429th Achilles Brigade / Klyn (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="baltic-maritime-defense">Baltic Maritime Defense (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="mod-ukraine-a1">MoD Ukraine A1 Centre (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="baltic-shield-consortium">Baltic Shield Consortium (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="iceye">ICEYE (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="cht7-aerospace">CHT-7 Aerospace (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="iai-elta">IAI ELTA (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="hanwha-aerospace">Hanwha Aerospace (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="newspace-economy-uov">NewSpaceEconomy / UOV (1)</span>
+        <span class="filter-pill vendor-pill active" data-vendor-filter="ALL">All Vendors (134)</span><span class="filter-pill vendor-pill" data-vendor-filter="anduril">Anduril Industries (2)</span><span class="filter-pill vendor-pill" data-vendor-filter="boeing">Boeing Defense, Space & Security (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="lockheed-martin">Lockheed Martin (Skunk Works) (2)</span><span class="filter-pill vendor-pill" data-vendor-filter="exail">Exail Marine (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="bae-falconworks">BAE Systems & Certo Aerospace (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="unex">UNEX Automation (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="honda">Honda Aircraft Company (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="frontline-ua">Ukrainian Frontline Defense-Tech & Robotics (2)</span><span class="filter-pill vendor-pill" data-vendor-filter="knds">KNDS France & Germany (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="tekever">TEKEVER (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="haps-consortium">Stratospheric Defense & HAPS Aerospace (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="nextgen-arsenal">NextGen Arsenal (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="darpa">DARPA & Skunk Works Experimental (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="global-aerospace">Defense Aerospace Research (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="hypersonic-consortium">Next-Gen Hypersonic Consortium (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="vantage-aerospace">Vantage Aerospace / Northrop Grumman Legacy (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="petrel-tech">Petrel Technologies & Sustainable Skylines (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="tusas-aselsan">Turkish Aerospace (TUSAŞ) & ASELSAN (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="defpulse-coalition">Ukrainian Drone Coalition & DefPulse (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="stratonex">Stratonex Robotics (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="lpp-praha">LPP Praha (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="lurtz-hmt">Patrick Lurtz / European MilTech Architecture (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="stat-caylus">French Army STAT & Caylus Urban Combat Center (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="kashmir-sentinel">Choudhary Tactical / Border Surveillance Consortium (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="rusi-analysis">RUSI & Frontline Operational Analysis (2)</span><span class="filter-pill vendor-pill" data-vendor-filter="south-china-reef">PLAN / Indo-Pacific Strategic Analysis (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="fitburg">Fitburg Marine & Subsea Infrastructure Defense (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="philippine-carrier">Philippine Armed Forces / Littoral Defense (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="spm-group">SPM Group & Ukrainian Space Cluster (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="fox2sierra">Fox2Sierra & Tactical Edge Command (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="regent-craft">REGENT Craft (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="hop-aero">Hop Aero (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="avidrone-aerospace">Avidrone Aerospace (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="oshen-ltd">Oshen Ltd (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="preneu">PRENEU (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="airbus-aerovel">Airbus & Aerovel (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="world-titan-forces">World Titan Forces Research (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="chaklun-aviation">Chaklun Aviation Frontline Cluster (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="intelligent-energy">Intelligent Energy (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="avilus-gmbh">Avilus GmbH (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="ziyan-technology">ZIYAN Technology (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="tencore">TENCORE (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="nodrics">NODRICS (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="naval-group">Naval Group (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="nextgen-airpower">US NextGen Airpower Research (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="dassault-aviation">Dassault Aviation & French Air Force (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="vyriy-industries">Vyriy Industries Frontline Cluster (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="energy-book">Energy Book Tactical Systems (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="rovertech">RoverTech Frontline Cluster (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="nebesa-aerospace">Nebesa Aerospace (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="changsha-nighthawk">Changsha Nighthawk Technology (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="bair-miltech">BAIR MilTech Architecture (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="neuronautics">Neuronautics AI & Ukrainian Aeroacoustic Cluster (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="delta-c4isr">Center for Innovation and Defense Technologies (DELTA) (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="sipri-consortium">SIPRI & European Defense Architecture Consortium (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="aero-sentinel">Aero Sol Tactical (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="airbus-defence">Airbus Defence and Space (2)</span><span class="filter-pill vendor-pill" data-vendor-filter="bae-systems">BAE Systems (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="general-dynamics">General Dynamics Land Systems & Mission Systems (2)</span><span class="filter-pill vendor-pill" data-vendor-filter="general-atomics">General Atomics Aeronautical Systems (3)</span><span class="filter-pill vendor-pill" data-vendor-filter="elbit-systems">Elbit Systems (2)</span><span class="filter-pill vendor-pill" data-vendor-filter="honeywell">Honeywell Aerospace (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="iai">Israel Aerospace Industries (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="l3harris">L3Harris Technologies (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="northrop-grumman">Northrop Grumman (2)</span><span class="filter-pill vendor-pill" data-vendor-filter="raytheon">Raytheon / RTX (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="saab">Saab AB / UMS Skeldar (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="bell-textron">Bell Textron (2)</span><span class="filter-pill vendor-pill" data-vendor-filter="teledyne-flir">Teledyne FLIR (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="echoblue">EchoBlue Systems (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="bonv-aero">BonV Aero (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="aerovironment">AeroVironment (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="sidec-briefing">SIDEC Strategic Briefing & 3rd Army Corps (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="sig-sauer-iai">SIG Sauer & IAI Task Group (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="nato-cui-consortium">NATO Undersea Warfare & CUI Task Force (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="baykar">Baykar Technologies (3)</span><span class="filter-pill vendor-pill" data-vendor-filter="shield-ai">Shield AI (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="thor-rotorwing">THOR Aerospace & Transformable Flight Lab (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="fusion-flight">FusionFlight (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="orb-aerospace">Orb Aerospace (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="menzi-muck">Menzi Muck & Iron Mantis Robotics (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="quantum-systems">Quantum-Systems (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="xdown-robotics">XDOWN Technologies (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="howe-howe">Howe & Howe Technologies (Textron) (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="splash-industries">Splash Industries (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="defense-acquisition-cluster">Defense Acquisition & Strategic Markets Analysis (2)</span><span class="filter-pill vendor-pill" data-vendor-filter="syber-monday">Syber Monday Robotics (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="darkhive">Darkhive Inc. (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="skyways">Skyways Unmanned (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="tai">Turkish Aerospace Industries (TUSAŞ) (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="chinese-aviation-cluster">AVIC & CASC Consortium (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="shenzhen-uav3">Shenzhen Number Three (uav3.com) (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="aquadrone">Aquadrone Marine Systems (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="saildrone">Saildrone Inc. (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="rannon-cuas">Rannon Technologies & ARTEX (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="stark-helsing">STARK Defense & Helsing AI (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="kai">Korea Aerospace Industries (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="rheinmetall">Rheinmetall (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="nato-hq-sact">NATO HQ SACT Cyberspace Branch (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="stellar-exploration">Stellar Exploration (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="modini">Modini (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="ukrainian-defense-cluster">Ukrainian Defense Cluster (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="zone-5-technologies">Zone 5 Technologies (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="ukrjet">UkrJet (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="ukrainian-defense-industry">Ukrainian Defense Industry (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="bavovna-ai">Bavovna.AI (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="destinus">Destinus (2)</span><span class="filter-pill vendor-pill" data-vendor-filter="fire-point">Fire Point (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="russian-defense-industry">Russian Defense Industry (3)</span><span class="filter-pill vendor-pill" data-vendor-filter="npo-molniya">NPO Molniya (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="kronshtadt">Kronshtadt (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="kbp-international">KBP International (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="nuaa-hkust">NUAA & HKUST (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="belgian-mod-dote">Belgian MoD / U.S. GAO-15-503 (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="saab-mangrove">Saab MANGROVE Consortium (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="uwe-c4-doctrine">UWE C4 Doctrine (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="volyn-engineers">Volyn Engineers (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="gur-ugv-workshop">GUR UGV Workshop (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="429th-achilles-klyn">429th Achilles Brigade / Klyn (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="baltic-maritime-defense">Baltic Maritime Defense (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="mod-ukraine-a1">MoD Ukraine A1 Centre (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="baltic-shield-consortium">Baltic Shield Consortium (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="iceye">ICEYE (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="cht7-aerospace">CHT-7 Aerospace (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="iai-elta">IAI ELTA (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="hanwha-aerospace">Hanwha Aerospace (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="newspace-economy-uov">NewSpaceEconomy / UOV (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="usaf-mma">USAF / MOSA Industry (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="textron-brunswick">Textron Systems & Brunswick (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="korean-air">Korean Air (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="quantum-systems-vector">Quantum Systems (Vector AI) (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="efix-aviation">Efix Aviation (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="armada-cew">Armada International / Thomas Withington (1)</span><span class="filter-pill vendor-pill" data-vendor-filter="iran-uav-echelon">Eran Salmon / OSINT (1)</span>
       </div>
 
       <div id="cases-feed">
@@ -7357,6 +7365,349 @@
       <span style="font-size:0.8rem; color:var(--text-muted);">Related Triad:</span>
       <a href="cases/10-orbital-guardian.html" class="badge badge-hal" style="margin-right:0.35rem;">🔗 Case #10</a><a href="cases/31-spm-kondratyuk.html" class="badge badge-hal" style="margin-right:0.35rem;">🔗 Case #31</a><a href="cases/162-iceye-tactical-access.html" class="badge badge-hal" style="margin-right:0.35rem;">🔗 Case #162</a>
       <a href="cases/167-space-war-uov-constellations.html" class="badge" style="background:var(--accent); color:#fff;">Full Study →</a>
+    </div>
+  </div>
+</article>
+<article class="reddit-card case-item" data-domain="UAV" data-vendor="usaf-mma" id="case-170">
+  <div class="card-meta">
+    <span>Posted by <strong>Serhii Khylevych</strong> (Systems Architect)</span>
+    <span>•</span>
+    <span>2026-12-21</span>
+    <span>•</span>
+    <a href="domains/uav.html" class="badge badge-uav">UAV</a>
+    <a href="vendors/index.html#usaf-mma" class="badge badge-vendor">USAF / MOSA Industry</a>
+  </div>
+  <h2 class="card-title">
+    <a href="cases/170-usaf-mma-mosa.html">Case #170: USAF MMA (Modular Multi-Payload Attritable)</a>
+  </h2>
+
+  <div class="token-banner">
+    <div><strong>UWE Token:</strong> <code>UAV: MH-TM-MR</code></div>
+    <div style="font-size:0.82rem; color:var(--text-muted); margin-top:0.25rem;">UAV: Medium/High-Alt • Heavy C3 (1,270 kg) • Turboprop • MOSA Multi-Payload • Massed Attritable • RF/SATCOM Mesh</div>
+  </div>
+
+  <div class="hal-box">
+    <div class="hal-title">⚙️ Tested HAL Contract: <a href="hal/index.html#IMosaPayloadBus"><code>IMosaPayloadBus</code></a></div>
+    <div><em>"Separates an invariant ~$10M airframe from 1,270 kg mission kits, enabling IAttritableFleet to absorb attrition."</em></div>
+  </div>
+
+  <div class="pros-cons-grid">
+    <div class="col-pro">
+      <h4>🟢 Physical Superiority (Compliance with Law of Kinematics)</h4>
+      <ul class="points"><li>500 units by 2032 at ~$10M replacing bespoke silver-bullets.</li><li>MOSA open-bus bay for rapid sensor/weapon hot-swapping.</li></ul>
+    </div>
+    <div class="col-con">
+      <h4>🔴 Engineering Vulnerabilities & Cyber-Physical Limits</h4>
+      <ul class="points"><li>Requires contested-environment resilient SATCOM/RF mesh.</li></ul>
+    </div>
+  </div>
+
+  <div class="lesson-box">
+    <strong>💡 Architectural Lesson for UWE:</strong> Losing ~25% of MQ-9 fleet proved supremacy belongs to standardized, MOSA-modular, mass-producible carriers.
+  </div>
+
+  <div class="citation-box">
+    <div>
+      <strong>OSINT Source:</strong> <a href="https://sshill.github.io/UWE-concept-proof/" target="_blank" rel="noopener">KJ Choo / USAF MMA ↗</a>
+    </div>
+    <div style="display:flex; align-items:center; gap:0.5rem;">
+      <span style="font-size:0.8rem; color:var(--text-muted);">Related Triad:</span>
+      <a href="cases/100-ga-mq9a-reaper.html" class="badge badge-hal" style="margin-right:0.35rem;">🔗 Case #100</a><a href="cases/63-ga-mq9b-skyguardian.html" class="badge badge-hal" style="margin-right:0.35rem;">🔗 Case #63</a><a href="cases/60-airbus-eurodrone.html" class="badge badge-hal" style="margin-right:0.35rem;">🔗 Case #60</a>
+      <a href="cases/170-usaf-mma-mosa.html" class="badge" style="background:var(--accent); color:#fff;">Full Study →</a>
+    </div>
+  </div>
+</article>
+<article class="reddit-card case-item" data-domain="USV" data-vendor="textron-brunswick" id="case-171">
+  <div class="card-meta">
+    <span>Posted by <strong>Serhii Khylevych</strong> (Systems Architect)</span>
+    <span>•</span>
+    <span>2026-12-21</span>
+    <span>•</span>
+    <a href="domains/usv.html" class="badge badge-usv">USV</a>
+    <a href="vendors/index.html#textron-brunswick" class="badge badge-vendor">Textron Systems & Brunswick</a>
+  </div>
+  <h2 class="card-title">
+    <a href="cases/171-textron-tsunami-usv.html">Case #171: Textron & Brunswick TSUNAMI USV</a>
+  </h2>
+
+  <div class="token-banner">
+    <div><strong>UWE Token:</strong> <code>USV: LB-GM-DR</code></div>
+    <div style="font-size:0.82rem; color:var(--text-muted); margin-top:0.25rem;">USV: Littoral • Boat C2 (24-28 ft) • Gasoline ICE • Modular Multi-Payload • Distributed Patrol • RF/SATCOM</div>
+  </div>
+
+  <div class="hal-box">
+    <div class="hal-title">⚙️ Tested HAL Contract: <a href="hal/index.html#IMaritimeHull"><code>IMaritimeHull</code></a></div>
+    <div><em>"Bounds planing kinematics within Sea State 4 limits while ICusvAutonomy abstracts modular MDA and fuel payloads."</em></div>
+  </div>
+
+  <div class="pros-cons-grid">
+    <div class="col-pro">
+      <h4>🟢 Physical Superiority (Compliance with Law of Kinematics)</h4>
+      <ul class="points"><li>600-1,000+ NM range with 453.6 kg payload on high-volume commercial hulls.</li><li>Decoupled CUSV autonomy stack.</li></ul>
+    </div>
+    <div class="col-con">
+      <h4>🔴 Engineering Vulnerabilities & Cyber-Physical Limits</h4>
+      <ul class="points"><li>Planing hull kinematics bounded by Sea State 4.</li></ul>
+    </div>
+  </div>
+
+  <div class="lesson-box">
+    <strong>💡 Architectural Lesson for UWE:</strong> Pairing high-volume commercial boat hulls with a decoupled CUSV autonomy stack delivers scalable naval mass.
+  </div>
+
+  <div class="citation-box">
+    <div>
+      <strong>OSINT Source:</strong> <a href="https://sshill.github.io/UWE-concept-proof/" target="_blank" rel="noopener">Naval Today ↗</a>
+    </div>
+    <div style="display:flex; align-items:center; gap:0.5rem;">
+      <span style="font-size:0.8rem; color:var(--text-muted);">Related Triad:</span>
+      <a href="cases/06-exail-usv.html" class="badge badge-hal" style="margin-right:0.35rem;">🔗 Case #06</a><a href="cases/107-aquadrone-cargo-whale.html" class="badge badge-hal" style="margin-right:0.35rem;">🔗 Case #107</a><a href="cases/166-hanwha-containerized-law2.html" class="badge badge-hal" style="margin-right:0.35rem;">🔗 Case #166</a>
+      <a href="cases/171-textron-tsunami-usv.html" class="badge" style="background:var(--accent); color:#fff;">Full Study →</a>
+    </div>
+  </div>
+</article>
+<article class="reddit-card case-item" data-domain="UAV" data-vendor="korean-air" id="case-172">
+  <div class="card-meta">
+    <span>Posted by <strong>Serhii Khylevych</strong> (Systems Architect)</span>
+    <span>•</span>
+    <span>2026-12-21</span>
+    <span>•</span>
+    <a href="domains/uav.html" class="badge badge-uav">UAV</a>
+    <a href="vendors/index.html#korean-air" class="badge badge-vendor">Korean Air</a>
+  </div>
+  <h2 class="card-title">
+    <a href="cases/172-korean-air-xmap-bms.html">Case #172: Korean Air X-Map BMS & Modular Stealth Airframe</a>
+  </h2>
+
+  <div class="token-banner">
+    <div><strong>UWE Token:</strong> <code>UAV: SH-JM-OR</code></div>
+    <div style="font-size:0.82rem; color:var(--text-muted); margin-top:0.25rem;">UAV: Stealth • Heavy Tactical • Jet/Turbine • Modular Nosecone • OWM/Decoy • RF/Mesh C2</div>
+  </div>
+
+  <div class="hal-box">
+    <div class="hal-title">⚙️ Tested HAL Contract: <a href="hal/index.html#IBattleManagement"><code>IBattleManagement</code></a></div>
+    <div><em>"Orchestrates multi-platform missions via X-Map BMS while IModularNosecone hot-swaps IR EMITTER and WARHEAD roles."</em></div>
+  </div>
+
+  <div class="pros-cons-grid">
+    <div class="col-pro">
+      <h4>🟢 Physical Superiority (Compliance with Law of Kinematics)</h4>
+      <ul class="points"><li>Hot-swappable nosecones (WARHEAD vs IR EMITTER decoy/EW) on one invariant hull.</li><li>Unified X-Map BMS coordination.</li></ul>
+    </div>
+    <div class="col-con">
+      <h4>🔴 Engineering Vulnerabilities & Cyber-Physical Limits</h4>
+      <ul class="points"><li>High-subsonic turbine penetration requires tight thermal/RCS management.</li></ul>
+    </div>
+  </div>
+
+  <div class="lesson-box">
+    <strong>💡 Architectural Lesson for UWE:</strong> One invariant low-observable chassis can execute both decoy and kinetic strike via modular payload abstraction.
+  </div>
+
+  <div class="citation-box">
+    <div>
+      <strong>OSINT Source:</strong> <a href="https://sshill.github.io/UWE-concept-proof/" target="_blank" rel="noopener">Janes / K-DEX ↗</a>
+    </div>
+    <div style="display:flex; align-items:center; gap:0.5rem;">
+      <span style="font-size:0.8rem; color:var(--text-muted);">Related Triad:</span>
+      <a href="cases/111-kai-aap150.html" class="badge badge-hal" style="margin-right:0.35rem;">🔗 Case #111</a><a href="cases/80-baykar-kizilelma.html" class="badge badge-hal" style="margin-right:0.35rem;">🔗 Case #80</a><a href="cases/61-bae-taranis.html" class="badge badge-hal" style="margin-right:0.35rem;">🔗 Case #61</a>
+      <a href="cases/172-korean-air-xmap-bms.html" class="badge" style="background:var(--accent); color:#fff;">Full Study →</a>
+    </div>
+  </div>
+</article>
+<article class="reddit-card case-item" data-domain="UAV" data-vendor="quantum-systems-vector" id="case-173">
+  <div class="card-meta">
+    <span>Posted by <strong>Serhii Khylevych</strong> (Systems Architect)</span>
+    <span>•</span>
+    <span>2026-12-21</span>
+    <span>•</span>
+    <a href="domains/uav.html" class="badge badge-uav">UAV</a>
+    <a href="vendors/index.html#quantum-systems-vector" class="badge badge-vendor">Quantum Systems (Vector AI)</a>
+  </div>
+  <h2 class="card-title">
+    <a href="cases/173-quantum-systems-vector-ai.html">Case #173: Quantum Systems Vector AI vs. Reliant</a>
+  </h2>
+
+  <div class="token-banner">
+    <div><strong>UWE Token:</strong> <code>UAV: VL-ET-IR</code></div>
+    <div style="font-size:0.82rem; color:var(--text-muted); margin-top:0.25rem;">UAV: Visual/Low-Alt • Light C1 • Electric • Tactical ISR • Individual/Squad • RF/Mesh</div>
+  </div>
+
+  <div class="hal-box">
+    <div class="hal-title">⚙️ Tested HAL Contract: <a href="hal/index.html#IVtolTransitionDrive"><code>IVtolTransitionDrive</code></a></div>
+    <div><em>"Crossfades Lift+Cruise VTOL while IMosaicUxs assigns echelon (BORDER_GUARD vs BATTALION_ISR)."</em></div>
+  </div>
+
+  <div class="pros-cons-grid">
+    <div class="col-pro">
+      <h4>🟢 Physical Superiority (Compliance with Law of Kinematics)</h4>
+      <ul class="points"><li>Man-portable C1 Lift+Cruise VTOL ideal for border guard and perimeter security.</li><li>MOSAIC UXS software autonomy.</li></ul>
+    </div>
+    <div class="col-con">
+      <h4>🔴 Engineering Vulnerabilities & Cyber-Physical Limits</h4>
+      <ul class="points"><li>Pure battery propulsion limits endurance vs Reliant for high-intensity attrition warfare.</li></ul>
+    </div>
+  </div>
+
+  <div class="lesson-box">
+    <strong>💡 Architectural Lesson for UWE:</strong> Vector AI fits border guard; high-intensity attrition warfare requires Reliant at the battalion level.
+  </div>
+
+  <div class="citation-box">
+    <div>
+      <strong>OSINT Source:</strong> <a href="https://sshill.github.io/UWE-concept-proof/" target="_blank" rel="noopener">Dylan Malyasov ↗</a>
+    </div>
+    <div style="display:flex; align-items:center; gap:0.5rem;">
+      <span style="font-size:0.8rem; color:var(--text-muted);">Related Triad:</span>
+      <a href="cases/87-quantum-systems-reliant.html" class="badge badge-hal" style="margin-right:0.35rem;">🔗 Case #87</a><a href="cases/38-preneu-tactical.html" class="badge badge-hal" style="margin-right:0.35rem;">🔗 Case #38</a><a href="cases/41-chaklun-uav.html" class="badge badge-hal" style="margin-right:0.35rem;">🔗 Case #41</a>
+      <a href="cases/173-quantum-systems-vector-ai.html" class="badge" style="background:var(--accent); color:#fff;">Full Study →</a>
+    </div>
+  </div>
+</article>
+<article class="reddit-card case-item" data-domain="UCV" data-vendor="efix-aviation" id="case-174">
+  <div class="card-meta">
+    <span>Posted by <strong>Serhii Khylevych</strong> (Systems Architect)</span>
+    <span>•</span>
+    <span>2026-12-21</span>
+    <span>•</span>
+    <a href="domains/ucv.html" class="badge badge-ucv">UCV</a>
+    <a href="vendors/index.html#efix-aviation" class="badge badge-vendor">Efix Aviation</a>
+  </div>
+  <h2 class="card-title">
+    <a href="cases/174-efix-aviation-efix300.html">Case #174: Efix Aviation EFIX300 Hybrid-Electric Rotorcraft</a>
+  </h2>
+
+  <div class="token-banner">
+    <div><strong>UWE Token:</strong> <code>UCV: TH-HM-LR</code></div>
+    <div style="font-size:0.82rem; color:var(--text-muted); margin-top:0.25rem;">UCV: Tactical • Heavy C3 (136 kg) • Hybrid-Electric • Multi-Payload • Logistics/Maritime • RF/SATCOM</div>
+  </div>
+
+  <div class="hal-box">
+    <div class="hal-title">⚙️ Tested HAL Contract: <a href="hal/index.html#IAutorotationController"><code>IAutorotationController</code></a></div>
+    <div><em>"Balances generator output against 90-knot cruise and 50-knot wind loads with full autorotation energy recovery."</em></div>
+  </div>
+
+  <div class="pros-cons-grid">
+    <div class="col-pro">
+      <h4>🟢 Physical Superiority (Compliance with Law of Kinematics)</h4>
+      <ul class="points"><li>136 kg payload over 500 km range and up to 15 hours endurance.</li><li>Full autorotation safety.</li></ul>
+    </div>
+    <div class="col-con">
+      <h4>🔴 Engineering Vulnerabilities & Cyber-Physical Limits</h4>
+      <ul class="points"><li>Heavy rotary-wing acoustic signature.</li></ul>
+    </div>
+  </div>
+
+  <div class="lesson-box">
+    <strong>💡 Architectural Lesson for UWE:</strong> Hybrid-electric propulsion in heavy UCVs breaks the battery-only endurance ceiling.
+  </div>
+
+  <div class="citation-box">
+    <div>
+      <strong>OSINT Source:</strong> <a href="https://sshill.github.io/UWE-concept-proof/" target="_blank" rel="noopener">IsraelMilitaryC ↗</a>
+    </div>
+    <div style="display:flex; align-items:center; gap:0.5rem;">
+      <span style="font-size:0.8rem; color:var(--text-muted);">Related Triad:</span>
+      <a href="cases/09-capstone-coaxial.html" class="badge badge-hal" style="margin-right:0.35rem;">🔗 Case #09</a><a href="cases/15-tekever-ar6.html" class="badge badge-hal" style="margin-right:0.35rem;">🔗 Case #15</a><a href="cases/36-avidrone-tandem.html" class="badge badge-hal" style="margin-right:0.35rem;">🔗 Case #36</a>
+      <a href="cases/174-efix-aviation-efix300.html" class="badge" style="background:var(--accent); color:#fff;">Full Study →</a>
+    </div>
+  </div>
+</article>
+<article class="reddit-card case-item" data-domain="C4" data-vendor="armada-cew" id="case-175">
+  <div class="card-meta">
+    <span>Posted by <strong>Serhii Khylevych</strong> (Systems Architect)</span>
+    <span>•</span>
+    <span>2026-12-21</span>
+    <span>•</span>
+    <a href="c4/index.html" class="badge badge-c4">C4</a>
+    <a href="vendors/index.html#armada-cew" class="badge badge-vendor">Armada International / Thomas Withington</a>
+  </div>
+  <h2 class="card-title">
+    <a href="cases/175-armada-cognitive-ew-c4.html">Case #175: Cognitive EW & Controlled Adaptation (UWE C4)</a>
+  </h2>
+
+  <div class="token-banner">
+    <div><strong>UWE Token:</strong> <code>C4: 23-CA-SM</code></div>
+    <div style="font-size:0.82rem; color:var(--text-muted); margin-top:0.25rem;">C4: Tier 2-3 • Controlled Adaptation • Sovereign Mesh (EW-CA-SM)</div>
+  </div>
+
+  <div class="hal-box">
+    <div class="hal-title">⚙️ Tested HAL Contract: <a href="hal/index.html#ICognitiveEw"><code>ICognitiveEw</code></a></div>
+    <div><em>"Executes closed-loop ESM -> real-time ECM synthesis -> BDA while IRoeGuardrail enforces spectrum limits."</em></div>
+  </div>
+
+  <div class="pros-cons-grid">
+    <div class="col-pro">
+      <h4>🟢 Physical Superiority (Compliance with Law of Kinematics)</h4>
+      <ul class="points"><li>Shifts from static threat libraries to DRFM/SDR and ML-driven adaptation.</li><li>Encodes doctrine and ROEs as software guardrails.</li></ul>
+    </div>
+    <div class="col-con">
+      <h4>🔴 Engineering Vulnerabilities & Cyber-Physical Limits</h4>
+      <ul class="points"><li>Data poisoning and SIGINT data atrophy without sovereign tactical mesh.</li></ul>
+    </div>
+  </div>
+
+  <div class="lesson-box">
+    <strong>💡 Architectural Lesson for UWE:</strong> UWE C4 unifies EW, comms, and platform physics under one 6-character token with software ROE guardrails.
+  </div>
+
+  <div class="citation-box">
+    <div>
+      <strong>OSINT Source:</strong> <a href="https://sshill.github.io/UWE-concept-proof/" target="_blank" rel="noopener">Armada International ↗</a>
+    </div>
+    <div style="display:flex; align-items:center; gap:0.5rem;">
+      <span style="font-size:0.8rem; color:var(--text-muted);">Related Triad:</span>
+      <a href="cases/113-nato-sact-gnss-jammer.html" class="badge badge-hal" style="margin-right:0.35rem;">🔗 Case #113</a><a href="cases/133-enterprise-ai-vs-uwe-c4.html" class="badge badge-hal" style="margin-right:0.35rem;">🔗 Case #133</a><a href="cases/160-mod-a1-spectr-vs-uwe.html" class="badge badge-hal" style="margin-right:0.35rem;">🔗 Case #160</a>
+      <a href="cases/175-armada-cognitive-ew-c4.html" class="badge" style="background:var(--accent); color:#fff;">Full Study →</a>
+    </div>
+  </div>
+</article>
+<article class="reddit-card case-item" data-domain="UAV" data-vendor="iran-uav-echelon" id="case-176">
+  <div class="card-meta">
+    <span>Posted by <strong>Serhii Khylevych</strong> (Systems Architect)</span>
+    <span>•</span>
+    <span>2026-12-21</span>
+    <span>•</span>
+    <a href="domains/uav.html" class="badge badge-uav">UAV</a>
+    <a href="vendors/index.html#iran-uav-echelon" class="badge badge-vendor">Eran Salmon / OSINT</a>
+  </div>
+  <h2 class="card-title">
+    <a href="cases/176-iran-uav-echelon-gaps.html">Case #176: Iranian UAV Inventory & Echelon Gaps</a>
+  </h2>
+
+  <div class="token-banner">
+    <div><strong>UWE Token:</strong> <code>UAV: VL-PO-IN</code></div>
+    <div style="font-size:0.82rem; color:var(--text-muted); margin-top:0.25rem;">UAV: Visual/Tactical • Expendable • Piston/Jet • OWM Only • Isolated Launch • No Mesh</div>
+  </div>
+
+  <div class="hal-box">
+    <div class="hal-title">⚙️ Tested HAL Contract: <a href="hal/index.html#IOwmSalvoScheduler"><code>IOwmSalvoScheduler</code></a></div>
+    <div><em>"Schedules mixed-speed OWM salvoes (Shahed-101/136, Hadid-110) with GAP: NO_ISR_RELAY / NO_C4_MESH."</em></div>
+  </div>
+
+  <div class="pros-cons-grid">
+    <div class="col-pro">
+      <h4>🟢 Physical Superiority (Compliance with Law of Kinematics)</h4>
+      <ul class="points"><li>Mixed-speed salvo saturation across piston and jet OWM tiers.</li></ul>
+    </div>
+    <div class="col-con">
+      <h4>🔴 Engineering Vulnerabilities & Cyber-Physical Limits</h4>
+      <ul class="points"><li>Zero ISR/relay echelons, only 3 GCS for 181+ UAVs, and no reusable carrier-parasite platforms.</li></ul>
+    </div>
+  </div>
+
+  <div class="lesson-box">
+    <strong>💡 Architectural Lesson for UWE:</strong> Mixed-speed salvo saturation is not network-centric warfare without ISR relays and sovereign C4 mesh.
+  </div>
+
+  <div class="citation-box">
+    <div>
+      <strong>OSINT Source:</strong> <a href="https://sshill.github.io/UWE-concept-proof/" target="_blank" rel="noopener">Eran Salmon ↗</a>
+    </div>
+    <div style="display:flex; align-items:center; gap:0.5rem;">
+      <span style="font-size:0.8rem; color:var(--text-muted);">Related Triad:</span>
+      <a href="cases/124-geran4-jet.html" class="badge badge-hal" style="margin-right:0.35rem;">🔗 Case #124</a><a href="cases/127-geran5-jet.html" class="badge badge-hal" style="margin-right:0.35rem;">🔗 Case #127</a><a href="cases/129-kbp-gryf-mothership.html" class="badge badge-hal" style="margin-right:0.35rem;">🔗 Case #129</a>
+      <a href="cases/176-iran-uav-echelon-gaps.html" class="badge" style="background:var(--accent); color:#fff;">Full Study →</a>
     </div>
   </div>
 </article>

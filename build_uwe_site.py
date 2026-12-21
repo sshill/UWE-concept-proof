@@ -1571,7 +1571,8 @@ DOMAINS_DATA = [
             "122-destinus-ruta-block2", "123-firepoint-fp5-flamingo", "124-geran4-jet",
             "125-molniya-filin", "126-kronshtadt-banderol", "127-geran5-jet",
             "128-geran5-k5k", "129-kbp-gryf-mothership", "130-nuaa-hkust-a2a-uav",
-            "163-cht7-solar-haps"
+"163-cht7-solar-haps", "170-usaf-mma-mosa", "172-korean-air-xmap-bms",
+            "173-quantum-systems-vector-ai", "176-iran-uav-echelon-gaps"
         ]
     },
     {
@@ -1587,7 +1588,7 @@ DOMAINS_DATA = [
             "73-teledyne-black-hornet4", "74-echoblue-heavy-octocopter", "75-bonv-airorca",
 "78-firestorm250-multirotor", "83-fusionflight-jetquad", "98-darkhive-obelisk",
             "106-shenzhen-uav3-folding", "158-klyn-swarm-c4", "164-elbit-cuas-fast-reload",
-            "165-iai-elta-fiber-optic"
+"165-iai-elta-fiber-optic", "174-efix-aviation-efix300"
         ]
     },
     {
@@ -1625,7 +1626,8 @@ DOMAINS_DATA = [
             "06-exail-usv", "28-south-china-reef", "30-philippine-carrier",
             "34-regent-seaglider", "37-oshen-cstar",
 "94-splash-typhoon-usv", "107-aquadrone-cargo-whale", "108-saildrone-surveyor-sd3001",
-            "159-baltic-gnss-spoofing", "166-hanwha-containerized-law2"
+"159-baltic-gnss-spoofing", "166-hanwha-containerized-law2",
+            "171-textron-tsunami-usv"
         ]
     },
     {
@@ -1645,15 +1647,6 @@ DOMAINS_DATA = [
 CASE_CATEGORIES = [domain["code"] for domain in DOMAINS_DATA] + ["C4"]
 
 VALIDATION_DATA = {
-    "summary": {
-        "total_laws": 4,
-        "confirmed_laws": 4,
-        "total_postulates": 5,
-        "confirmed_postulates": 5,
-        "total_rules": 9,
-        "confirmed_rules": 9,
-        "percentage": 100
-    },
     "laws": [
         {
             "id": "LAW-1",
@@ -1779,6 +1772,13 @@ VALIDATION_DATA = {
                 {"id": "12", "slug": "12-mq25-stingray", "name": "MQ-25 Stingray", "insight": "Standardized turbofan airframe relieves 25% of costly manned fighter sorties."},
                 {"id": "13", "slug": "13-fury-ghostbat", "name": "Anduril Fury (CCA)", "insight": "Commercial FJ44 engine + carbon monocoque yields mass-producible 9G dogfighters."}
             ]
+        },
+        {
+            "id": "POSTULATE-6",
+            "name": "Human-Machine Symbiosis (APM/CPM)",
+            "statement": "Autonomous warfare does not eliminate human command; it strictly separates high-frequency motor execution (300–400 APM via precision mechanical manipulators) from low-cadence sovereign lethal authorization (2–3 CPM via ED25519 cryptographic gates). Protected by real-time multimodal biometric fail-safes (STDFUA), the Cyber-Physical Officer drives the Kill Web with zero translation latency ('I Shoot As I Think').",
+            "status": "NOT ASSESSED",
+            "proof_cases": []
         }
     ]
 }
@@ -1849,9 +1849,13 @@ header.top-nav {
   align-items: center;
 }
 .nav-brand { font-weight: 700; font-size: 1.1rem; color: #fff; display: flex; align-items: center; gap: 0.5rem; }
-.nav-links { display: flex; gap: 1.25rem; font-size: 0.9rem; align-items: center; }
+.nav-links { display: flex; flex-wrap: wrap; gap: 0.5rem 1.25rem; font-size: 0.9rem; align-items: center; }
 .nav-links a { color: var(--text-muted); }
 .nav-links a:hover, .nav-links a.active { color: var(--text-main); }
+@media (max-width: 768px) {
+  header.top-nav { flex-direction: column; align-items: flex-start; gap: 0.5rem; }
+  .nav-links { gap: 0.5rem 0.85rem; }
+}
 .container { max-width: 1150px; margin: 0 auto; padding: 2rem 1.25rem; }
 .hero-box {
   background: linear-gradient(180deg, var(--surface) 0%, rgba(22,27,34,0.4) 100%);
@@ -2288,6 +2292,7 @@ def render_header(active_nav="home", depth=0):
   </div>
   <nav class="nav-links">
     <a href="{rel}index.html" class="{'active' if active_nav=='home' else ''}">Hub</a>
+    <a href="{rel}general/index.html" class="{'active' if active_nav=='general' else ''}"{' aria-current="page"' if active_nav=='general' else ''}>UWE General</a>
     <a href="{rel}domains/index.html" class="{'active' if active_nav=='domains' else ''}">Taxonomy & Domains</a>
     <a href="{rel}cases/index.html" class="{'active' if active_nav=='cases' else ''}">{len(CASES_DATA)} Benchmarks</a>
 <a href="{rel}c4/index.html" class="{'active' if active_nav=='c4' else ''}">C4 Architecture &amp; Articles</a>
@@ -2465,16 +2470,12 @@ def render_case_card(case, depth=0, *, excluded_related=()):
     </div>
   </div>
 </article>"""
-def build_index():
-    cases_html = "\n".join(render_case_card(c, depth=0) for c in CASES_DATA)
-    domain_pills_html, vendor_pills_html = render_filter_pills()
-    spectrum_bar_html = render_spectrum_bar()
-    
-    # Generate Laws HTML
+def render_validation_cards(depth=0):
+    rel = "../" * depth
     laws_html = ""
     for law in VALIDATION_DATA["laws"]:
         proof_tags = "".join(
-            f'<a href="cases/{p["slug"]}.html" class="proof-tag">'
+            f'<a href="{rel}cases/{p["slug"]}.html" class="proof-tag">'
             f'<span>Case #{p["id"]} ({p["name"]})</span>'
             f'<span style="color:var(--text-muted);">• {p["insight"]}</span>'
             f'</a>'
@@ -2492,33 +2493,54 @@ def build_index():
   </div>
 </div>"""
 
-    # Generate Postulates HTML
     postulates_html = ""
     for post in VALIDATION_DATA["postulates"]:
         proof_tags = "".join(
-            f'<a href="cases/{p["slug"]}.html" class="proof-tag">'
+            f'<a href="{rel}cases/{p["slug"]}.html" class="proof-tag">'
             f'<span>Case #{p["id"]} ({p["name"]})</span>'
             f'<span style="color:var(--text-muted);">• {p["insight"]}</span>'
             f'</a>'
             for p in post["proof_cases"]
         )
+        post_status = (
+            '<span class="badge badge-usv" style="font-size:0.75rem;">🟢 CONFIRMED (100%)</span>'
+            if post["status"] == "CONFIRMED"
+            else f'<span class="badge" style="font-size:0.75rem;">{post["status"]}</span>'
+        )
+        post_proofs = f"""<div class="val-proofs">
+    <div style="font-size:0.8rem; font-weight:700; color:var(--text-muted); margin-bottom:0.4rem;">EMPIRICAL PROOF PLATFORMS ({len(post['proof_cases'])} Cases):</div>
+    <div>{proof_tags}</div>
+  </div>""" if proof_tags else ""
         postulates_html += f"""<div class="val-card postulate">
   <div class="val-card-header">
     <div class="val-card-title">🛡️ {post['id']}: {post['name']}</div>
-    <span class="badge badge-usv" style="font-size:0.75rem;">🟢 {post['status']} (100%)</span>
+    {post_status}
   </div>
   <p class="val-card-statement">"{post['statement']}"</p>
-  <div class="val-proofs">
-    <div style="font-size:0.8rem; font-weight:700; color:var(--text-muted); margin-bottom:0.4rem;">EMPIRICAL PROOF PLATFORMS ({len(post['proof_cases'])} Cases):</div>
-    <div>{proof_tags}</div>
-  </div>
+  {post_proofs}
 </div>"""
+
+    return laws_html, postulates_html
+
+def build_index():
+    cases_html = "\n".join(render_case_card(c, depth=0) for c in CASES_DATA)
+    domain_pills_html, vendor_pills_html = render_filter_pills()
+    spectrum_bar_html = render_spectrum_bar()
+    laws = VALIDATION_DATA["laws"]
+    postulates = VALIDATION_DATA["postulates"]
+    confirmed_laws = sum(law["status"] == "CONFIRMED" for law in laws)
+    confirmed_postulates = sum(post["status"] == "CONFIRMED" for post in postulates)
+    confirmed_rules = confirmed_laws + confirmed_postulates
+    total_rules = len(laws) + len(postulates)
+    validation_percent = 100 * confirmed_rules / total_rules
+
+    laws_html, postulates_html = render_validation_cards(depth=0)
 
     jsonld = {
         "@context": "https://schema.org",
         "@type": "TechArticle",
         "headline": "Unmanned Warfare Engine (UWE) — Cyber-Physical Matrix & Autonomous Defense Standard",
-        "description": "Standardizing autonomous robotic fleets across air, copter, ground, subsea, surface, and orbital domains. Replaces obsolete STANAG 4670 with 4 Invariant Laws and Hardware Abstraction Layer (HAL).",
+        "description": f"Standardizing autonomous robotic fleets across air, copter, ground, subsea, surface, and orbital domains. Replaces obsolete STANAG 4670 with {len(laws)} invariant laws, {len(postulates)} operational postulates, and a Hardware Abstraction Layer (HAL).",
         "author": {
             "@type": "Person",
             "name": "Serhii Khylevych",
@@ -2598,9 +2620,9 @@ def build_index():
         <div class="kpi-sub">Western OEMs & frontline developers</div>
       </div>
       <div class="kpi-card highlight">
-        <div class="kpi-num">100%</div>
+        <div class="kpi-num">{validation_percent:g}%</div>
         <div class="kpi-label">Concept Validation</div>
-        <div class="kpi-sub">9 of 9 Laws & Postulates Confirmed</div>
+        <div class="kpi-sub">{confirmed_rules} of {total_rules} Laws &amp; Postulates Confirmed</div>
       </div>
     </div>
 
@@ -2653,31 +2675,31 @@ def build_index():
           </p>
         </div>
         <div class="badge" style="background:#122616; border-color:#2ea043; color:#3fb950; font-size:0.85rem; padding:0.4rem 0.8rem;">
-          STATUS: ALL 9 AXIOMS CONFIRMED (100%)
+          STATUS: {confirmed_rules} OF {total_rules} AXIOMS CONFIRMED ({validation_percent:g}%)
         </div>
       </div>
 
       <div class="progress-meter">
         <div class="progress-labels">
           <span style="color:#58a6ff; font-weight:700;">EMPIRICAL VALIDATION PROGRESS</span>
-          <span style="color:#3fb950; font-weight:700;">9 OF 9 VERIFIED (100.0%)</span>
+          <span style="color:#3fb950; font-weight:700;">{confirmed_rules} OF {total_rules} VERIFIED ({validation_percent:.1f}%)</span>
         </div>
         <div class="progress-track">
-          <div class="progress-fill" style="width: 100%;"></div>
+          <div class="progress-fill" style="width: {validation_percent:g}%;"></div>
         </div>
         <div style="display:flex; justify-content:space-between; margin-top:0.5rem; font-size:0.78rem; color:var(--text-muted);">
-          <span>4 Invariant Physical Laws: 4/4 Verified (100%)</span>
-          <span>5 Operational Postulates: 5/5 Verified (100%)</span>
+          <span>{len(laws)} Invariant Physical Laws: {confirmed_laws}/{len(laws)} Verified</span>
+          <span>{len(postulates)} Operational Postulates: {confirmed_postulates}/{len(postulates)} Verified</span>
         </div>
       </div>
 
       <h3 style="font-size:1.1rem; color:#58a6ff; margin:1.5rem 0 0.75rem 0; text-transform:uppercase; letter-spacing:0.5px;">
-        ⚖️ Part 1: The Four Invariant Laws of UWE (4/4 Confirmed)
+        ⚖️ Part 1: {len(laws)} Invariant Laws of UWE ({confirmed_laws}/{len(laws)} Confirmed)
       </h3>
       {laws_html}
 
       <h3 style="font-size:1.1rem; color:#38bdf8; margin:1.5rem 0 0.75rem 0; text-transform:uppercase; letter-spacing:0.5px;">
-        🛡️ Part 2: The Five Operational Postulates of Autonomous Warfare (5/5 Confirmed)
+        🛡️ Part 2: {len(postulates)} Operational Postulates of UWE ({confirmed_postulates}/{len(postulates)} Confirmed)
       </h3>
       {postulates_html}
     </section>
@@ -3408,6 +3430,54 @@ def build_hal():
 </body>
 </html>"""
     write_file("hal/index.html", html)
+
+def build_general_page():
+    cover = "assets/img/image_a4868835.jpeg"
+    copy_asset_binary("image_a4868835.jpeg", cover)
+    laws = VALIDATION_DATA["laws"]
+    postulates = VALIDATION_DATA["postulates"]
+    confirmed_laws = sum(law["status"] == "CONFIRMED" for law in laws)
+    confirmed_postulates = sum(post["status"] == "CONFIRMED" for post in postulates)
+    laws_html, postulates_html = render_validation_cards(depth=1)
+    html = f"""<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UWE General | Unmanned Warfare Engine</title>
+  <meta name="description" content="An overview of the UWE documentation portal, its 4 Invariant Laws, 6 Operational Postulates, platform classification, and hardware abstraction terminology.">
+  <link rel="canonical" href="{BASE_URL}/general/index.html">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+  {render_header("general", depth=1)}
+  <main class="container">
+    <div class="hero-box">
+      <h1 class="hero-title">UWE General</h1>
+      <img src="../{cover}" alt="UWE C4 architecture overview showing MDO-EAL, 4 Invariant Laws, 6 Operational Postulates, 6-character taxonomy, and HAL contracts" width="1180" height="832" style="display:block; width:100%; height:auto; margin:1rem 0; border-radius:8px;">
+      <p>The Unmanned Warfare Engine (UWE) portal documents a common vocabulary for unmanned systems across physical domains.</p>
+    </div>
+    <section class="reddit-card">
+      <h2>Classification and interfaces</h2>
+      <p>The taxonomy groups platforms by domain and records their attributes in a six-character format. Hardware abstraction describes interfaces separately from the hardware that implements them.</p>
+      <p><a href="../domains/index.html">Browse the domain taxonomy</a></p>
+    </section>
+    <section class="val-dashboard" id="general-validation">
+      <h2 style="margin:0 0 0.5rem 0; font-size:1.45rem; color:#fff;">📐 The {len(laws)} Invariant Laws &amp; {len(postulates)} Operational Postulates of UWE</h2>
+      <h3 style="font-size:1.1rem; color:#58a6ff; margin:1.5rem 0 0.75rem 0; text-transform:uppercase; letter-spacing:0.5px;">
+        ⚖️ Part 1: {len(laws)} Invariant Laws of UWE ({confirmed_laws}/{len(laws)} Confirmed)
+      </h3>
+      {laws_html}
+      <h3 style="font-size:1.1rem; color:#38bdf8; margin:1.5rem 0 0.75rem 0; text-transform:uppercase; letter-spacing:0.5px;">
+        🛡️ Part 2: {len(postulates)} Operational Postulates of UWE ({confirmed_postulates}/{len(postulates)} Confirmed)
+      </h3>
+      {postulates_html}
+    </section>
+  </main>
+  {render_footer()}
+</body>
+</html>"""
+    write_file("general/index.html", html)
 
 def build_consulting():
     print("\n🔹 Generating B2B Advisory & Consulting Landing Page...")
@@ -4952,8 +5022,10 @@ def build_c2_articles():
 
 def build_seo_assets():
     # 1. Sitemap.xml
+    general_url = f"{BASE_URL}/general/index.html"
     urls = [
 f"{BASE_URL}/index.html",
+        general_url,
         f"{BASE_URL}/domains/index.html",
         f"{BASE_URL}/cases/index.html",
         f"{BASE_URL}/c4/index.html",
@@ -4973,7 +5045,7 @@ f"{BASE_URL}/vendors/index.html",
     <loc>{u}</loc>
 <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
-<priority>{'1.0' if u.endswith('index.html') and 'cases/' not in u and 'domains/' not in u else ('0.9' if 'c4/' in u or 'consulting.html' in u else '0.8')}</priority>
+<priority>{'0.9' if u == general_url else ('1.0' if u.endswith('index.html') and 'cases/' not in u and 'domains/' not in u else ('0.9' if 'c4/' in u or 'consulting.html' in u else '0.8'))}</priority>
   </url>""" for u in urls)
 
     sitemap_xml = f"""<?xml version="1.0" encoding="UTF-8"?>
@@ -5039,11 +5111,11 @@ ALLOWED_COLLISIONS = {
 }
 
 def validate_uwe_integrity(cases, vendors, domains, docs_root):
-    if len(cases) != 144:
-        raise ValueError(f"Expected 144 cases, found {len(cases)}")
-    if len({c["id"] for c in cases}) != 144:
+    if len(cases) != 151:
+        raise ValueError(f"Expected 151 cases, found {len(cases)}")
+    if len({c["id"] for c in cases}) != 151:
         raise ValueError("Duplicate case ID detected")
-    if len({c["slug"] for c in cases}) != 144:
+    if len({c["slug"] for c in cases}) != 151:
         raise ValueError("Duplicate case slug detected")
     if len(vendors) != len({v["slug"] for v in vendors}):
         raise ValueError(f"Duplicate vendor slug detected: {len(vendors)} vs {len({v['slug'] for v in vendors})}")
@@ -5125,7 +5197,7 @@ def validate_uwe_integrity(cases, vendors, domains, docs_root):
 
     cases_dir = (Path(docs_root) / "cases").resolve()
     generated_case_files = list(cases_dir.glob("[0-9][0-9]*-*.html"))
-    if len(generated_case_files) != 144 or {p.stem for p in generated_case_files} != {c["slug"] for c in cases}:
+    if len(generated_case_files) != 151 or {p.stem for p in generated_case_files} != {c["slug"] for c in cases}:
         raise ValueError(f"Generated case files mismatch: found {len(generated_case_files)}")
     for rel_path in ("c4/index.html", C4_ARTICLE_PATH, C4_JOINT_OP_PATH, C4_OFFICER_PATH):
         if not (Path(docs_root) / rel_path).is_file():
@@ -5162,6 +5234,7 @@ def main():
     generate_css()
     generate_js()
     build_index()
+    build_general_page()
     build_cases_index()
     build_case_pages()
     build_domains()

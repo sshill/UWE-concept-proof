@@ -11,6 +11,7 @@ import re
 import sys
 import tempfile
 import unittest
+import xml.etree.ElementTree as ET
 from html.parser import HTMLParser
 from pathlib import Path
 from unittest import mock
@@ -27,10 +28,19 @@ class PageLinks(HTMLParser):
         self.links = []
         self.ids = set()
         self.segments = []
+        self.canonical = []
+        self.nav_links = []
+        self._in_main_nav = False
         self.feed(content)
 
     def handle_starttag(self, tag, attrs):
         attrs = dict(attrs)
+        if tag == "link" and "canonical" in attrs.get("rel", "").split():
+            self.canonical.append(attrs.get("href"))
+        if tag == "nav":
+            self._in_main_nav = "nav-links" in attrs.get("class", "").split()
+        if tag == "a" and self._in_main_nav:
+            self.nav_links.append(attrs)
         if attrs.get("id"):
             self.ids.add(attrs["id"])
         if tag == "a" and attrs.get("name"):
@@ -40,6 +50,10 @@ class PageLinks(HTMLParser):
                 self.links.append(attrs[key])
         if "spec-seg" in attrs.get("class", "").split():
             self.segments.append(attrs)
+
+    def handle_endtag(self, tag):
+        if tag == "nav":
+            self._in_main_nav = False
 
 
 class TestSiteBuild(unittest.TestCase):
@@ -67,6 +81,59 @@ class TestSiteBuild(unittest.TestCase):
         self.assertIn("https://lnkd.in/p/d9qXKrmm", article.links)
         sitemap = (self.docs / "sitemap.xml").read_text(encoding="utf-8")
         self.assertIn(f"{site.BASE_URL}/{site.C4_JOINT_OP_PATH}", sitemap)
+
+    def test_hub_lists_six_postulates_without_claiming_all_are_confirmed(self):
+        expected_postulate_6 = (
+            "Autonomous warfare does not eliminate human command; it strictly separates "
+            "high-frequency motor execution (300–400 APM via precision mechanical manipulators) "
+            "from low-cadence sovereign lethal authorization (2–3 CPM via ED25519 cryptographic "
+            "gates). Protected by real-time multimodal biometric fail-safes (STDFUA), the "
+            "Cyber-Physical Officer drives the Kill Web with zero translation latency "
+            "('I Shoot As I Think')."
+        )
+        hub = (self.docs / "index.html").read_text(encoding="utf-8")
+        general = (self.docs / "general" / "index.html").read_text(encoding="utf-8")
+        for label, html in (("hub", hub), ("general", general)):
+            with self.subTest(page=label):
+                self.assertEqual(html.count('class="val-card law"'), 4)
+                self.assertEqual(html.count('class="val-card postulate"'), 6)
+                self.assertRegex(
+                    html,
+                    r'POSTULATE-6: Human-Machine Symbiosis \(APM/CPM\)</div>\s*'
+                    r'<span[^>]*>NOT ASSESSED</span>',
+                )
+                self.assertIn(expected_postulate_6, html)
+        self.assertIn("6 Operational Postulates: 5/6 Verified", hub)
+        self.assertIn("9 OF 10 VERIFIED (90.0%)", hub)
+
+    def test_general_page_navigation_and_seo(self):
+        general_path = "general/index.html"
+        general_url = f"{site.BASE_URL}/{general_path}"
+        general = self.pages[self.docs / general_path]
+        self.assertEqual(general.canonical, [general_url])
+        self.assertIn("../assets/img/image_a4868835.jpeg", general.links)
+        for path, prefix in (
+            ("index.html", ""),
+            ("domains/index.html", "../"),
+            (general_path, "../"),
+        ):
+            with self.subTest(page=path):
+                nav = self.pages[self.docs / path].nav_links
+                self.assertEqual(
+                    [link["href"] for link in nav[:2]],
+                    [f"{prefix}index.html", f"{prefix}{general_path}"],
+                )
+                self.assertEqual("active" in nav[1].get("class", "").split(), path == general_path)
+                self.assertEqual(nav[1].get("aria-current"), "page" if path == general_path else None)
+
+        ns = {"s": "http://www.sitemaps.org/schemas/sitemap/0.9"}
+        sitemap = ET.parse(self.docs / "sitemap.xml")
+        priorities = [
+            entry.findtext("s:priority", namespaces=ns)
+            for entry in sitemap.findall("s:url", ns)
+            if entry.findtext("s:loc", namespaces=ns) == general_url
+        ]
+        self.assertEqual(priorities, ["0.9"])
 
     def test_c4_is_not_rendered_as_a_physical_taxonomy(self):
         index_path = self.docs / "domains" / "index.html"

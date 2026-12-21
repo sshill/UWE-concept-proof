@@ -46,9 +46,13 @@ header.top-nav {
   align-items: center;
 }
 .nav-brand { font-weight: 700; font-size: 1.1rem; color: #fff; display: flex; align-items: center; gap: 0.5rem; }
-.nav-links { display: flex; gap: 1.25rem; font-size: 0.9rem; align-items: center; }
+.nav-links { display: flex; flex-wrap: wrap; gap: 0.5rem 1.25rem; font-size: 0.9rem; align-items: center; }
 .nav-links a { color: var(--text-muted); }
 .nav-links a:hover, .nav-links a.active { color: var(--text-main); }
+@media (max-width: 768px) {
+  header.top-nav { flex-direction: column; align-items: flex-start; gap: 0.5rem; }
+  .nav-links { gap: 0.5rem 0.85rem; }
+}
 .container { max-width: 1150px; margin: 0 auto; padding: 2rem 1.25rem; }
 .hero-box {
   background: linear-gradient(180deg, var(--surface) 0%, rgba(22,27,34,0.4) 100%);
