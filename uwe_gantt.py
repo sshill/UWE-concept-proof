@@ -4,9 +4,12 @@
 import datetime
 import html
 import json
+import os
 import subprocess
 from collections import Counter
 from pathlib import Path
+
+GITHUB_REPO_URL = "https://github.com/sshill/UWE-concept-proof"
 
 
 def _parse_date(s):
@@ -130,7 +133,7 @@ def render_project_gantt(cases, repo_root=None):
         pname = html.escape(p["name"])
         pst = p["status"]
         rows_html.append(
-            f"<div class={q}gantt-row{q} data-status={q}{pst}{q} data-phase={q}{data_json}{q}>"
+            f"<div id={q}gantt-{p['id']}{q} class={q}gantt-row{q} data-status={q}{pst}{q} data-phase={q}{data_json}{q}>"
             f"<div class={q}gantt-label{q}><span class={q}gantt-badge {badge_cls}{q}>{st_txt}</span>"
             f"<span class={q}gantt-name{q}>{pname}</span></div>"
             f"<div class={q}gantt-track{q}>{bar_html}{ms_html}"
@@ -149,8 +152,9 @@ def render_project_gantt(cases, repo_root=None):
     .gantt-axis {{ display:grid; grid-template-columns:310px 1fr; margin-bottom:0.4rem; font-size:0.7rem; color:var(--text-muted); }}
     .gantt-ticks {{ position:relative; height:18px; border-bottom:1px solid var(--border); }}
     .gantt-tick {{ position:absolute; transform:translateX(-50%); white-space:nowrap; }}
-    .gantt-row {{ display:grid; grid-template-columns:310px 1fr; align-items:center; padding:0.32rem 0; border-bottom:1px solid rgba(48,54,61,0.45); cursor:pointer; }}
+    .gantt-row {{ display:grid; grid-template-columns:310px 1fr; align-items:center; padding:0.32rem 0; border-bottom:1px solid rgba(48,54,61,0.45); cursor:pointer; scroll-margin-top:80px; }}
     .gantt-row:hover {{ background:rgba(88,166,255,0.06); }}
+    .gantt-row.gantt-selected {{ background:rgba(88,166,255,0.14); outline:1px solid rgba(88,166,255,0.55); border-radius:4px; }}
     .gantt-row.hidden {{ display:none; }}
     .gantt-label {{ display:flex; align-items:center; gap:0.45rem; padding-right:0.75rem; font-size:0.78rem; color:#e6edf3; }}
     .gantt-name {{ overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }}
@@ -200,7 +204,9 @@ def render_project_gantt(cases, repo_root=None):
           r.classList.toggle("hidden", f !== "all" && r.getAttribute("data-status") !== f);
         }});
       }}));
-      rows.forEach(r => r.addEventListener("click", () => {{
+      function selectRow(r) {{
+        rows.forEach(x => x.classList.remove("gantt-selected"));
+        r.classList.add("gantt-selected");
         const p = JSON.parse(r.getAttribute("data-phase"));
         const ms = (p.milestones || []).map(m => m.date + " (" + m.label + ")").join(" | ");
         detail.textContent = "";
@@ -214,7 +220,172 @@ def render_project_gantt(cases, repo_root=None):
           detail.appendChild(document.createElement("br"));
           detail.appendChild(document.createTextNode("Milestones: " + ms));
         }}
-      }}));
+      }}
+      function focusGanttById(id) {{
+        const target = document.getElementById(id);
+        if (!target || !target.classList.contains("gantt-row")) return;
+        if (target.classList.contains("hidden")) {{
+          const allBtn = document.querySelector('.gantt-fbtn[data-gf="all"]');
+          if (allBtn) allBtn.click();
+        }}
+        selectRow(target);
+        target.scrollIntoView({{ behavior: "smooth", block: "center" }});
+      }}
+      rows.forEach(r => r.addEventListener("click", () => selectRow(r)));
+      document.addEventListener("click", (e) => {{
+        const link = e.target.closest("a.commit-gantt-link");
+        if (!link) return;
+        const targetId = link.getAttribute("data-gantt-target");
+        if (targetId) {{
+          e.preventDefault();
+          history.replaceState(null, "", "#" + targetId);
+          focusGanttById(targetId);
+        }}
+      }});
+      if (window.location.hash && window.location.hash.startsWith("#gantt-p")) {{
+        focusGanttById(window.location.hash.slice(1));
+      }}
     }})();
   </script>
+</section>"""
+
+
+_PHASE_LABELS = {
+    "p1": ("Phase 1", "Data Collection & Analysis", "#a371f7"),
+    "p2": ("Phase 2", "Core Publications (LinkedIn)", "#3fb950"),
+    "p3": ("Phase 3", "Public Validation & Peer Review", "#d29922"),
+    "p4": ("Phase 4", "Classifier Prototype", "#3fb950"),
+    "p5": ("Phase 5", "Canonical Public Web Portal", "#58a6ff"),
+    "p6": ("Phase 6", "Deterministic Pipelines (Hybrid IDE)", "#38bdf8"),
+    "p7": ("Phase 7", "C4 Cyber-Officer Env (STDFUA)", "#ec4899"),
+    "p8": ("Phase 8", "Taxonomy & HAL Validation", "#58a6ff"),
+}
+
+
+def _classify_commit_phase(date_str, subject):
+    s = subject.lower()
+    if any(k in s for k in ("officer", "stdfua", "fallout", "symbiosis", "apm", "cpm")):
+        return "p7"
+    if any(k in s for k in ("c4-enclave", "enclave", "hybrid", "llm.asm", "beta server", "passport", "reglament", "supervisor", "kernel", "push_to_github")):
+        return "p6"
+    if any(k in s for k in ("case #", "cases #", "cases ", "case ", "(expert", "(expertise", "benchmark", "vendor", "taxonomy", "memorandum", "oem", "hal ")):
+        return "p8"
+    if any(k in s for k in ("linkedin", "pulse", "article", "defense one", "war on the rocks", "pitch", "media", "infographic", "graphics", "typeset", "essay", "legal", "whitepaper")):
+        return "p2"
+    if date_str <= "2026-10-25" and any(k in s for k in ("baseline", "initial", "classifier", "prototype")):
+        return "p4"
+    if any(k in s for k in ("hub", "portal", "site", "docs/", "gantt", "general", "consulting", "seo", "sitemap", "nav", "css", "search.js")):
+        return "p5"
+    if date_str <= "2026-10-25":
+        return "p4"
+    return "p5"
+
+
+def _get_git_commits(repo_root):
+    commits = []
+    try:
+        ref = None
+        for candidate in ("origin/gh-pages", "portal-release", "gh-pages"):
+            chk = subprocess.run(
+                ["git", "-C", str(repo_root), "rev-parse", "--verify", "--quiet", candidate],
+                capture_output=True,
+                text=True,
+                timeout=5,
+            )
+            if chk.returncode == 0:
+                ref = candidate
+                break
+
+        if ref:
+            r = subprocess.run(
+                ["git", "-C", str(repo_root), "log", ref, "--date=short", "--pretty=format:%H%x1f%h%x1f%ad%x1f%s"],
+                capture_output=True,
+                text=True,
+                timeout=5,
+            )
+            if r.returncode == 0:
+                for line in r.stdout.splitlines():
+                    parts = line.split("\x1f", 3)
+                    if len(parts) == 4:
+                        full_sha, short_sha, dt, subj = parts
+                        clean_subj = subj.replace(" [verified: antigravity]", "").strip()
+                        commits.append({
+                            "sha": short_sha,
+                            "url": f"{GITHUB_REPO_URL}/commit/{full_sha}",
+                            "date": dt,
+                            "subject": clean_subj,
+                        })
+    except Exception:
+        pass
+
+    pending_msg = os.environ.get("UWE_PENDING_RELEASE_MSG", "").replace(" [verified: antigravity]", "").strip()
+    if pending_msg:
+        today_str = datetime.date.today().isoformat()
+        if not (commits and commits[0]["subject"] == pending_msg and commits[0]["date"] == today_str):
+            commits.insert(0, {
+                "sha": "LIVE",
+                "url": f"{GITHUB_REPO_URL}/commit/gh-pages",
+                "date": today_str,
+                "subject": pending_msg,
+            })
+    return commits
+
+
+def render_commit_news(repo_root=None):
+    if repo_root is None:
+        repo_root = Path(__file__).resolve().parent
+    commits = _get_git_commits(repo_root)
+    q = chr(34)
+
+    items_html = []
+    for c in commits:
+        pid = _classify_commit_phase(c["date"], c["subject"])
+        p_num, p_title, p_col = _PHASE_LABELS[pid]
+        sha_esc = html.escape(c["sha"])
+        url_esc = html.escape(c["url"])
+        dt_esc = html.escape(c["date"])
+        subj_esc = html.escape(c["subject"])
+        target_id = f"gantt-{pid}"
+        items_html.append(
+            f"<li class={q}commit-news-item{q}>"
+            f"<span class={q}commit-news-date{q}>{dt_esc}</span>"
+            f"<a href={q}{url_esc}{q} target={q}_blank{q} rel={q}noopener{q} class={q}commit-news-sha{q} title={q}View commit {sha_esc} on GitHub{q}>{sha_esc}</a>"
+            f"<span class={q}commit-news-msg{q}>{subj_esc}</span>"
+            f"<a href={q}#{target_id}{q} class={q}commit-gantt-link{q} data-gantt-target={q}{target_id}{q} "
+            f"style={q}border-color:{p_col}66; color:{p_col};{q} title={q}Jump to {p_num}: {p_title} on Gantt chart{q}>"
+            f"{p_num} &uarr;</a>"
+            f"</li>"
+        )
+
+    latest_sha = html.escape(commits[0]["sha"]) if commits else "gh-pages"
+    latest_url = html.escape(commits[0]["url"]) if commits else f"{GITHUB_REPO_URL}/commits/gh-pages"
+    latest_date = html.escape(commits[0]["date"]) if commits else datetime.date.today().isoformat()
+
+    return f"""<section class="reddit-card commit-news-wrap" id="commit-news" style="border:1px solid #1f6feb; background:linear-gradient(135deg, rgba(31, 111, 235, 0.10) 0%, rgba(22, 27, 34, 0.96) 100%); margin-bottom:2rem; padding:1.25rem 1.5rem;">
+  <style>
+    .commit-news-head {{ display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.5rem; margin-bottom:0.85rem; }}
+    .commit-news-list {{ list-style:none; margin:0; padding:0; max-height:380px; overflow-y:auto; border-top:1px solid rgba(48,54,61,0.7); }}
+    .commit-news-item {{ display:grid; grid-template-columns:86px 68px 1fr auto; gap:0.65rem; align-items:center; padding:0.48rem 0.25rem; border-bottom:1px solid rgba(48,54,61,0.45); font-size:0.83rem; }}
+    .commit-news-item:hover {{ background:rgba(88,166,255,0.06); }}
+    .commit-news-date {{ color:var(--text-muted); font-family:var(--code-font); font-size:0.76rem; white-space:nowrap; }}
+    .commit-news-sha {{ color:#58a6ff; background:rgba(88,166,255,0.1); border:1px solid rgba(88,166,255,0.25); border-radius:4px; padding:0.08rem 0.35rem; font-family:var(--code-font); font-size:0.74rem; text-align:center; text-decoration:none; }}
+    .commit-news-sha:hover {{ background:rgba(88,166,255,0.22); color:#fff; text-decoration:none; }}
+    .commit-news-msg {{ color:#e6edf3; line-height:1.35; overflow-wrap:anywhere; }}
+    .commit-gantt-link {{ font-size:0.72rem; font-weight:700; padding:0.15rem 0.5rem; border-radius:4px; border:1px solid; background:rgba(13,17,23,0.8); text-decoration:none; white-space:nowrap; }}
+    .commit-gantt-link:hover {{ background:rgba(88,166,255,0.18); text-decoration:none; }}
+    @media (max-width: 768px) {{
+      .commit-news-item {{ grid-template-columns:auto auto 1fr; }}
+      .commit-news-msg {{ grid-column:1 / -1; }}
+    }}
+  </style>
+  <div class="commit-news-head">
+    <div style="display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap;">
+      <span class="badge" style="background:#1f6feb; color:#fff; font-size:0.78rem; font-weight:700;">&#128240; WEB RELEASE NEWS</span>
+      <strong style="font-size:1.05rem; color:#fff;">GitHub Pages Publication Changelog ({len(commits)} releases)</strong>
+    </div>
+    <span style="font-size:0.8rem; color:#8b949e;">Latest: <a href="{latest_url}" target="_blank" rel="noopener" style="color:#58a6ff;"><code>{latest_sha}</code> &#8599;</a> ({latest_date}) &bull; Click phase badge to jump to Gantt</span>
+  </div>
+  <ul class="commit-news-list">
+    {"".join(items_html)}
+  </ul>
 </section>"""

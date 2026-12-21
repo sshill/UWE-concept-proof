@@ -56,10 +56,11 @@ function seal_local() {
 
 function publish_remote() {
     echo "🚀 [Phase 5 Release Gate] Запуск віддаленої публікації за маркером '++'..."
+    local release_msg="${2:-feat(portal): release empirical benchmarks and C4 architecture}"
 
-echo "⚙️ [Крок 1/5] Перевірка компіляції та цілісності веб-порталу docs/..."
+    echo "⚙️ [Крок 1/5] Компіляція та перевірка цілісності веб-порталу docs/ (з поточним релізом у стрічці)..."
     if [[ -f "build_uwe_site.py" ]]; then
-        python3 -B build_uwe_site.py
+        UWE_PENDING_RELEASE_MSG="${release_msg}" python3 -B build_uwe_site.py
     fi
 
     echo ""
@@ -70,7 +71,7 @@ echo "⚙️ [Крок 1/5] Перевірка компіляції та ціл�
 
     echo ""
     echo "🔒 [Крок 3/5] Локальне запечатування актуального стану в main..."
-    seal_local "${@}" "feat(portal): release empirical benchmarks and C4 architecture"
+    seal_local "++" "${release_msg}"
 
     echo ""
     echo "📦 [Крок 4/5] Створення актуального зліпка docs/ для гілки portal-release..."
@@ -83,7 +84,7 @@ echo "⚙️ [Крок 1/5] Перевірка компіляції та ціл�
         parent_arg="-p ${current_portal_commit}"
     fi
     local portal_commit
-    portal_commit=$(git commit-tree "${portal_tree}" ${parent_arg} -m "feat(portal): release empirical benchmarks from docs/ [verified: antigravity]")
+    portal_commit=$(git commit-tree "${portal_tree}" ${parent_arg} -m "${release_msg} [verified: antigravity]")
     git update-ref refs/heads/portal-release "${portal_commit}"
     echo "✅ Гілка portal-release оновлена до зліпка docs/ (коміт: $(git rev-parse --short portal-release))."
 
@@ -131,7 +132,7 @@ case "${MODE}" in
         seal_local "${@}"
         ;;
     "++")
-        publish_remote
+        publish_remote "${@}"
         ;;
     "--status")
         show_status

@@ -2638,23 +2638,8 @@ def build_index():
     <!-- Cross-Domain Operational Spectrum Bar -->
     {spectrum_bar_html}
 
-    <!-- C2 Cyber-Physical Officer Spotlight Banner -->
-    <section class="reddit-card" style="border:1px solid #1f6feb; background:linear-gradient(135deg, rgba(31, 111, 235, 0.12) 0%, rgba(22, 27, 34, 0.95) 100%); margin-bottom:2rem; padding:1.5rem;">
-      <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.5rem; margin-bottom:0.75rem;">
-        <span class="badge" style="background:#1f6feb; color:#fff; font-size:0.8rem; font-weight:700;">🌟 NEW DOCTRINAL MILESTONE</span>
-<span style="font-size:0.85rem; color:#8b949e;">Multi-Domain C4 Architecture • Kyiv Wartime Baseline</span>
-      </div>
-      <h2 style="margin:0 0 0.5rem 0; font-size:1.4rem; color:#fff;">
-        <a href="c4/officer.html" style="color:#58a6ff; text-decoration:none;">The Cyber-Physical Officer: Human-Machine Symbiosis in UWE</a>
-      </h2>
-      <p style="margin:0 0 1rem 0; color:#c9d1d9; font-size:0.95rem; line-height:1.6;">
-        Beyond "twitch-reflexes": The <strong>Moore-Plumley paradigm</strong>, <strong>APM (300–400)</strong> motor control vs. <strong>CPM (2–3)</strong> sovereign lethal will, the <strong>STDFUA</strong> real-time biometric fail-safe, and the <em>"I Shoot As I Think"</em> zero translation latency doctrine.
-      </p>
-<div style="display:flex; gap:0.75rem; flex-wrap:wrap; align-items:center;">
-        <a href="c4/officer.html" class="badge badge-uav" style="font-size:0.88rem; padding:0.45rem 0.9rem; text-decoration:none;">Read C4 Officer Symbiosis Whitepaper →</a>
-        <a href="https://www.linkedin.com/pulse/cyber-physical-officer-human-machine-symbiosis-engine-khylevych-pkjff" target="_blank" rel="noopener" style="color:#8b949e; font-size:0.85rem; text-decoration:none;">View Official Pulse Article ↗</a>
-      </div>
-    </section>
+    <!-- Live Commit News Feed linked to Gantt Roadmap Phases -->
+    {uwe_gantt.render_commit_news(WORKSPACE)}
 
     <!-- B2B Advisory Callout Banner -->
     <section class="advisory-callout" style="border:1px solid rgba(88, 166, 255, 0.3); background:rgba(13, 17, 23, 0.8); border-radius:8px; padding:1.25rem 1.5rem; margin-bottom:2rem; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:1rem;">

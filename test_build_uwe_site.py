@@ -121,10 +121,29 @@ class TestSiteBuild(unittest.TestCase):
         self.assertNotIn("https://", section)
         self.assertNotIn("detail.innerHTML", section)
         # Phase 1 milestone should not render a duplicate white milestone marker on top
-        p1_row = re.search(r'<div class="gantt-row"[^>]*p1.*?(?=<div class="gantt-row")', section, re.S)
+        p1_row = re.search(r'<div id="gantt-p1" class="gantt-row"[^>]*>.*?(?=<div id="gantt-p2")', section, re.S)
         self.assertIsNotNone(p1_row)
         self.assertIn('class="gantt-ms-main"', p1_row.group(0))
         self.assertNotIn('class="gantt-ms"', p1_row.group(0))
+
+        # Web release news feed replaces NEW DOCTRINAL MILESTONE and lists only GitHub Pages publication commits
+        self.assertNotIn("NEW DOCTRINAL MILESTONE", hub)
+        self.assertIn('id="commit-news"', hub)
+        news_items = hub.count('class="commit-news-item"')
+        self.assertGreater(news_items, 0)
+        gh_links = re.findall(r'href="https://github\.com/sshill/UWE-concept-proof/commit/(?:[0-9a-f]{40}|gh-pages)"', hub)
+        self.assertGreaterEqual(len(gh_links), news_items)
+        gantt_links = re.findall(r'href="#(gantt-p\d+)" class="commit-gantt-link"', hub)
+        self.assertEqual(len(gantt_links), news_items)
+        hub_ids = self.pages[self.docs / "index.html"].ids
+        for target_id in set(gantt_links):
+            self.assertIn(target_id, hub_ids)
+
+        # Verify pending current web release injection restores the top entry on ++ release builds
+        with mock.patch.dict("os.environ", {"UWE_PENDING_RELEASE_MSG": "feat(portal): pending web release test"}):
+            pending_html = site.uwe_gantt.render_commit_news(site.WORKSPACE)
+        self.assertIn("https://github.com/sshill/UWE-concept-proof/commit/gh-pages", pending_html)
+        self.assertIn("feat(portal): pending web release test", pending_html)
 
     def test_general_page_navigation_and_seo(self):
         general_path = "general/index.html"
