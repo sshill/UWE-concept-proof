@@ -15,8 +15,9 @@
   </div>
   <nav class="nav-links">
     <a href="../index.html" class="">Hub</a>
+    <a href="../general/index.html" class="">UWE General</a>
     <a href="../domains/index.html" class="active">Taxonomy & Domains</a>
-    <a href="../cases/index.html" class="">144 Benchmarks</a>
+    <a href="../cases/index.html" class="">151 Benchmarks</a>
 <a href="../c4/index.html" class="">C4 Architecture &amp; Articles</a>
     <a href="../vendors/index.html" class="">Vendors & OEMs</a>
 <a href="../hal/index.html" class="">HAL Registry</a>
@@ -169,7 +170,7 @@
 
 
     <div style="margin-top:2.5rem; border-top:2px solid var(--border); padding-top:1.5rem;">
-      <h2 style="font-size:1.35rem; margin-bottom:1rem;">🔬 Empirical Benchmarks in UAV (72 Cases)</h2>
+      <h2 style="font-size:1.35rem; margin-bottom:1rem;">🔬 Empirical Benchmarks in UAV (76 Cases)</h2>
       <p style="color:var(--text-muted); font-size:0.9rem; margin-bottom:1rem;">Empirical validation of platforms operating within the UAV physical envelope:</p>
       <div>
         <article class="reddit-card case-item" data-domain="UAV" data-vendor="honda" id="case-01">
@@ -3697,6 +3698,202 @@
       <span style="font-size:0.8rem; color:var(--text-muted);">Related Triad:</span>
       <a href="../cases/16-rq81-diana.html" class="badge badge-hal" style="margin-right:0.35rem;">🔗 Case #16</a><a href="../cases/162-iceye-tactical-access.html" class="badge badge-hal" style="margin-right:0.35rem;">🔗 Case #162</a><a href="../cases/167-space-war-uov-constellations.html" class="badge badge-hal" style="margin-right:0.35rem;">🔗 Case #167</a>
       <a href="../cases/163-cht7-solar-haps.html" class="badge" style="background:var(--accent); color:#fff;">Full Study →</a>
+    </div>
+  </div>
+</article>
+<article class="reddit-card case-item" data-domain="UAV" data-vendor="usaf-mma" id="case-170">
+  <div class="card-meta">
+    <span>Posted by <strong>Serhii Khylevych</strong> (Systems Architect)</span>
+    <span>•</span>
+    <span>2026-12-21</span>
+    <span>•</span>
+    <a href="../domains/uav.html" class="badge badge-uav">UAV</a>
+    <a href="../vendors/index.html#usaf-mma" class="badge badge-vendor">USAF / MOSA Industry</a>
+  </div>
+  <h2 class="card-title">
+    <a href="../cases/170-usaf-mma-mosa.html">Case #170: USAF MMA (Modular Multi-Payload Attritable)</a>
+  </h2>
+
+  <div class="token-banner">
+    <div><strong>UWE Token:</strong> <code>UAV: MH-TM-MR</code></div>
+    <div style="font-size:0.82rem; color:var(--text-muted); margin-top:0.25rem;">UAV: Medium/High-Alt • Heavy C3 (1,270 kg) • Turboprop • MOSA Multi-Payload • Massed Attritable • RF/SATCOM Mesh</div>
+  </div>
+
+  <div class="hal-box">
+    <div class="hal-title">⚙️ Tested HAL Contract: <a href="../hal/index.html#IMosaPayloadBus"><code>IMosaPayloadBus</code></a></div>
+    <div><em>"Separates an invariant ~$10M airframe from 1,270 kg mission kits, enabling IAttritableFleet to absorb attrition."</em></div>
+  </div>
+
+  <div class="pros-cons-grid">
+    <div class="col-pro">
+      <h4>🟢 Physical Superiority (Compliance with Law of Kinematics)</h4>
+      <ul class="points"><li>500 units by 2032 at ~$10M replacing bespoke silver-bullets.</li><li>MOSA open-bus bay for rapid sensor/weapon hot-swapping.</li></ul>
+    </div>
+    <div class="col-con">
+      <h4>🔴 Engineering Vulnerabilities & Cyber-Physical Limits</h4>
+      <ul class="points"><li>Requires contested-environment resilient SATCOM/RF mesh.</li></ul>
+    </div>
+  </div>
+
+  <div class="lesson-box">
+    <strong>💡 Architectural Lesson for UWE:</strong> Losing ~25% of MQ-9 fleet proved supremacy belongs to standardized, MOSA-modular, mass-producible carriers.
+  </div>
+
+  <div class="citation-box">
+    <div>
+      <strong>OSINT Source:</strong> <a href="https://sshill.github.io/UWE-concept-proof/" target="_blank" rel="noopener">KJ Choo / USAF MMA ↗</a>
+    </div>
+    <div style="display:flex; align-items:center; gap:0.5rem;">
+      <span style="font-size:0.8rem; color:var(--text-muted);">Related Triad:</span>
+      <a href="../cases/100-ga-mq9a-reaper.html" class="badge badge-hal" style="margin-right:0.35rem;">🔗 Case #100</a><a href="../cases/63-ga-mq9b-skyguardian.html" class="badge badge-hal" style="margin-right:0.35rem;">🔗 Case #63</a><a href="../cases/60-airbus-eurodrone.html" class="badge badge-hal" style="margin-right:0.35rem;">🔗 Case #60</a>
+      <a href="../cases/170-usaf-mma-mosa.html" class="badge" style="background:var(--accent); color:#fff;">Full Study →</a>
+    </div>
+  </div>
+</article>
+<article class="reddit-card case-item" data-domain="UAV" data-vendor="korean-air" id="case-172">
+  <div class="card-meta">
+    <span>Posted by <strong>Serhii Khylevych</strong> (Systems Architect)</span>
+    <span>•</span>
+    <span>2026-12-21</span>
+    <span>•</span>
+    <a href="../domains/uav.html" class="badge badge-uav">UAV</a>
+    <a href="../vendors/index.html#korean-air" class="badge badge-vendor">Korean Air</a>
+  </div>
+  <h2 class="card-title">
+    <a href="../cases/172-korean-air-xmap-bms.html">Case #172: Korean Air X-Map BMS & Modular Stealth Airframe</a>
+  </h2>
+
+  <div class="token-banner">
+    <div><strong>UWE Token:</strong> <code>UAV: SH-JM-OR</code></div>
+    <div style="font-size:0.82rem; color:var(--text-muted); margin-top:0.25rem;">UAV: Stealth • Heavy Tactical • Jet/Turbine • Modular Nosecone • OWM/Decoy • RF/Mesh C2</div>
+  </div>
+
+  <div class="hal-box">
+    <div class="hal-title">⚙️ Tested HAL Contract: <a href="../hal/index.html#IBattleManagement"><code>IBattleManagement</code></a></div>
+    <div><em>"Orchestrates multi-platform missions via X-Map BMS while IModularNosecone hot-swaps IR EMITTER and WARHEAD roles."</em></div>
+  </div>
+
+  <div class="pros-cons-grid">
+    <div class="col-pro">
+      <h4>🟢 Physical Superiority (Compliance with Law of Kinematics)</h4>
+      <ul class="points"><li>Hot-swappable nosecones (WARHEAD vs IR EMITTER decoy/EW) on one invariant hull.</li><li>Unified X-Map BMS coordination.</li></ul>
+    </div>
+    <div class="col-con">
+      <h4>🔴 Engineering Vulnerabilities & Cyber-Physical Limits</h4>
+      <ul class="points"><li>High-subsonic turbine penetration requires tight thermal/RCS management.</li></ul>
+    </div>
+  </div>
+
+  <div class="lesson-box">
+    <strong>💡 Architectural Lesson for UWE:</strong> One invariant low-observable chassis can execute both decoy and kinetic strike via modular payload abstraction.
+  </div>
+
+  <div class="citation-box">
+    <div>
+      <strong>OSINT Source:</strong> <a href="https://sshill.github.io/UWE-concept-proof/" target="_blank" rel="noopener">Janes / K-DEX ↗</a>
+    </div>
+    <div style="display:flex; align-items:center; gap:0.5rem;">
+      <span style="font-size:0.8rem; color:var(--text-muted);">Related Triad:</span>
+      <a href="../cases/111-kai-aap150.html" class="badge badge-hal" style="margin-right:0.35rem;">🔗 Case #111</a><a href="../cases/80-baykar-kizilelma.html" class="badge badge-hal" style="margin-right:0.35rem;">🔗 Case #80</a><a href="../cases/61-bae-taranis.html" class="badge badge-hal" style="margin-right:0.35rem;">🔗 Case #61</a>
+      <a href="../cases/172-korean-air-xmap-bms.html" class="badge" style="background:var(--accent); color:#fff;">Full Study →</a>
+    </div>
+  </div>
+</article>
+<article class="reddit-card case-item" data-domain="UAV" data-vendor="quantum-systems-vector" id="case-173">
+  <div class="card-meta">
+    <span>Posted by <strong>Serhii Khylevych</strong> (Systems Architect)</span>
+    <span>•</span>
+    <span>2026-12-21</span>
+    <span>•</span>
+    <a href="../domains/uav.html" class="badge badge-uav">UAV</a>
+    <a href="../vendors/index.html#quantum-systems-vector" class="badge badge-vendor">Quantum Systems (Vector AI)</a>
+  </div>
+  <h2 class="card-title">
+    <a href="../cases/173-quantum-systems-vector-ai.html">Case #173: Quantum Systems Vector AI vs. Reliant</a>
+  </h2>
+
+  <div class="token-banner">
+    <div><strong>UWE Token:</strong> <code>UAV: VL-ET-IR</code></div>
+    <div style="font-size:0.82rem; color:var(--text-muted); margin-top:0.25rem;">UAV: Visual/Low-Alt • Light C1 • Electric • Tactical ISR • Individual/Squad • RF/Mesh</div>
+  </div>
+
+  <div class="hal-box">
+    <div class="hal-title">⚙️ Tested HAL Contract: <a href="../hal/index.html#IVtolTransitionDrive"><code>IVtolTransitionDrive</code></a></div>
+    <div><em>"Crossfades Lift+Cruise VTOL while IMosaicUxs assigns echelon (BORDER_GUARD vs BATTALION_ISR)."</em></div>
+  </div>
+
+  <div class="pros-cons-grid">
+    <div class="col-pro">
+      <h4>🟢 Physical Superiority (Compliance with Law of Kinematics)</h4>
+      <ul class="points"><li>Man-portable C1 Lift+Cruise VTOL ideal for border guard and perimeter security.</li><li>MOSAIC UXS software autonomy.</li></ul>
+    </div>
+    <div class="col-con">
+      <h4>🔴 Engineering Vulnerabilities & Cyber-Physical Limits</h4>
+      <ul class="points"><li>Pure battery propulsion limits endurance vs Reliant for high-intensity attrition warfare.</li></ul>
+    </div>
+  </div>
+
+  <div class="lesson-box">
+    <strong>💡 Architectural Lesson for UWE:</strong> Vector AI fits border guard; high-intensity attrition warfare requires Reliant at the battalion level.
+  </div>
+
+  <div class="citation-box">
+    <div>
+      <strong>OSINT Source:</strong> <a href="https://sshill.github.io/UWE-concept-proof/" target="_blank" rel="noopener">Dylan Malyasov ↗</a>
+    </div>
+    <div style="display:flex; align-items:center; gap:0.5rem;">
+      <span style="font-size:0.8rem; color:var(--text-muted);">Related Triad:</span>
+      <a href="../cases/87-quantum-systems-reliant.html" class="badge badge-hal" style="margin-right:0.35rem;">🔗 Case #87</a><a href="../cases/38-preneu-tactical.html" class="badge badge-hal" style="margin-right:0.35rem;">🔗 Case #38</a><a href="../cases/41-chaklun-uav.html" class="badge badge-hal" style="margin-right:0.35rem;">🔗 Case #41</a>
+      <a href="../cases/173-quantum-systems-vector-ai.html" class="badge" style="background:var(--accent); color:#fff;">Full Study →</a>
+    </div>
+  </div>
+</article>
+<article class="reddit-card case-item" data-domain="UAV" data-vendor="iran-uav-echelon" id="case-176">
+  <div class="card-meta">
+    <span>Posted by <strong>Serhii Khylevych</strong> (Systems Architect)</span>
+    <span>•</span>
+    <span>2026-12-21</span>
+    <span>•</span>
+    <a href="../domains/uav.html" class="badge badge-uav">UAV</a>
+    <a href="../vendors/index.html#iran-uav-echelon" class="badge badge-vendor">Eran Salmon / OSINT</a>
+  </div>
+  <h2 class="card-title">
+    <a href="../cases/176-iran-uav-echelon-gaps.html">Case #176: Iranian UAV Inventory & Echelon Gaps</a>
+  </h2>
+
+  <div class="token-banner">
+    <div><strong>UWE Token:</strong> <code>UAV: VL-PO-IN</code></div>
+    <div style="font-size:0.82rem; color:var(--text-muted); margin-top:0.25rem;">UAV: Visual/Tactical • Expendable • Piston/Jet • OWM Only • Isolated Launch • No Mesh</div>
+  </div>
+
+  <div class="hal-box">
+    <div class="hal-title">⚙️ Tested HAL Contract: <a href="../hal/index.html#IOwmSalvoScheduler"><code>IOwmSalvoScheduler</code></a></div>
+    <div><em>"Schedules mixed-speed OWM salvoes (Shahed-101/136, Hadid-110) with GAP: NO_ISR_RELAY / NO_C4_MESH."</em></div>
+  </div>
+
+  <div class="pros-cons-grid">
+    <div class="col-pro">
+      <h4>🟢 Physical Superiority (Compliance with Law of Kinematics)</h4>
+      <ul class="points"><li>Mixed-speed salvo saturation across piston and jet OWM tiers.</li></ul>
+    </div>
+    <div class="col-con">
+      <h4>🔴 Engineering Vulnerabilities & Cyber-Physical Limits</h4>
+      <ul class="points"><li>Zero ISR/relay echelons, only 3 GCS for 181+ UAVs, and no reusable carrier-parasite platforms.</li></ul>
+    </div>
+  </div>
+
+  <div class="lesson-box">
+    <strong>💡 Architectural Lesson for UWE:</strong> Mixed-speed salvo saturation is not network-centric warfare without ISR relays and sovereign C4 mesh.
+  </div>
+
+  <div class="citation-box">
+    <div>
+      <strong>OSINT Source:</strong> <a href="https://sshill.github.io/UWE-concept-proof/" target="_blank" rel="noopener">Eran Salmon ↗</a>
+    </div>
+    <div style="display:flex; align-items:center; gap:0.5rem;">
+      <span style="font-size:0.8rem; color:var(--text-muted);">Related Triad:</span>
+      <a href="../cases/124-geran4-jet.html" class="badge badge-hal" style="margin-right:0.35rem;">🔗 Case #124</a><a href="../cases/127-geran5-jet.html" class="badge badge-hal" style="margin-right:0.35rem;">🔗 Case #127</a><a href="../cases/129-kbp-gryf-mothership.html" class="badge badge-hal" style="margin-right:0.35rem;">🔗 Case #129</a>
+      <a href="../cases/176-iran-uav-echelon-gaps.html" class="badge" style="background:var(--accent); color:#fff;">Full Study →</a>
     </div>
   </div>
 </article>
