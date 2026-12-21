@@ -106,6 +106,26 @@ class TestSiteBuild(unittest.TestCase):
         self.assertIn("6 Operational Postulates: 5/6 Verified", hub)
         self.assertIn("9 OF 10 VERIFIED (90.0%)", hub)
 
+    def test_project_roadmap_gantt_chart(self):
+        hub = (self.docs / "index.html").read_text(encoding="utf-8")
+        gantt_idx = hub.find('id="project-roadmap"')
+        spec_idx = hub.find("Cross-Domain Operational Spectrum")
+        self.assertGreater(gantt_idx, 0)
+        self.assertGreater(spec_idx, gantt_idx)
+
+        section_end = hub.find("</section>", gantt_idx)
+        section = hub[gantt_idx:section_end]
+        self.assertEqual(section.count('class="gantt-row"'), 15)
+        self.assertIn(f"<strong>{len(site.CASES_DATA)}/250</strong>", section)
+        self.assertNotIn("http://", section)
+        self.assertNotIn("https://", section)
+        self.assertNotIn("detail.innerHTML", section)
+        # Phase 1 milestone should not render a duplicate white milestone marker on top
+        p1_row = re.search(r'<div class="gantt-row"[^>]*p1.*?(?=<div class="gantt-row")', section, re.S)
+        self.assertIsNotNone(p1_row)
+        self.assertIn('class="gantt-ms-main"', p1_row.group(0))
+        self.assertNotIn('class="gantt-ms"', p1_row.group(0))
+
     def test_general_page_navigation_and_seo(self):
         general_path = "general/index.html"
         general_url = f"{site.BASE_URL}/{general_path}"

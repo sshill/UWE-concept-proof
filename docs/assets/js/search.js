@@ -60,6 +60,11 @@ document.addEventListener('DOMContentLoaded', () => {
 
   specSegs.forEach(seg => {
     seg.addEventListener('click', () => {
+      const benchmarks = document.getElementById('benchmarks');
+      if (benchmarks && window.getComputedStyle(benchmarks).display === 'none') {
+        window.location.href = 'cases/index.html';
+        return;
+      }
       const targetDomain = seg.getAttribute('data-domain-filter') || 'ALL';
       domainPills.forEach(p => {
         if (p.getAttribute('data-domain-filter') === targetDomain) {

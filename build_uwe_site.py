@@ -7,6 +7,7 @@ import re
 import json
 import shutil
 import cases_extended_data
+import uwe_gantt
 from pathlib import Path
 
 sys.dont_write_bytecode = True
@@ -2268,6 +2269,11 @@ document.addEventListener('DOMContentLoaded', () => {
 
   specSegs.forEach(seg => {
     seg.addEventListener('click', () => {
+      const benchmarks = document.getElementById('benchmarks');
+      if (benchmarks && window.getComputedStyle(benchmarks).display === 'none') {
+        window.location.href = 'cases/index.html';
+        return;
+      }
       const targetDomain = seg.getAttribute('data-domain-filter') || 'ALL';
       domainPills.forEach(p => {
         if (p.getAttribute('data-domain-filter') === targetDomain) {
@@ -2625,6 +2631,9 @@ def build_index():
         <div class="kpi-sub">{confirmed_rules} of {total_rules} Laws &amp; Postulates Confirmed</div>
       </div>
     </div>
+
+<!-- Interactive Project Roadmap Gantt Chart -->
+    {uwe_gantt.render_project_gantt(CASES_DATA, WORKSPACE)}
 
     <!-- Cross-Domain Operational Spectrum Bar -->
     {spectrum_bar_html}
@@ -5222,7 +5231,7 @@ def validate_uwe_integrity(cases, vendors, domains, docs_root):
             snippet = content[max(0, idx - 20):min(len(content), idx + 40)].replace("\n", " ")
             raise ValueError(f"Workspace path leak in {p}: ...{snippet}...")
 
-print("🛡️ [INTEGRITY CHECK PASSED] All 144 cases, 120+ vendors, 6 physical domains, C4 architecture and docs/ validated with zero leaks.")
+    print(f"🛡️ [INTEGRITY CHECK PASSED] All {len(cases)} cases, {len(vendors)} vendors, {len(domains)} physical domains, C4 architecture and docs/ validated with zero leaks.")
 
 def main():
     print("=" * 65)
