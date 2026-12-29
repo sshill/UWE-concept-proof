@@ -1,6 +1,6 @@
 # 🔬 Empirical Platform Benchmarks
 
-Live portal: **[https://sshill.github.io/UWE-concept-proof/cases/](https://sshill.github.io/UWE-concept-proof/cases/)**
+Live portal: **[https://uwedefense.com/cases/](https://uwedefense.com/cases/)**
 
 13 case studies validating the UWE matrix:
 

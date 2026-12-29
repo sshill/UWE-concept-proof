@@ -1,6 +1,6 @@
 # 🏭 Defense Primes & Platform Manufacturers
 
-Live portal: **[https://sshill.github.io/UWE-concept-proof/vendors/](https://sshill.github.io/UWE-concept-proof/vendors/)**
+Live portal: **[https://uwedefense.com/vendors/](https://uwedefense.com/vendors/)**
 
 12 audited defense manufacturers and frontline research laboratories:
 
