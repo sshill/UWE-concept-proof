@@ -224,6 +224,37 @@ class TestSiteBuild(unittest.TestCase):
                     if parts.fragment and target in self.pages:
                         self.assertIn(unquote(parts.fragment), self.pages[target].ids)
 
+    def test_custom_domain_metadata_and_canonical_targets(self):
+        base_url = "https://uwedefense.com/"
+        self.assertEqual((self.docs / "CNAME").read_bytes(), b"uwedefense.com")
+        robots = (self.docs / "robots.txt").read_text(encoding="utf-8")
+        self.assertIn(f"Sitemap: {base_url}sitemap.xml", robots.splitlines())
+
+        expected_sitemap = set()
+        for path, page in self.pages.items():
+            rel_path = path.relative_to(self.docs)
+            is_redirect = rel_path.parts[0] == "c2"
+            target = Path("c4", rel_path.name) if is_redirect else rel_path
+            with self.subTest(page=rel_path):
+                self.assertIn(self.docs / target, self.pages)
+                self.assertEqual(page.canonical, [base_url + target.as_posix()])
+            if not is_redirect:
+                expected_sitemap.add(base_url + rel_path.as_posix())
+
+        sitemap = ET.parse(self.docs / "sitemap.xml")
+        locations = sitemap.findall(".//{http://www.sitemaps.org/schemas/sitemap/0.9}loc")
+        self.assertCountEqual([location.text for location in locations], expected_sitemap)
+
+    def test_docs_do_not_expose_legacy_domain_or_email(self):
+        for docs in (self.docs, site.DOCS):
+            for path in docs.rglob("*"):
+                if not path.is_file():
+                    continue
+                with self.subTest(docs=docs, path=path.relative_to(docs)):
+                    content = path.read_bytes().lower()
+                    self.assertFalse(b"sshill.github.io/uwe-concept-proof" in content, "Legacy portal URL")
+                    self.assertFalse(b"hillmtz@gmail.com" in content, "Legacy contact email")
+
     def test_validator_still_rejects_an_undeclared_collision(self):
         cases = copy.deepcopy(site.CASES_DATA)
         cases[0]["token"] = cases[2]["token"]
@@ -278,8 +309,9 @@ def test_consulting_extra(self):
         case_page = self.pages[self.docs / "cases" / f"{slug}.html"]
         self.assertIn("../consulting.html#contact", case_page.links)
     consulting_html = (self.docs / "consulting.html").read_text(encoding="utf-8")
-    self.assertIn("hillmtz@gmail.com", consulting_html)
-    self.assertIn("contact-email", consulting_html)
+    self.assertIn('href="mailto:serhii@uwedefense.com?', consulting_html)
+    self.assertIn('id="contact-email">serhii@uwedefense.com<', consulting_html)
+    self.assertIn("clipboard.writeText('serhii@uwedefense.com')", consulting_html)
     self.assertIn("UWE Systems Architecture &amp; Advisory", consulting_html)
     self.assertNotIn("wartime", consulting_html.lower())
     self.assertNotIn("interdiction shield", consulting_html.lower())

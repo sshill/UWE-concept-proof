@@ -71,7 +71,7 @@ The interaction between the invariant kinematic platform and the modular C4 payl
 
 ### 3.3 The Moore-Plumley Command Paradigm in Autonomous Environments
 
-The integration of human intent with machine execution strictly follows the **Moore-Plumley Command Model**, codified in depth in [The Cyber-Physical Officer](https://sshill.github.io/UWE-concept-proof/c2/officer.html):
+The integration of human intent with machine execution strictly follows the **Moore-Plumley Command Model**, codified in depth in [The Cyber-Physical Officer](https://uwedefense.com/c4/officer.html):
 
 * **The Human Commander (Lt. Col. Hal Moore):** Holds sovereign constitutional authority, moral responsibility, and delivers deliberate **Commands Per Minute (CPM: 2–3)** via cryptographically signed tokens.  
 * **The Master Sergeant (UWE Engine / CSM Basil Plumley):** Controls the mechanical execution, managing **Actions Per Minute (APM: 300–400)** at machine speed: spatial maneuvers, radio frequency hopping, and millisecond Kill-Web routing.
@@ -341,7 +341,7 @@ The canonical 6-character matrix also serves as a standardized interface for hum
   * `A` — **Airborne Command Post (ПКП):** Dedicated aircraft platform (BACN E-11A, E-7, HALE UAV).  
   * `O` — **Orbital Space Platform:** Spacecraft bus operating in Low Earth Orbit (UOV).  
 * **`R_y` (Cyber-Officer & Edge Compute Rank 1..6):**  
-  *Grounded in the doctrinal principles established in [The Cyber-Physical Officer](https://sshill.github.io/UWE-concept-proof/c2/officer.html):*
+  *Grounded in the doctrinal principles established in [The Cyber-Physical Officer](https://uwedefense.com/c4/officer.html):*
 
   * `1` — **Tactical Operator / Edge Sensor Router:** Low-level kinematics, sensor tracking, APM-focused.  
   * `2` — **Platoon / Local Swarm Coordinator:** Directs multi-drone flight corridors, local deconfliction.  

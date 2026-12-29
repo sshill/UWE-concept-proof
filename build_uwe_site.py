@@ -14,7 +14,9 @@ sys.dont_write_bytecode = True
 
 WORKSPACE = Path(__file__).resolve().parent
 DOCS = WORKSPACE / "docs"
-BASE_URL = "https://sshill.github.io/UWE-concept-proof"
+SITE_DOMAIN = "uwedefense.com"
+BASE_URL = f"https://{SITE_DOMAIN}"
+CONSULTING_EMAIL = "serhii@uwedefense.com"
 C4_HUB_PATH = "c4/index.html"
 C4_ARTICLE_PATH = "c4/c4-military-communications-generational-crossroads.html"
 C4_JOINT_OP_PATH = "c4/joint-unmanned-operation.html"
@@ -3726,7 +3728,7 @@ def build_consulting():
         </p>
 
 <div style="display:flex; flex-wrap:wrap; gap:1rem; align-items:center; margin-bottom:1rem;">
-          <a href="mailto:hillmtz@gmail.com?subject=UWE%20Architecture%20Briefing%20Inquiry" class="btn btn-primary" style="font-size:1rem; padding:0.75rem 1.5rem;">
+          <a href="mailto:{CONSULTING_EMAIL}?subject=UWE%20Architecture%20Briefing%20Inquiry" class="btn btn-primary" style="font-size:1rem; padding:0.75rem 1.5rem;">
             ✉️ Schedule Briefing via Email
           </a>
           <a href="https://ua.linkedin.com/in/serhii-khylevych-aa152322" target="_blank" rel="noopener" class="btn btn-secondary" style="font-size:1rem; padding:0.75rem 1.5rem;">
@@ -3736,8 +3738,8 @@ def build_consulting():
 
         <div style="display:inline-flex; align-items:center; gap:0.5rem; background:rgba(255,255,255,0.05); border:1px solid var(--border-color); padding:0.5rem 0.85rem; border-radius:6px; font-family:monospace; font-size:0.95rem; color:#fff; margin-bottom:1.5rem;">
           <span style="color:var(--text-muted); font-family:sans-serif; font-size:0.85rem;">Direct Email:</span>
-          <strong id="contact-email">hillmtz@gmail.com</strong>
-          <button type="button" onclick="navigator.clipboard.writeText('hillmtz@gmail.com'); this.innerText='✓ Copied'; setTimeout(()=>this.innerText='Copy', 2000);" style="background:var(--accent-blue, #58a6ff); border:none; color:#fff; padding:0.25rem 0.6rem; border-radius:4px; cursor:pointer; font-size:0.8rem; margin-left:0.5rem; font-family:sans-serif;">Copy</button>
+          <strong id="contact-email">{CONSULTING_EMAIL}</strong>
+          <button type="button" onclick="navigator.clipboard.writeText('{CONSULTING_EMAIL}'); this.innerText='✓ Copied'; setTimeout(()=>this.innerText='Copy', 2000);" style="background:var(--accent-blue, #58a6ff); border:none; color:#fff; padding:0.25rem 0.6rem; border-radius:4px; cursor:pointer; font-size:0.8rem; margin-left:0.5rem; font-family:sans-serif;">Copy</button>
         </div>
 
         <div class="legal-card">
@@ -5007,8 +5009,9 @@ def build_c4_articles():
 
     # Backward-compatible redirect stubs in docs/c2/
     for c2_file in ("index.html", "joint-unmanned-operation.html", "c4-military-communications-generational-crossroads.html", "officer.html"):
-        dest_url = f"../c4/{c2_file}" if c2_file != "index.html" else "../c4/index.html"
-        redirect_html = f"""<!doctype html>\n<html><head><meta http-equiv="refresh" content="0; url={dest_url}"><link rel="canonical" href="{dest_url}"></head><body>Redirecting to canonical C4 architecture at <a href="{dest_url}">{dest_url}</a></body></html>"""
+        dest_url = f"../c4/{c2_file}"
+        canonical_url = f"{BASE_URL}/c4/{c2_file}"
+        redirect_html = f"""<!doctype html>\n<html><head><meta http-equiv="refresh" content="0; url={dest_url}"><link rel="canonical" href="{canonical_url}"></head><body>Redirecting to canonical C4 architecture at <a href="{dest_url}">{dest_url}</a></body></html>"""
         write_file(f"c2/{c2_file}", redirect_html)
 
 def build_c2_articles():
@@ -5055,6 +5058,7 @@ Allow: /
 Sitemap: {BASE_URL}/sitemap.xml
 """
     write_file("robots.txt", robots)
+    (DOCS / "CNAME").write_text(SITE_DOMAIN, encoding="ascii")
 
 def purge_stale_cases(docs_root):
     cases_dir = (Path(docs_root) / "cases").resolve()

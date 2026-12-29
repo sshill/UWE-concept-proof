@@ -114,7 +114,7 @@ function publish_remote() {
     echo ""
     echo "=============================================================================="
     echo "🎉 [UWE Release Verdict] Публікація успішно завершена!"
-    echo "   • Веб-портал: https://sshill.github.io/UWE-concept-proof/"
+    echo "   • Веб-портал: https://uwedefense.com/"
     echo "   • Монорепозиторій: https://github.com/sshill/UWE-concept-proof"
     echo "=============================================================================="
 }

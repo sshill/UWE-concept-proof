@@ -3232,3 +3232,16 @@ When processing a new link via `/exprt <URL>`, append the findings using this fo
   * **End-to-End Compute Tiering (`Ac:A`–`Ac:H`):** Onboard processing in UWE is already ranked from the smallest tactical UAV (`L4 AERO [Ac:A]`) through mid/high-altitude relays (`L2 CYCLONE [Ac:C]`, `L1 DRAGON [Ac:D]`) and mobile data centers (`ECLIPSE`, `FORTRESS`, `GALLEON`) up to orbital `UOV`–`UAV` systems.
   * **Ground & Orbital Quantum Centers:** UWE C4 explicitly classifies quantum computing centers of both **ground-based** (`Ac:H HYDRA` Bunker SuperPOD / Quantum NISQ Portal) and **orbital** basing.
   * **Commercial Positioning:** Architectural specifications and integration details offered strictly on a **consulting basis** (Invoice-First policy).
+
+
+---
+
+## Case Study #187: Tomas Petru — Cuba 300+ OWM Drones / Florida Straits vs. "300 Seconds of the Strait of Hormuz" (UWE Layered Shield)
+
+* **Domains / Categories:** `C-UAS` (Counter-Swarm / Layered Interception) | `C4` (Forward Passive Sensing & L1/L2 Interception) | `USV` (Maritime Pickets)
+* **Target Source:** [LinkedIn / Tomas Petru (Alatyr Group)](https://www.linkedin.com/posts/tomaspetru_attack-drones-in-miami-more-than-300-military-share-7543272715273592833-50Tj/)
+* **Date Analyzed:** 2026-12-28
+* **UWE Architectural Comparison:**
+  * **Economic Trap:** Using Patriot interceptors against massed propeller/jet OWM drones (Shahed-class) collapses cost-exchange ratios.
+  * **Hormuz 300s Benchmark vs. Florida Straits:** Compared to the ultra-compressed *300 Seconds of the Strait of Hormuz* chokepoint, the US–Cuba maritime corridor is a significantly simpler UWE containment case—especially leveraging **Guantanamo Bay** as a forward anchor for zero-emission passive radar, L1/L2 aerial interception/relay echelons, and USV maritime pickets.
+  * **Commercial Positioning:** Positioned for *Advisory / Architecture Consulting* via DM.

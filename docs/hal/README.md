@@ -1,6 +1,6 @@
 # ⚡ Hardware Abstraction Layer (HAL) Interfaces
 
-Live portal: **[https://sshill.github.io/UWE-concept-proof/hal/](https://sshill.github.io/UWE-concept-proof/hal/)**
+Live portal: **[https://uwedefense.com/hal/](https://uwedefense.com/hal/)**
 
 Hardware Abstraction Layer (HAL) contracts decoupling operational software from chassis mechanics:
 

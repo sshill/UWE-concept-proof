@@ -1,6 +1,6 @@
 # 🌐 Physical Medium Domains
 
-Live portal: **[https://sshill.github.io/UWE-concept-proof/domains/](https://sshill.github.io/UWE-concept-proof/domains/)**
+Live portal: **[https://uwedefense.com/domains/](https://uwedefense.com/domains/)**
 
 The UWE standard classifies military autonomous systems across 6 physical domains:
 
