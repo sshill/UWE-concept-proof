@@ -350,6 +350,14 @@ ul.points li { margin-bottom: 0.4rem; }
   margin: 1rem 0;
   font-size: 0.9rem;
 }
+.notice-box {
+  background: var(--red-bg);
+  border: 1px solid #f85149;
+  border-radius: 6px;
+  padding: 0.75rem 1rem;
+  margin-bottom: 1.25rem;
+  font-size: 0.9rem;
+}
 .citation-box {
   background: #0d1117;
   border: 1px solid var(--border);
