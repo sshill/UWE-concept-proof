@@ -2156,6 +2156,14 @@ ul.points li { margin-bottom: 0.4rem; }
   margin: 1rem 0;
   font-size: 0.9rem;
 }
+.notice-box {
+  background: var(--red-bg);
+  border: 1px solid #f85149;
+  border-radius: 6px;
+  padding: 0.75rem 1rem;
+  margin-bottom: 1.25rem;
+  font-size: 0.9rem;
+}
 .citation-box {
   background: #0d1117;
   border: 1px solid var(--border);
@@ -2735,6 +2743,15 @@ def build_index():
 </html>"""
     write_file("index.html", html)
 
+REFERENCE_ONLY_NOTICE_TEXT = "Public OSINT Abstraction Only — Reference Only / Not for Direct Deployment"
+
+def render_reference_only_notice():
+    return (
+        "<div class=\"notice-box\" role=\"note\" data-notice=\"reference-only\">"
+        f"<strong>{REFERENCE_ONLY_NOTICE_TEXT}</strong>"
+        "</div>"
+    )
+
 def build_case_pages():
     for case in CASES_DATA:
         pros_li = "".join(f"<li>{p}</li>" for p in case["advantages"])
@@ -2795,6 +2812,7 @@ def build_case_pages():
       <h1 class="hero-title" style="font-size:1.85rem; margin-bottom:1rem;">
         Case #{case['id']}: {case['name']}
       </h1>
+      {render_reference_only_notice()}
       {c2_notice}
 
       <div class="token-banner">
@@ -2885,6 +2903,7 @@ def build_cases_index():
     <p style="color:var(--text-muted); margin-bottom:1.5rem;">
       Cross-referencing western OEMs, frontline Ukrainian prototypes, and aerospace systems against the 4 Invariant Laws of UWE.
     </p>
+    {render_reference_only_notice()}
 
     <input type="text" id="case-search" class="search-bar" placeholder="Search {len(CASES_DATA)} benchmarks by platform, token, HAL contract, or vendor...">
     
@@ -5041,7 +5060,6 @@ f"{BASE_URL}/vendors/index.html",
 
     sitemap_entries = "\n".join(f"""  <url>
     <loc>{u}</loc>
-<lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
 <priority>{'0.9' if u == general_url else ('1.0' if u.endswith('index.html') and 'cases/' not in u and 'domains/' not in u else ('0.9' if 'c4/' in u or 'consulting.html' in u else '0.8'))}</priority>
   </url>""" for u in urls)

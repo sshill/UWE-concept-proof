@@ -21,6 +21,7 @@ function show_help() {
     echo "  $0 ++          # Віддалена публікація: gh-pages (веб-портал) + main (монорепозиторій)"
     echo "  $0 --status    # Діагностика локального та віддаленого стану гілок"
     echo "  $0 --help      # Ця довідка"
+    echo "  UWE_INCLUDE_EXPERTISE=1  # Явно додати Expertise/ до коміту (типово виключено)"
     echo "=============================================================================="
 }
 
@@ -45,7 +46,20 @@ function seal_local() {
     fi
 
     echo "⚙️ Стейджинг змінених файлів..."
-    git add docs/ build_uwe_site.py cases_extended_data.py uwe_gantt.py image_a4868835.jpeg push_to_github.sh test_build_uwe_site.py Expertise/ .gitignore AGENTS.md
+    git add docs/ build_uwe_site.py cases_extended_data.py uwe_gantt.py image_a4868835.jpeg push_to_github.sh test_build_uwe_site.py .gitignore AGENTS.md
+
+    # Expertise/ може містити неопубліковані матеріали: лише за явним дозволом
+    if [[ "${UWE_INCLUDE_EXPERTISE:-0}" == "1" ]]; then
+        git add Expertise/
+    elif ! git diff --cached --quiet -- Expertise/; then
+        echo "❌ У staging є зміни з Expertise/. Зніміть їх (git restore --staged Expertise/) або задайте UWE_INCLUDE_EXPERTISE=1."
+        exit 1
+    fi
+
+    if git diff --cached --quiet; then
+        echo "✅ [Git State Seal] Немає змін для коміту."
+        return 0
+    fi
 
     echo "💾 Фіксація коміту: '${commit_msg} [verified: antigravity]'..."
     git commit -m "${commit_msg} [verified: antigravity]"

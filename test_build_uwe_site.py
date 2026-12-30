@@ -321,5 +321,34 @@ def test_consulting_extra(self):
 TestSiteBuild.test_consulting_extra = test_consulting_extra
 
 
+def test_reference_only_notice_and_seo_safeguards(self):
+    notice = "Public OSINT Abstraction Only — Reference Only / Not for Direct Deployment"
+    catalog_html = (self.docs / "cases" / "index.html").read_text(encoding="utf-8")
+    self.assertIn(notice, catalog_html)
+    self.assertEqual(len(site.CASES_DATA), 151)
+    case_files = [p for p in (self.docs / "cases").glob("*.html") if p.name != "index.html"]
+    self.assertEqual(len(case_files), 151)
+    for case in site.CASES_DATA:
+        with self.subTest(case=case["id"]):
+            case_html = (self.docs / "cases" / f"{case["slug"]}.html").read_text(encoding="utf-8")
+            self.assertIn(notice, case_html)
+    sitemap_path = self.docs / "sitemap.xml"
+    tree = ET.parse(sitemap_path)
+    ns = {"s": "http://www.sitemaps.org/schemas/sitemap/0.9"}
+    lastmods = tree.findall(".//s:lastmod", ns)
+    self.assertEqual(lastmods, [])
+    locs = {el.text for el in tree.findall(".//s:loc", ns)}
+    expected_case_urls = {f"{site.BASE_URL}/cases/{c["slug"]}.html" for c in site.CASES_DATA}
+    case_urls = {u for u in locs if u.startswith(f"{site.BASE_URL}/cases/") and not u.endswith("/index.html")}
+    self.assertEqual(case_urls, expected_case_urls)
+    robots = (self.docs / "robots.txt").read_text(encoding="utf-8")
+    self.assertEqual(robots, f"User-agent: *\nAllow: /\nSitemap: {site.BASE_URL}/sitemap.xml\n")
+    self.assertFalse((self.docs / "llms.txt").exists())
+    self.assertFalse((self.docs / "Expertise").exists())
+
+
+TestSiteBuild.test_reference_only_notice_and_seo_safeguards = test_reference_only_notice_and_seo_safeguards
+
+
 if __name__ == "__main__":
     unittest.main()
